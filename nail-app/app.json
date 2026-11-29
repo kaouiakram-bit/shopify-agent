@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Ongléa",
+    "slug": "onglea",
+    "scheme": "onglea",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.onglea.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Ongléa utilise vos photos pour enrichir votre portfolio et partager vos inspirations."
+      }
+    },
+    "android": {
+      "package": "com.onglea.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FCE7EF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router", "expo-image-picker"]
+  }
+}
