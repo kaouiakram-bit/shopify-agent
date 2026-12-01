@@ -1,0 +1,69 @@
+{
+ "ev": {
+  "hook": {
+   "qOut": 0.5345,
+   "slam": 0.8933,
+   "loupeIn": 1.6405,
+   "loupeHit": 1.8489,
+   "qIn": 2.4044,
+   "cash": 3.7188,
+   "punch": 4.0197
+  },
+  "piege": {
+   "dollar": 0.7429,
+   "zeros": 2.4276,
+   "chiffre": 4.2743,
+   "discret": 4.6563,
+   "freeze": 5.5424,
+   "slots": 6.7924,
+   "pire": 8.3549,
+   "wink": 4.9563,
+   "stamp": 5.142425,
+   "count1": 5.492425
+  },
+  "pourquoi": {
+   "symbole": 1.4489,
+   "douleur": 2.1433,
+   "cornell": 3.504,
+   "dissolve": 3.8744,
+   "drop": 4.7193,
+   "envie": 5.0897,
+   "plat": 5.4485,
+   "prix": 6.4966
+  },
+  "autres": {
+   "menuIn": 1.2753,
+   "wtf": 1.5878,
+   "land": 2.2591,
+   "reste": 3.428,
+   "raison": 3.972,
+   "spot": 5.078,
+   "desc": 6.2702,
+   "cardIn": 7.3877,
+   "d1": 7.7928,
+   "d2": 8.7535,
+   "d3": 9.9803,
+   "long": 11.2021,
+   "paies": 11.9081,
+   "sweat": 12.2322,
+   "count2": 2.6091
+  },
+  "parade": {
+   "cascade": 1.5762,
+   "swap": 3.4229,
+   "walletIn": 4.9919,
+   "waiter": 5.1771,
+   "budget": 5.8021,
+   "close": 6.9016
+  },
+  "cta": {
+   "glitch": 1.3332,
+   "tombe": 3.1618,
+   "btn": 3.9901,
+   "tap": 4.5901,
+   "morph": 5.478396
+  }
+ },
+ "cascadeStep": 0.13,
+ "fall": 0.55
+}
