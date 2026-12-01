@@ -1,0 +1,781 @@
+{
+ "fps": 30,
+ "gap": 0.25,
+ "total": 49.715999999999994,
+ "voiceOverride": false,
+ "scenes": [
+  {
+   "id": "hook",
+   "file": "voix/hook.mp3",
+   "duration": 3.888,
+   "chunks": [
+    {
+     "ecran": "TON CERVEAU VOIT",
+     "voix": "Ton cerveau voit",
+     "t": 0.1,
+     "end": 0.8522909999999999,
+     "words": [
+      {
+       "w": "Ton",
+       "t": 0.1,
+       "d": 0.19675
+      },
+      {
+       "w": "cerveau",
+       "t": 0.308333,
+       "d": 0.347208
+      },
+      {
+       "w": "voit",
+       "t": 0.667125,
+       "d": 0.185166
+      }
+     ]
+    },
+    {
+     "ecran": "9 $.",
+     "voix": "neuf dollars.",
+     "t": 0.863875,
+     "end": 1.6162070000000002,
+     "words": [
+      {
+       "w": "neuf",
+       "t": 0.863875,
+       "d": 0.185166
+      },
+      {
+       "w": "dollars",
+       "t": 1.060666,
+       "d": 0.555541
+      }
+     ]
+    },
+    {
+     "ecran": "PAS 10.",
+     "voix": "Pas dix.",
+     "t": 2.411125,
+     "end": 3.082416,
+     "words": [
+      {
+       "w": "Pas",
+       "t": 2.411125,
+       "d": 0.185166
+      },
+      {
+       "w": "dix",
+       "t": 2.607875,
+       "d": 0.474541
+      }
+     ]
+    }
+   ],
+   "start": 0
+  },
+  {
+   "id": "piege",
+   "file": "voix/piege.mp3",
+   "duration": 9.168,
+   "chunks": [
+    {
+     "ecran": "T'ES AU MAGASIN.",
+     "voix": "T'es au magasin.",
+     "t": 0.1,
+     "end": 0.979625,
+     "words": [
+      {
+       "w": "T'es",
+       "t": 0.1,
+       "d": 0.219916
+      },
+      {
+       "w": "au",
+       "t": 0.3315,
+       "d": 0.069458
+      },
+      {
+       "w": "magasin",
+       "t": 0.4125,
+       "d": 0.567125
+      }
+     ]
+    },
+    {
+     "ecran": "2 PAIRES D'ÉCOUTEURS.",
+     "voix": "Deux paires d'écouteurs.",
+     "t": 1.774541,
+     "end": 2.955124,
+     "words": [
+      {
+       "w": "Deux",
+       "t": 1.774541,
+       "d": 0.254625
+      },
+      {
+       "w": "paires",
+       "t": 2.04075,
+       "d": 0.208333
+      },
+      {
+       "w": "d'écouteurs",
+       "t": 2.260666,
+       "d": 0.694458
+      }
+     ]
+    },
+    {
+     "ecran": "UNE À 20,00 $,",
+     "voix": "Une à vingt dollars,",
+     "t": 3.753708,
+     "end": 4.714374,
+     "words": [
+      {
+       "w": "Une",
+       "t": 3.753708,
+       "d": 0.208333
+      },
+      {
+       "w": "à",
+       "t": 3.973625,
+       "d": 0.081
+      },
+      {
+       "w": "vingt",
+       "t": 4.066208,
+       "d": 0.162041
+      },
+      {
+       "w": "dollars",
+       "t": 4.239833,
+       "d": 0.474541
+      }
+     ]
+    },
+    {
+     "ecran": "L'AUTRE À 19,99 $.",
+     "voix": "l'autre à dix-neuf quatre-vingt-dix-neuf.",
+     "t": 4.830083,
+     "end": 6.647249,
+     "words": [
+      {
+       "w": "l'autre",
+       "t": 4.830083,
+       "d": 0.300916
+      },
+      {
+       "w": "à",
+       "t": 5.142583,
+       "d": 0.0462909
+      },
+      {
+       "w": "dix-neuf",
+       "t": 5.200458,
+       "d": 0.42825
+      },
+      {
+       "w": "quatre-vingt-dix-neuf",
+       "t": 5.640291,
+       "d": 1.006958
+      }
+     ]
+    },
+    {
+     "ecran": "TU PRENDS LAQUELLE ?",
+     "voix": "Tu prends laquelle ?",
+     "t": 7.457416,
+     "end": 8.37175,
+     "words": [
+      {
+       "w": "Tu",
+       "t": 7.457416,
+       "d": 0.19675
+      },
+      {
+       "w": "prends",
+       "t": 7.66575,
+       "d": 0.185166
+      },
+      {
+       "w": "laquelle",
+       "t": 7.8625,
+       "d": 0.50925
+      }
+     ]
+    }
+   ],
+   "start": 4.138
+  },
+  {
+   "id": "pourquoi",
+   "file": "voix/pourquoi.mp3",
+   "duration": 9.96,
+   "chunks": [
+    {
+     "ecran": "TON CERVEAU LIT",
+     "voix": "Ton cerveau lit",
+     "t": 0.1,
+     "end": 0.863916,
+     "words": [
+      {
+       "w": "Ton",
+       "t": 0.1,
+       "d": 0.254625
+      },
+      {
+       "w": "cerveau",
+       "t": 0.366208,
+       "d": 0.358791
+      },
+      {
+       "w": "lit",
+       "t": 0.736583,
+       "d": 0.127333
+      }
+     ]
+    },
+    {
+     "ecran": "DE GAUCHE À DROITE.",
+     "voix": "de gauche à droite.",
+     "t": 0.875458,
+     "end": 1.847708,
+     "words": [
+      {
+       "w": "de",
+       "t": 0.875458,
+       "d": 0.104166
+      },
+      {
+       "w": "gauche",
+       "t": 0.991208,
+       "d": 0.277791
+      },
+      {
+       "w": "à",
+       "t": 1.280541,
+       "d": 0.069458
+      },
+      {
+       "w": "droite",
+       "t": 1.361583,
+       "d": 0.486125
+      }
+     ]
+    },
+    {
+     "ecran": "IL VOIT LE 1er CHIFFRE,",
+     "voix": "Il voit le premier chiffre,",
+     "t": 2.642583,
+     "end": 3.857874,
+     "words": [
+      {
+       "w": "Il",
+       "t": 2.642583,
+       "d": 0.19675
+      },
+      {
+       "w": "voit",
+       "t": 2.850916,
+       "d": 0.162041
+      },
+      {
+       "w": "le",
+       "t": 3.024541,
+       "d": 0.092583
+      },
+      {
+       "w": "premier",
+       "t": 3.128708,
+       "d": 0.300916
+      },
+      {
+       "w": "chiffre",
+       "t": 3.441208,
+       "d": 0.416666
+      }
+     ]
+    },
+    {
+     "ecran": "ET IL DÉCIDE TROP VITE.",
+     "voix": "et il décide trop vite.",
+     "t": 4.089333,
+     "end": 5.327791,
+     "words": [
+      {
+       "w": "et",
+       "t": 4.089333,
+       "d": 0.057875
+      },
+      {
+       "w": "il",
+       "t": 4.158791,
+       "d": 0.150458
+      },
+      {
+       "w": "décide",
+       "t": 4.320833,
+       "d": 0.358791
+      },
+      {
+       "w": "trop",
+       "t": 4.691208,
+       "d": 0.19675
+      },
+      {
+       "w": "vite",
+       "t": 4.899541,
+       "d": 0.42825
+      }
+     ]
+    },
+    {
+     "ecran": "POUR UN SEUL CENT,",
+     "voix": "Pour un seul cent,",
+     "t": 6.126375,
+     "end": 7.087041,
+     "words": [
+      {
+       "w": "Pour",
+       "t": 6.126375,
+       "d": 0.208333
+      },
+      {
+       "w": "un",
+       "t": 6.346291,
+       "d": 0.069458
+      },
+      {
+       "w": "seul",
+       "t": 6.427333,
+       "d": 0.243041
+      },
+      {
+       "w": "cent",
+       "t": 6.681958,
+       "d": 0.405083
+      }
+     ]
+    },
+    {
+     "ecran": "IL CLASSE LE PRIX",
+     "voix": "il classe le prix",
+     "t": 7.225916,
+     "end": 7.978206999999999,
+     "words": [
+      {
+       "w": "il",
+       "t": 7.225916,
+       "d": 0.127333
+      },
+      {
+       "w": "classe",
+       "t": 7.364833,
+       "d": 0.289333
+      },
+      {
+       "w": "le",
+       "t": 7.66575,
+       "d": 0.11575
+      },
+      {
+       "w": "prix",
+       "t": 7.793041,
+       "d": 0.185166
+      }
+     ]
+    },
+    {
+     "ecran": "DANS LA MAUVAISE DIZAINE.",
+     "voix": "dans la mauvaise dizaine.",
+     "t": 7.989833,
+     "end": 9.158791,
+     "words": [
+      {
+       "w": "dans",
+       "t": 7.989833,
+       "d": 0.11575
+      },
+      {
+       "w": "la",
+       "t": 8.117125,
+       "d": 0.092583
+      },
+      {
+       "w": "mauvaise",
+       "t": 8.221291,
+       "d": 0.358791
+      },
+      {
+       "w": "dizaine",
+       "t": 8.591666,
+       "d": 0.567125
+      }
+     ]
+    }
+   ],
+   "start": 13.556
+  },
+  {
+   "id": "partout",
+   "file": "voix/partout.mp3",
+   "duration": 7.8,
+   "chunks": [
+    {
+     "ecran": "ET C'EST PARTOUT.",
+     "voix": "Et c'est partout.",
+     "t": 0.099083,
+     "end": 0.816666,
+     "words": [
+      {
+       "w": "Et",
+       "t": 0.099083,
+       "d": 0.138875
+      },
+      {
+       "w": "c'est",
+       "t": 0.249541,
+       "d": 0.138875
+      },
+      {
+       "w": "partout",
+       "t": 0.4,
+       "d": 0.416666
+      }
+     ]
+    },
+    {
+     "ecran": "L'ESSENCE.",
+     "voix": "L'essence.",
+     "t": 1.624083,
+     "end": 2.364833,
+     "words": [
+      {
+       "w": "L'essence",
+       "t": 1.624083,
+       "d": 0.74075
+      }
+     ]
+    },
+    {
+     "ecran": "TES ABONNEMENTS.",
+     "voix": "Tes abonnements.",
+     "t": 3.151833,
+     "end": 3.8926250000000002,
+     "words": [
+      {
+       "w": "Tes",
+       "t": 3.151833,
+       "d": 0.185166
+      },
+      {
+       "w": "abonnements",
+       "t": 3.348625,
+       "d": 0.544
+      }
+     ]
+    },
+    {
+     "ecran": "LES AUTOS.",
+     "voix": "Les autos.",
+     "t": 4.690291,
+     "end": 5.326874,
+     "words": [
+      {
+       "w": "Les",
+       "t": 4.690291,
+       "d": 0.185166
+      },
+      {
+       "w": "autos",
+       "t": 4.887041,
+       "d": 0.439833
+      }
+     ]
+    },
+    {
+     "ecran": "MÊME LES MAISONS.",
+     "voix": "Même les maisons.",
+     "t": 6.126375,
+     "end": 6.982875,
+     "words": [
+      {
+       "w": "Même",
+       "t": 6.126375,
+       "d": 0.3125
+      },
+      {
+       "w": "les",
+       "t": 6.450458,
+       "d": 0.092583
+      },
+      {
+       "w": "maisons",
+       "t": 6.554625,
+       "d": 0.42825
+      }
+     ]
+    }
+   ],
+   "start": 23.766
+  },
+  {
+   "id": "parade",
+   "file": "voix/parade.mp3",
+   "duration": 11.808,
+   "chunks": [
+    {
+     "ecran": "LE TRUC ?",
+     "voix": "Le truc ?",
+     "t": 0.1,
+     "end": 0.701833,
+     "words": [
+      {
+       "w": "Le",
+       "t": 0.1,
+       "d": 0.185166
+      },
+      {
+       "w": "truc",
+       "t": 0.29675,
+       "d": 0.405083
+      }
+     ]
+    },
+    {
+     "ecran": "ARRONDIS TOUJOURS VERS LE HAUT.",
+     "voix": "Arrondis toujours vers le haut.",
+     "t": 1.49675,
+     "end": 2.8740829999999997,
+     "words": [
+      {
+       "w": "Arrondis",
+       "t": 1.49675,
+       "d": 0.474541
+      },
+      {
+       "w": "toujours",
+       "t": 1.982875,
+       "d": 0.358791
+      },
+      {
+       "w": "vers",
+       "t": 2.35325,
+       "d": 0.150458
+      },
+      {
+       "w": "le",
+       "t": 2.515291,
+       "d": 0.092583
+      },
+      {
+       "w": "haut",
+       "t": 2.619458,
+       "d": 0.254625
+      }
+     ]
+    },
+    {
+     "ecran": "19,99 $ ?",
+     "voix": "Dix-neuf quatre-vingt-dix-neuf ?",
+     "t": 3.672666,
+     "end": 5.154166,
+     "words": [
+      {
+       "w": "Dix-neuf",
+       "t": 3.672666,
+       "d": 0.50925
+      },
+      {
+       "w": "quatre-vingt-dix-neuf",
+       "t": 4.1935,
+       "d": 0.960666
+      }
+     ]
+    },
+    {
+     "ecran": "C'EST 20 $.",
+     "voix": "C'est vingt.",
+     "t": 5.952791,
+     "end": 6.473624,
+     "words": [
+      {
+       "w": "C'est",
+       "t": 5.952791,
+       "d": 0.243041
+      },
+      {
+       "w": "vingt",
+       "t": 6.207416,
+       "d": 0.266208
+      }
+     ]
+    },
+    {
+     "ecran": "29 999 $ ?",
+     "voix": "Vingt-neuf mille neuf cent quatre-vingt-dix-neuf ?",
+     "t": 7.272208,
+     "end": 9.309249,
+     "words": [
+      {
+       "w": "Vingt-neuf",
+       "t": 7.272208,
+       "d": 0.532416
+      },
+      {
+       "w": "mille",
+       "t": 7.816208,
+       "d": 0.173625
+      },
+      {
+       "w": "neuf",
+       "t": 8.001375,
+       "d": 0.127333
+      },
+      {
+       "w": "cent",
+       "t": 8.140291,
+       "d": 0.173625
+      },
+      {
+       "w": "quatre-vingt-dix-neuf",
+       "t": 8.325458,
+       "d": 0.983791
+      }
+     ]
+    },
+    {
+     "ecran": "C'EST 30 000 $.",
+     "voix": "C'est trente mille.",
+     "t": 10.107875,
+     "end": 10.999082999999999,
+     "words": [
+      {
+       "w": "C'est",
+       "t": 10.107875,
+       "d": 0.208333
+      },
+      {
+       "w": "trente",
+       "t": 10.327791,
+       "d": 0.254625
+      },
+      {
+       "w": "mille",
+       "t": 10.594,
+       "d": 0.405083
+      }
+     ]
+    }
+   ],
+   "start": 31.816
+  },
+  {
+   "id": "cta",
+   "file": "voix/cta.mp3",
+   "duration": 5.592,
+   "chunks": [
+    {
+     "ecran": "ABONNE-TOI.",
+     "voix": "Abonne-toi.",
+     "t": 0.098166,
+     "end": 0.792624,
+     "words": [
+      {
+       "w": "Abonne-toi",
+       "t": 0.098166,
+       "d": 0.694458
+      }
+     ]
+    },
+    {
+     "ecran": "CHAQUE JOUR,",
+     "voix": "Chaque jour,",
+     "t": 1.589333,
+     "end": 2.283791,
+     "words": [
+      {
+       "w": "Chaque",
+       "t": 1.589333,
+       "d": 0.324083
+      },
+      {
+       "w": "jour",
+       "t": 1.925,
+       "d": 0.358791
+      }
+     ]
+    },
+    {
+     "ecran": "JE TE MONTRE UN PIÈGE",
+     "voix": "je te montre un piège",
+     "t": 2.43425,
+     "end": 3.348624,
+     "words": [
+      {
+       "w": "je",
+       "t": 2.43425,
+       "d": 0.127333
+      },
+      {
+       "w": "te",
+       "t": 2.573166,
+       "d": 0.104166
+      },
+      {
+       "w": "montre",
+       "t": 2.688875,
+       "d": 0.2315
+      },
+      {
+       "w": "un",
+       "t": 2.931958,
+       "d": 0.069458
+      },
+      {
+       "w": "piège",
+       "t": 3.012958,
+       "d": 0.335666
+      }
+     ]
+    },
+    {
+     "ecran": "QUE LES MARQUES UTILISENT SUR TOI.",
+     "voix": "que les marques utilisent sur toi.",
+     "t": 3.360166,
+     "end": 4.760624,
+     "words": [
+      {
+       "w": "que",
+       "t": 3.360166,
+       "d": 0.092583
+      },
+      {
+       "w": "les",
+       "t": 3.464333,
+       "d": 0.104166
+      },
+      {
+       "w": "marques",
+       "t": 3.580083,
+       "d": 0.266208
+      },
+      {
+       "w": "utilisent",
+       "t": 3.857875,
+       "d": 0.405083
+      },
+      {
+       "w": "sur",
+       "t": 4.274541,
+       "d": 0.173625
+      },
+      {
+       "w": "toi",
+       "t": 4.459708,
+       "d": 0.300916
+      }
+     ]
+    }
+   ],
+   "start": 43.874
+  }
+ ]
+}
