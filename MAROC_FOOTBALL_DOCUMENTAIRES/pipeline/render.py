@@ -132,7 +132,7 @@ def vignette():
 
 VIG = vignette()
 RNG = np.random.default_rng(3)
-GRAIN = [RNG.normal(0, 7, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1) for _ in range(6)]
+GRAIN = [RNG.normal(0, 2.2, (H // 4, W // 4, 1)).astype(np.float32).repeat(4, 0).repeat(4, 1) for _ in range(2)]
 
 
 def grad_bg():
@@ -229,7 +229,7 @@ def render(spec, timings, maps_dir, out, only=None, fps=25):
     sents = timings["sentences"]
     segs = [s for s in timings["scenes"] if not only or s["id"] in only or s.get("next") in only]
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                           "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+                           "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M",
                            "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     fi = 0
     for sc in segs:
@@ -256,9 +256,9 @@ def render(spec, timings, maps_dir, out, only=None, fps=25):
                     ton = t0 + e.get("delay", 0.3)
                 els.append((e, ton))
             built.append((starts[pi], pend, bg, [(Elem(e, ton) if e["type"] != "counter" else (e, ton)) for e, ton in els]))
-        n = int(round((t1 - t0) * fps))
-        for i in range(n):
-            t = t0 + i / fps
+        f0, f1 = int(round(t0 * fps)), int(round(t1 * fps))
+        for i in range(f0, f1):
+            t = i / fps
             for ps, pe, bg, els in built:
                 if ps <= t < pe or (pe == t1 and t >= ps):
                     break
@@ -271,7 +271,7 @@ def render(spec, timings, maps_dir, out, only=None, fps=25):
                 else:
                     special_counter(el[0], t, el[1], canvas)
             fin = ease((t - ps) / 0.4)  # fondu d'entrée de page
-            arr = np.asarray(canvas.convert("RGB"), np.float32) * VIG * (0.25 + 0.75 * fin) + GRAIN[fi % 6]
+            arr = np.asarray(canvas.convert("RGB"), np.float32) * VIG * (0.25 + 0.75 * fin) + GRAIN[(fi // 6) % 2]
             ff.stdin.write(np.clip(arr, 0, 255).astype(np.uint8).tobytes()); fi += 1
         print(sc["id"], f"{t1-t0:.1f}s", flush=True)
     ff.stdin.close(); ff.wait()

@@ -267,5 +267,138 @@
   "all_scores": [
    100.0
   ]
+ },
+ "0a9236de88": {
+  "scene": "S04",
+  "text": "Le Maroc devient indépendant, et le championnat reprend, pour la saison 1956-1957.",
+  "file": "0a9236de88.wav",
+  "score": 100.0,
+  "heard": "Le Maroc devient indépendant et le championnat reprend pour la saison 1956-1957.",
+  "dur": 6.26,
+  "takes": 2,
+  "all_scores": [
+   85.0,
+   100.0
+  ]
+ },
+ "20a7b6eec7": {
+  "scene": "S04",
+  "text": "Le premier champion de cette nouvelle ère, c'est le Wydad.",
+  "file": "20a7b6eec7.wav",
+  "score": 100.0,
+  "heard": "Le premier champion de cette nouvelle ère, c'est le Wydad.",
+  "dur": 2.45,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "350b8b93ea": {
+  "scene": "S04",
+  "text": "Le club né pour entrer dans une piscine se retrouve en tête du football d'un pays libre.",
+  "file": "350b8b93ea.wav",
+  "score": 100.0,
+  "heard": "Le club, né pour entrer dans une piscine, se retrouve en tête du football d'un pays libre.",
+  "dur": 4.21,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "5e19650e5f": {
+  "scene": "S04",
+  "text": "Le symbole est facile, mais il est exact.",
+  "file": "5e19650e5f.wav",
+  "score": 96.2,
+  "heard": "Le symbole est fasciné, mais il est exact.",
+  "dur": 2.25,
+  "takes": 1,
+  "all_scores": [
+   96.2
+  ]
+ },
+ "f4b0c72171": {
+  "scene": "S04",
+  "text": "Le Wydad n'en est pas à son premier titre.",
+  "file": "f4b0c72171.wav",
+  "score": 96.4,
+  "heard": "Le Wiedad n'en est pas à son premier titre.",
+  "dur": 2.11,
+  "takes": 1,
+  "all_scores": [
+   96.4
+  ]
+ },
+ "eeb911d2e4": {
+  "scene": "S04",
+  "text": "Le club compte déjà plusieurs sacres de l'époque du protectorat, le premier en 1948.",
+  "file": "eeb911d2e4.wav",
+  "score": 98.6,
+  "heard": "Le club compte déjà plusieurs sacres de l'époque du Prodectora, le premier en 1948.",
+  "dur": 4.74,
+  "takes": 1,
+  "all_scores": [
+   98.6
+  ]
+ },
+ "dbc96a88a6": {
+  "scene": "S04",
+  "text": "Les registres actuels les additionnent tous.",
+  "file": "dbc96a88a6.wav",
+  "score": 94.0,
+  "heard": "Les registres actuels, les additions tous.",
+  "dur": 2.15,
+  "takes": 1,
+  "all_scores": [
+   94.0
+  ]
+ },
+ "9f09128638": {
+  "scene": "S04",
+  "text": "C'est de là que vient le total dont on parlera plus loin.",
+  "file": "9f09128638.wav",
+  "score": 100.0,
+  "heard": "C'est de là que vient le total dont on parlera plus loin.",
+  "dur": 3.43,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "d948c15ed8": {
+  "scene": "S04b",
+  "text": "Cette même saison 1956-1957 voit naître autre chose : le premier derby face au Raja.",
+  "file": "d948c15ed8.wav",
+  "score": 100.0,
+  "heard": "Cette même saison 1956-1957 voit naître autre chose, le premier derby face au raja.",
+  "dur": 8.45,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "f49652b4bf": {
+  "scene": "S04b",
+  "text": "Le Raja est fondé en 1949, dans la même ville.",
+  "file": "f49652b4bf.wav",
+  "score": 100.0,
+  "heard": "Le Raja est fondé en 1949 dans la même ville.",
+  "dur": 3.6,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "169f40ebb8": {
+  "scene": "S04b",
+  "text": "Le premier match entre les deux clubs revient au Raja, un à zéro.",
+  "file": "169f40ebb8.wav",
+  "score": 96.8,
+  "heard": "Le premier match entre les deux clubs revient au Raja à la zéro.",
+  "dur": 3.89,
+  "takes": 1,
+  "all_scores": [
+   96.8
+  ]
  }
 }

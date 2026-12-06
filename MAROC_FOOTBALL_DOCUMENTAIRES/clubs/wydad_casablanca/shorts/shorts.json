@@ -1,0 +1,5 @@
+[
+ {"id": "short1_ne_dans_l_eau", "title": "Le Wydad est né dans l'eau", "from": ["S02", 0], "to": ["S02", 5]},
+ {"id": "short2_el_karti_2017", "title": "2017 : 69e minute", "from": ["S08", 3], "to": ["S08", 10]},
+ {"id": "short3_rades_2019", "title": "Radès 2019 : ce qui s'est passé", "from": ["S09", 2], "to": ["S09", 12]}
+]

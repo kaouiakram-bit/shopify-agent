@@ -10,6 +10,7 @@ import numpy as np
 ap = argparse.ArgumentParser()
 ap.add_argument("tsv"); ap.add_argument("takes"); ap.add_argument("out")
 ap.add_argument("--tempo", type=float, default=0.9)
+ap.add_argument("--scenes", default="")
 a = ap.parse_args()
 SR = 48000
 LEAD = 1.0            # silence au tout début
@@ -26,6 +27,8 @@ def load(path):
 
 
 rows = [l.rstrip("\n").split("\t") for l in open(a.tsv, encoding="utf-8") if l.strip()]
+if a.scenes:
+    rows = [r for r in rows if r[0] in a.scenes.split(",")]
 man = json.load(open(os.path.join(a.takes, "manifest.json")))
 chunks, t = [np.zeros(int(LEAD * SR), np.float32)], LEAD
 sentences, scenes = [], []

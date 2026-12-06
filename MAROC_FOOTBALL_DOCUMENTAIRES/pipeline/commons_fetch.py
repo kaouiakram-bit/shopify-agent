@@ -7,7 +7,7 @@ queries.tsv : clé<TAB>requête<TAB>nombre
 import urllib.error, csv, json, os, re, sys, time, urllib.parse, urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "DocFootMarocPipeline/0.1 (documentary research; contact via project)"}
+UA = {"User-Agent": "DocFootMarocPipeline/0.1 (https://github.com/kaouiakram-bit/shopify-agent)"}
 OK = re.compile(r"^(public domain|pd|cc0|cc[- ]by(-sa)?[- ]?\d)", re.I)
 
 
@@ -42,6 +42,7 @@ def main(qfile, outdir, reg):
         r = get(dict(action="query", generator="search", gsrsearch=f"{q} filetype:bitmap",
                      gsrnamespace=6, gsrlimit=30, prop="imageinfo",
                      iiprop="url|extmetadata|size|mime", iiurlwidth=1280))
+        time.sleep(4)
         pages = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
         got = 0
         for p in pages:
