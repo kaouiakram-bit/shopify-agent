@@ -35,10 +35,18 @@ for c in claims:
         for s in (c["source1"], c["source2"]):
             for part in s.split(" ; "):
                 part = part.strip()
-                if part and part not in src and "Wikipédia" not in part:
+                if part and part not in src and "Wikipédia" not in part and "ci-dessus" not in part and "(lien C" not in part and "raw/" not in part and "non conservée" not in part:
                     src.append(part)
 music = list(csv.DictReader(open(os.path.join(club, "music/credits.csv"), encoding="utf-8")))
 
+# version compacte : une ligne par publication, URL quand on l'a
+names = []
+for part in src:
+    n = part.split(" - ")[0].split(" (")[0].strip()
+    url = part.split(" - ", 1)[1].strip() if " - http" in part else ""
+    if not any(n == x[0] for x in names):
+        names.append((n, url))
+src = [f"{n} {u}".strip() for n, u in names]
 desc = f"""En 1937, à Casablanca, des Marocains fondent un club pour pouvoir entrer dans une piscine. Quatre-vingt-neuf ans plus tard, le Wydad détient le record de titres de champion du Maroc, trois titres de champion d'Afrique… et une finale qui s'est terminée devant le Tribunal arbitral du sport.
 
 L'histoire du Wydad Athletic Club, de 1937 à la saison 2025-2026, racontée faits vérifiés à l'appui.
@@ -65,3 +73,4 @@ Visuels : graphiques, cartes et animations générés pour ce film. Aucune image
 """
 open(os.path.join(club, "youtube/description.md"), "w", encoding="utf-8").write(desc)
 print(len(desc), "caractères ;", len(chapters), "chapitres")
+assert len(desc) <= 5000, "description trop longue pour YouTube"

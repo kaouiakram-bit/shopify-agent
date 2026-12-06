@@ -4,13 +4,13 @@
   "steps": {
     "3_recherche": "fait: claims.csv (36 lignes) + dossier.md",
     "4_scenario": "fait: script v2 relu par sous-agent indépendant, corrections appliquées (1355 mots)",
-    "5_voix": "en cours: Chatterbox OK, voix fictive Atlas, génération phrase par phrase avec contrôle ASR",
+    "5_voix": "fait: 140 phrases, meilleure prise par ASR, 2 noms propres à réécouter",
     "6_visuels": "fait (code): render.py + visual_spec.py testés sur S01/S10 ; photos Commons bloquées (429)",
-    "7_musique": "fait: 5 pistes Kevin MacLeod CC BY 4.0 + credits.csv ; mix_audio.py écrit",
-    "8_montage": "à faire après la voix",
-    "9_youtube": "partiel: miniature, titres, mots-clés, commentaire épinglé ; description générée après montage",
+    "7_musique": "fait: mix -14 LUFS, atténuation sous la voix",
+    "8_montage": "en cours: rendu 1080p + srt (159 sous-titres) ; durée 10:21",
+    "9_youtube": "fait: miniature, 5 titres, description (chapitres, sources, crédits) 4537 car., mots-clés, commentaire épinglé",
     "10_shorts": "à faire",
     "11_qa": "à faire"
   },
-  "next": "attendre fin TTS -> assemble_audio -> render -> mix -> mux -> QA"
+  "next": "fin du rendu -> mux -> shorts -> QA -> corrections"
 }

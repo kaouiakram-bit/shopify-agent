@@ -19,7 +19,12 @@ def for_tts(t: str) -> str:
     t = re.sub(r"\b\d+\b", _num, t)
     return t
 
+def _ord(m):
+    return num2words(int(m.group(1)), lang="fr", to="ordinal")
+
+
 def for_compare(t: str) -> str:
+    t = re.sub(r"\b(\d+)(?:e|ème|eme)\b", _ord, t)
     t = for_tts(t).lower()
     t = unicodedata.normalize("NFD", t)
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")

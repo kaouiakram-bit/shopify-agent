@@ -400,5 +400,1337 @@
   "all_scores": [
    96.8
   ]
+ },
+ "b868105983": {
+  "scene": "S04b",
+  "text": "Casablanca vient de trouver sa grande rivalité.",
+  "file": "b868105983.wav",
+  "score": 92.5,
+  "heard": "Kaza Blanka vient de trouver sa grande rivalité.",
+  "dur": 2.69,
+  "takes": 1,
+  "all_scores": [
+   92.5
+  ]
+ },
+ "08f6a144f8": {
+  "scene": "S04b",
+  "text": "Dans ce film, le Raja restera surtout une présence en arrière-plan.",
+  "file": "08f6a144f8.wav",
+  "score": 100.0,
+  "heard": "Dans ce film, le raja restera surtout une présence en arrière-plan.",
+  "dur": 3.26,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "da458ef051": {
+  "scene": "S04b",
+  "text": "Mais à Casablanca, on ne parle jamais tout à fait du Wydad sans penser à l'autre.",
+  "file": "da458ef051.wav",
+  "score": 98.1,
+  "heard": "Mais à Casablanca, on ne parle jamais tout à fait du weedad sans penser à l'autre.",
+  "dur": 3.88,
+  "takes": 1,
+  "all_scores": [
+   98.1
+  ]
+ },
+ "2ae0ebe110": {
+  "scene": "S05",
+  "text": "À la fin des années soixante-dix, un nom s'installe dans les buts du Wydad : Badou Zaki.",
+  "file": "2ae0ebe110.wav",
+  "score": 93.4,
+  "heard": "À la fin des années 70, un on se installe dans les buts de Ridad, Badouzaki.",
+  "dur": 4.32,
+  "takes": 1,
+  "all_scores": [
+   93.4
+  ]
+ },
+ "678c8ba88b": {
+  "scene": "S05",
+  "text": "Il garde la cage du club de 1978 à 1986.",
+  "file": "678c8ba88b.wav",
+  "score": 100.0,
+  "heard": "Il garde la cage du club de 1978 à 1986.",
+  "dur": 4.62,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "adb2133dea": {
+  "scene": "S05",
+  "text": "La même année, en 1986, il dispute la Coupe du monde avec la sélection marocaine.",
+  "file": "adb2133dea.wav",
+  "score": 100.0,
+  "heard": "La même année, en 1986, il dispute la Coupe du Monde avec la sélection marocaine.",
+  "dur": 5.85,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "a62b59bb6e": {
+  "scene": "S05",
+  "text": "Et en 1986 encore, il reçoit le Ballon d'or africain.",
+  "file": "a62b59bb6e.wav",
+  "score": 93.5,
+  "heard": "et en 1986 encore, il reçoit le ballon d'or africain, en millier.",
+  "dur": 4.79,
+  "takes": 1,
+  "all_scores": [
+   93.5
+  ]
+ },
+ "2e8a1ef692": {
+  "scene": "S05",
+  "text": "Un gardien de but, désigné meilleur joueur africain de l'année.",
+  "file": "2e8a1ef692.wav",
+  "score": 99.2,
+  "heard": "un gardien de but, désigner meilleur joueur africain de l'année.",
+  "dur": 3.28,
+  "takes": 1,
+  "all_scores": [
+   99.2
+  ]
+ },
+ "90d8aea010": {
+  "scene": "S06",
+  "text": "Le premier titre continental du Wydad, il faudra l'attendre jusqu'en 1992.",
+  "file": "90d8aea010.wav",
+  "score": 97.1,
+  "heard": "Le premier titre continental du Redad, il faudrait l'attendre jusqu'en 1992.",
+  "dur": 4.85,
+  "takes": 1,
+  "all_scores": [
+   97.1
+  ]
+ },
+ "01281a75d5": {
+  "scene": "S06",
+  "text": "Finale de la Coupe d'Afrique des clubs champions, face à Al-Hilal, le club soudanais.",
+  "file": "01281a75d5.wav",
+  "score": 90.4,
+  "heard": "finit un de la Coupe d'Afrique des Côtes-Champions face à Al-Illal, le club soudanais.",
+  "dur": 3.71,
+  "takes": 1,
+  "all_scores": [
+   90.4
+  ]
+ },
+ "5c4918f410": {
+  "scene": "S06",
+  "text": "Match aller à Casablanca : deux à zéro pour le Wydad.",
+  "file": "5c4918f410.wav",
+  "score": 92.2,
+  "heard": "Match allait à Casablanca, 2 à 0 pour le Wiedad.",
+  "dur": 2.98,
+  "takes": 1,
+  "all_scores": [
+   92.2
+  ]
+ },
+ "cec3dc9c58": {
+  "scene": "S06",
+  "text": "Match retour à Omdurman : zéro à zéro.",
+  "file": "cec3dc9c58.wav",
+  "score": 90.1,
+  "heard": "Match retour à on-dioman, 0 à 0.",
+  "dur": 3.11,
+  "takes": 1,
+  "all_scores": [
+   90.1
+  ]
+ },
+ "6a39aed7c0": {
+  "scene": "S06",
+  "text": "Pas de but au retour, et il n'en fallait pas.",
+  "file": "6a39aed7c0.wav",
+  "score": 100.0,
+  "heard": "Pas de but au retour et il n'en fallait pas.",
+  "dur": 2.05,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "3b848f20c0": {
+  "scene": "S06",
+  "text": "Le Wydad tient son premier titre africain.",
+  "file": "3b848f20c0.wav",
+  "score": 95.2,
+  "heard": "Le weed ad tient son premier titre africain.",
+  "dur": 2.28,
+  "takes": 1,
+  "all_scores": [
+   95.2
+  ]
+ },
+ "6d67b7c75b": {
+  "scene": "S07",
+  "text": "Dix ans plus tard, autre compétition, autre adversaire.",
+  "file": "6d67b7c75b.wav",
+  "score": 100.0,
+  "heard": "Dix ans plus tard, autre compétition, autre adversaire.",
+  "dur": 3.45,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "0cb7d04d9d": {
+  "scene": "S07",
+  "text": "La Coupe des vainqueurs de coupe africaine oppose le Wydad aux Ghanéens d'Asante Kotoko.",
+  "file": "0cb7d04d9d.wav",
+  "score": 90.7,
+  "heard": "La coupe des vainqueurs de coupe africaine oppose le Waidad au gagnéant Dazan Tkotoko.",
+  "dur": 4.39,
+  "takes": 1,
+  "all_scores": [
+   90.7
+  ]
+ },
+ "75c8d873fc": {
+  "scene": "S07",
+  "text": "À Casablanca, le Wydad gagne un à zéro.",
+  "file": "75c8d873fc.wav",
+  "score": 94.6,
+  "heard": "A Casablanca, le WIDAC gagne 1 à 0.",
+  "dur": 2.66,
+  "takes": 1,
+  "all_scores": [
+   94.6
+  ]
+ },
+ "1b13f17e6f": {
+  "scene": "S07",
+  "text": "À Kumasi, il perd deux à un.",
+  "file": "1b13f17e6f.wav",
+  "score": 98.0,
+  "heard": "Akumasi, il perd 2 à 1.",
+  "dur": 1.93,
+  "takes": 1,
+  "all_scores": [
+   98.0
+  ]
+ },
+ "ae1a3bf3cb": {
+  "scene": "S07",
+  "text": "Deux buts partout sur l'ensemble des deux matchs.",
+  "file": "ae1a3bf3cb.wav",
+  "score": 100.0,
+  "heard": "deux buts partout sur l'ensemble des deux matchs.",
+  "dur": 2.29,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "725934f659": {
+  "scene": "S07",
+  "text": "Ce qui fait la différence, c'est ce but marqué au Ghana.",
+  "file": "725934f659.wav",
+  "score": 100.0,
+  "heard": "Ce qui fait la différence, c'est ce but marqué au Ghana.",
+  "dur": 3.2,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "5d44f505ad": {
+  "scene": "S07",
+  "text": "À égalité, la règle des buts à l'extérieur départage les deux équipes.",
+  "file": "5d44f505ad.wav",
+  "score": 94.9,
+  "heard": "A égalité, la règle débute à l'extérieur des partages les deux équipes.",
+  "dur": 3.65,
+  "takes": 1,
+  "all_scores": [
+   94.9
+  ]
+ },
+ "6cfe2a5179": {
+  "scene": "S07",
+  "text": "Le Wydad repart avec le trophée.",
+  "file": "6cfe2a5179.wav",
+  "score": 93.8,
+  "heard": "le wide ad repart avec le trophée.",
+  "dur": 2.08,
+  "takes": 3,
+  "all_scores": [
+   86.2,
+   82.5,
+   93.8
+  ]
+ },
+ "c7912d0eb5": {
+  "scene": "S08",
+  "text": "Il faut ensuite attendre 2017 pour revoir le Wydad au sommet de l'Afrique.",
+  "file": "c7912d0eb5.wav",
+  "score": 98.3,
+  "heard": "Il faut ensuite attendre 2017 pour revoir le weedad au sommet de l'Afrique.",
+  "dur": 3.87,
+  "takes": 1,
+  "all_scores": [
+   98.3
+  ]
+ },
+ "a92e69524c": {
+  "scene": "S08",
+  "text": "La compétition s'appelle désormais Ligue des champions de la CAF.",
+  "file": "a92e69524c.wav",
+  "score": 97.7,
+  "heard": "La compétition s'appelle désormais « League » des champions de la CAF.",
+  "dur": 3.43,
+  "takes": 1,
+  "all_scores": [
+   97.7
+  ]
+ },
+ "f8a3bb33ec": {
+  "scene": "S08",
+  "text": "En finale, l'adversaire est Al Ahly, le club égyptien.",
+  "file": "f8a3bb33ec.wav",
+  "score": 93.2,
+  "heard": "En finale, l'adversaire est à la lit. Le club égyptien.",
+  "dur": 3.6,
+  "takes": 3,
+  "all_scores": [
+   78.2,
+   89.1,
+   93.2
+  ]
+ },
+ "5270270f00": {
+  "scene": "S08",
+  "text": "À l'aller, à Borg El Arab, près d'Alexandrie, les deux équipes font un à un.",
+  "file": "5270270f00.wav",
+  "score": 91.0,
+  "heard": "A l'allée, à bord et la habe près d'Alexandrie, les deux équipes font un un.",
+  "dur": 4.36,
+  "takes": 1,
+  "all_scores": [
+   91.0
+  ]
+ },
+ "918d4d55af": {
+  "scene": "S08",
+  "text": "Tout se joue au retour, à Casablanca.",
+  "file": "918d4d55af.wav",
+  "score": 100.0,
+  "heard": "Tout se joue au retour à Casablanca.",
+  "dur": 3.0,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "252374f7aa": {
+  "scene": "S08",
+  "text": "Soixante-neuvième minute.",
+  "file": "252374f7aa.wav",
+  "score": 100.0,
+  "heard": "69e minute.",
+  "dur": 1.26,
+  "takes": 3,
+  "all_scores": [
+   50.0,
+   50.0,
+   43.8
+  ]
+ },
+ "529df2667f": {
+  "scene": "S08",
+  "text": "Achraf Bencharki centre.",
+  "file": "529df2667f.wav",
+  "score": 83.3,
+  "heard": "à Crave Bencharqui Centre.",
+  "dur": 1.35,
+  "takes": 6,
+  "all_scores": [
+   76.0,
+   75.6,
+   68.0,
+   83.3,
+   73.5,
+   46.8
+  ]
+ },
+ "63b06e988b": {
+  "scene": "S08",
+  "text": "Walid El Karti marque.",
+  "file": "63b06e988b.wav",
+  "score": 87.2,
+  "heard": "Walid El-Kartimark.",
+  "dur": 1.43,
+  "takes": 6,
+  "all_scores": [
+   60.6,
+   87.2,
+   87.2,
+   73.2,
+   78.0,
+   71.8
+  ]
+ },
+ "09604b734e": {
+  "scene": "S08",
+  "text": "Un à zéro.",
+  "file": "09604b734e.wav",
+  "score": 100.0,
+  "heard": "Un à zéro.",
+  "dur": 0.65,
+  "takes": 3,
+  "all_scores": [
+   55.0,
+   18.3,
+   100.0
+  ]
+ },
+ "128645e351": {
+  "scene": "S08",
+  "text": "Le score ne bougera plus.",
+  "file": "128645e351.wav",
+  "score": 100.0,
+  "heard": "Le score ne bougera plus.",
+  "dur": 1.21,
+  "takes": 2,
+  "all_scores": [
+   86.3,
+   100.0
+  ]
+ },
+ "db058a5cf8": {
+  "scene": "S08",
+  "text": "Vingt-cinq ans après 1992, le Wydad est de nouveau champion d'Afrique.",
+  "file": "db058a5cf8.wav",
+  "score": 98.5,
+  "heard": "25 ans après 1992, le Wiedad est de nouveau champion d'Afrique.",
+  "dur": 4.67,
+  "takes": 1,
+  "all_scores": [
+   98.5
+  ]
+ },
+ "4d5fd6ca10": {
+  "scene": "S08",
+  "text": "Ce titre ouvre la porte du Mondial des clubs, organisé cette année-là aux Émirats arabes unis.",
+  "file": "4d5fd6ca10.wav",
+  "score": 92.4,
+  "heard": "Ce titre ouvre la porte du mondial des clubs, organisée cette année-là aux Imihah à Harab-Uni.",
+  "dur": 5.02,
+  "takes": 1,
+  "all_scores": [
+   92.4
+  ]
+ },
+ "e4ed181c49": {
+  "scene": "S08",
+  "text": "Le premier match, face aux Mexicains de Pachuca, part en prolongation.",
+  "file": "e4ed181c49.wav",
+  "score": 96.2,
+  "heard": "Le premier match face aux Mexicains de Bashuca par en prolongation.",
+  "dur": 3.53,
+  "takes": 1,
+  "all_scores": [
+   96.2
+  ]
+ },
+ "4400278216": {
+  "scene": "S08",
+  "text": "Le Wydad perd un à zéro.",
+  "file": "4400278216.wav",
+  "score": 93.3,
+  "heard": "Le WIDAD PER 1 à 0.",
+  "dur": 1.86,
+  "takes": 3,
+  "all_scores": [
+   78.3,
+   65.3,
+   93.3
+  ]
+ },
+ "5628dc07ab": {
+  "scene": "S08",
+  "text": "Trois jours plus tard, dans le match pour la cinquième place, les Japonais d'Urawa gagnent trois à deux.",
+  "file": "5628dc07ab.wav",
+  "score": 97.0,
+  "heard": "Trois jours plus tard, dans le match ou la cinquième place, les Japonais du Rawa gagnent 3-2.",
+  "dur": 4.84,
+  "takes": 1,
+  "all_scores": [
+   97.0
+  ]
+ },
+ "49548b7476": {
+  "scene": "S08",
+  "text": "Deux matchs, deux défaites.",
+  "file": "49548b7476.wav",
+  "score": 98.0,
+  "heard": "Deux matchs, deux défaits.",
+  "dur": 1.78,
+  "takes": 1,
+  "all_scores": [
+   98.0
+  ]
+ },
+ "638e26450b": {
+  "scene": "S08",
+  "text": "Sur le moment, ça ressemble à un apprentissage.",
+  "file": "638e26450b.wav",
+  "score": 100.0,
+  "heard": "Sur le moment, ça ressemble à un apprentissage.",
+  "dur": 2.34,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "0a07431841": {
+  "scene": "S09",
+  "text": "Deux ans plus tard, nouvelle finale, contre l'Espérance de Tunis.",
+  "file": "0a07431841.wav",
+  "score": 100.0,
+  "heard": "deux ans plus tard, nouvelle finale, contre l'espérance de Tunis.",
+  "dur": 3.29,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "9df9a390ed": {
+  "scene": "S09",
+  "text": "Et cette fois, l'histoire ne se règle pas sur le terrain.",
+  "file": "9df9a390ed.wav",
+  "score": 94.5,
+  "heard": "Et cette fois, l'histoire ne se fagre pas sur le terrain.",
+  "dur": 2.49,
+  "takes": 1,
+  "all_scores": [
+   94.5
+  ]
+ },
+ "c3884e6c15": {
+  "scene": "S09",
+  "text": "Match retour à Radès.",
+  "file": "c3884e6c15.wav",
+  "score": 95.0,
+  "heard": "match retour à Radet",
+  "dur": 1.5,
+  "takes": 2,
+  "all_scores": [
+   81.0,
+   95.0
+  ]
+ },
+ "f849ed7bac": {
+  "scene": "S09",
+  "text": "Le Wydad marque un but.",
+  "file": "f849ed7bac.wav",
+  "score": 91.3,
+  "heard": "Le weed-ad marque un but.",
+  "dur": 1.53,
+  "takes": 3,
+  "all_scores": [
+   80.9,
+   53.7,
+   91.3
+  ]
+ },
+ "07b3dd924c": {
+  "scene": "S09",
+  "text": "L'arbitre le refuse.",
+  "file": "07b3dd924c.wav",
+  "score": 100.0,
+  "heard": "L'arbitre le refuse.",
+  "dur": 1.2,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "a4cf32a1ed": {
+  "scene": "S09",
+  "text": "L'assistance vidéo, elle, ne fonctionne pas ce soir-là.",
+  "file": "a4cf32a1ed.wav",
+  "score": 100.0,
+  "heard": "L'assistance vidéo, elle, ne fonctionne pas ce soir-là.",
+  "dur": 3.04,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "aace1fcf7b": {
+  "scene": "S09",
+  "text": "Le Wydad refuse de reprendre le jeu.",
+  "file": "aace1fcf7b.wav",
+  "score": 94.4,
+  "heard": "Le Wai Dad refuse de reprendre le jeu.",
+  "dur": 1.85,
+  "takes": 1,
+  "all_scores": [
+   94.4
+  ]
+ },
+ "ab200e8f9a": {
+  "scene": "S09",
+  "text": "Ce qui suit dure plus d'un an, et se joue loin des pelouses.",
+  "file": "ab200e8f9a.wav",
+  "score": 92.8,
+  "heard": "Ceux qui suivent durent plus d'un an et se jouent loin des pelouses.",
+  "dur": 3.1,
+  "takes": 1,
+  "all_scores": [
+   92.8
+  ]
+ },
+ "7d14c8c131": {
+  "scene": "S09",
+  "text": "La CAF ordonne d'abord que le match soit rejoué.",
+  "file": "7d14c8c131.wav",
+  "score": 97.9,
+  "heard": "La CA fordonne d'abord que le match soit rejoué.",
+  "dur": 2.15,
+  "takes": 1,
+  "all_scores": [
+   97.9
+  ]
+ },
+ "405e4d3a0c": {
+  "scene": "S09",
+  "text": "Le Tribunal arbitral du sport annule cette décision le 31 juillet 2019.",
+  "file": "405e4d3a0c.wav",
+  "score": 97.8,
+  "heard": "Le tribunal arbitral du Sporanul, cette décision le 30 et un juillet 2019.",
+  "dur": 4.24,
+  "takes": 1,
+  "all_scores": [
+   97.8
+  ]
+ },
+ "c3991c722b": {
+  "scene": "S09",
+  "text": "Le Wydad saisit à son tour le Tribunal arbitral du sport.",
+  "file": "c3991c722b.wav",
+  "score": 93.1,
+  "heard": "Le White Ads saisit à son tour le tribunal arbitral du sport.",
+  "dur": 3.18,
+  "takes": 1,
+  "all_scores": [
+   93.1
+  ]
+ },
+ "7dd7b10f45": {
+  "scene": "S09",
+  "text": "Le 18 septembre 2020, son appel est rejeté.",
+  "file": "7dd7b10f45.wav",
+  "score": 100.0,
+  "heard": "Le 18 septembre 2020, son appel est rejeté.",
+  "dur": 3.05,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "92f0d5c56e": {
+  "scene": "S09",
+  "text": "Le titre reste à l'Espérance.",
+  "file": "92f0d5c56e.wav",
+  "score": 100.0,
+  "heard": "Le titre reste à l'espérance.",
+  "dur": 1.47,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "9c3ea3ae56": {
+  "scene": "S09",
+  "text": "Ce soir-là, à Radès, le match n'est pas allé à son terme.",
+  "file": "9c3ea3ae56.wav",
+  "score": 98.1,
+  "heard": "Ce soir-là, à Radet, le match n'est pas allé à son terme.",
+  "dur": 2.89,
+  "takes": 1,
+  "all_scores": [
+   98.1
+  ]
+ },
+ "2870398cce": {
+  "scene": "S09",
+  "text": "Les instances ont tranché.",
+  "file": "2870398cce.wav",
+  "score": 90.2,
+  "heard": "Les instants sont tranchés.",
+  "dur": 1.14,
+  "takes": 1,
+  "all_scores": [
+   90.2
+  ]
+ },
+ "76f6ce3752": {
+  "scene": "S09",
+  "text": "Le dossier est clos.",
+  "file": "76f6ce3752.wav",
+  "score": 100.0,
+  "heard": "Le dossier est clos.",
+  "dur": 1.01,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "7a3deb1d92": {
+  "scene": "S10",
+  "text": "Le 30 mai 2022, le Wydad retrouve une finale de Ligue des champions.",
+  "file": "7a3deb1d92.wav",
+  "score": 96.0,
+  "heard": "Le 30 mai 2022, Loïdade retrouve une finale de ligue des champions.",
+  "dur": 4.32,
+  "takes": 1,
+  "all_scores": [
+   96.0
+  ]
+ },
+ "8c0165de03": {
+  "scene": "S10",
+  "text": "Cette fois, pas d'aller-retour.",
+  "file": "8c0165de03.wav",
+  "score": 100.0,
+  "heard": "Cette fois, pas d'aller retour.",
+  "dur": 1.67,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "ccaed10177": {
+  "scene": "S10",
+  "text": "Un seul match, au stade Mohammed-V de Casablanca.",
+  "file": "ccaed10177.wav",
+  "score": 99.0,
+  "heard": "Un seul match au stade Mohamed 5 de Casablanca.",
+  "dur": 3.21,
+  "takes": 1,
+  "all_scores": [
+   99.0
+  ]
+ },
+ "b0c1a3924b": {
+  "scene": "S10",
+  "text": "Trois ans après Radès, le Wydad a l'occasion de gagner une finale sur le terrain, et nulle part ailleurs.",
+  "file": "b0c1a3924b.wav",
+  "score": 94.6,
+  "heard": "3 ans après Radet, Louis Dade a l'occasion de gagner une finale sur le terrain et nulle  par ailleurs.",
+  "dur": 5.08,
+  "takes": 1,
+  "all_scores": [
+   94.6
+  ]
+ },
+ "ddf78105cd": {
+  "scene": "S10",
+  "text": "En face, encore Al Ahly.",
+  "file": "ddf78105cd.wav",
+  "score": 90.9,
+  "heard": "En face, encore à l'Ali.",
+  "dur": 1.87,
+  "takes": 2,
+  "all_scores": [
+   84.4,
+   90.9
+  ]
+ },
+ "266a827f88": {
+  "scene": "S10",
+  "text": "Quinzième minute : Zouhair El Moutaraji ouvre le score.",
+  "file": "266a827f88.wav",
+  "score": 88.4,
+  "heard": "15e minute, Zuhair El-Moutaragi ouvre le score.",
+  "dur": 3.75,
+  "takes": 3,
+  "all_scores": [
+   79.6,
+   81.2,
+   88.4
+  ]
+ },
+ "40203eb8fc": {
+  "scene": "S10",
+  "text": "Quarante-huitième minute : le même El Moutaraji double la mise.",
+  "file": "40203eb8fc.wav",
+  "score": 97.5,
+  "heard": "48e minute, le même Helmut Harajhi double la mise.",
+  "dur": 3.4,
+  "takes": 3,
+  "all_scores": [
+   76.5,
+   79.2,
+   78.9
+  ]
+ },
+ "d5c8242bec": {
+  "scene": "S10",
+  "text": "Deux à zéro.",
+  "file": "d5c8242bec.wav",
+  "score": 100.0,
+  "heard": "2 à 0.",
+  "dur": 0.86,
+  "takes": 2,
+  "all_scores": [
+   85.0,
+   100.0
+  ]
+ },
+ "e4f9aaab59": {
+  "scene": "S10",
+  "text": "Le Wydad est champion d'Afrique pour la troisième fois.",
+  "file": "e4f9aaab59.wav",
+  "score": 98.1,
+  "heard": "Le WIDAD est champion d'Afrique pour la troisième fois.",
+  "dur": 2.43,
+  "takes": 3,
+  "all_scores": [
+   79.4,
+   77.7,
+   98.1
+  ]
+ },
+ "ea212a1177": {
+  "scene": "S10",
+  "text": "Sur le banc, un entraîneur dont le nom va bientôt dépasser le club : Walid Regragui.",
+  "file": "ea212a1177.wav",
+  "score": 97.5,
+  "heard": "Sur le banc, un entraîneur dont le nom va bientôt dépasser le club Walid Rughragi.",
+  "dur": 4.97,
+  "takes": 1,
+  "all_scores": [
+   97.5
+  ]
+ },
+ "a3ad541c81": {
+  "scene": "S10",
+  "text": "La même année, le Wydad remporte aussi le championnat du Maroc.",
+  "file": "a3ad541c81.wav",
+  "score": 93.5,
+  "heard": "La même année, Louis-Dade remporte aussi le championnat du Maroc.",
+  "dur": 3.07,
+  "takes": 1,
+  "all_scores": [
+   93.5
+  ]
+ },
+ "6dd8047967": {
+  "scene": "S10",
+  "text": "C'est son vingt-deuxième titre national, un record.",
+  "file": "6dd8047967.wav",
+  "score": 100.0,
+  "heard": "C'est son 22e titre national, un record.",
+  "dur": 2.47,
+  "takes": 3,
+  "all_scores": [
+   84.7,
+   84.7,
+   84.7
+  ]
+ },
+ "7aae0d47c0": {
+  "scene": "S10",
+  "text": "Ce titre de 2022 n'arrive pas seul.",
+  "file": "7aae0d47c0.wav",
+  "score": 100.0,
+  "heard": "Ce titre de 2022 n'arrive pas seul.",
+  "dur": 2.33,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "888e26eb2f": {
+  "scene": "S10",
+  "text": "Le Wydad a aussi été champion en 2015, en 2017, en 2019 et en 2021.",
+  "file": "888e26eb2f.wav",
+  "score": 94.6,
+  "heard": "Le White Dada aussi était champion en 2015, en 2017, en 2019 et en 2021.  Un.",
+  "dur": 5.83,
+  "takes": 1,
+  "all_scores": [
+   94.6
+  ]
+ },
+ "13725a3b1f": {
+  "scene": "S10",
+  "text": "Cinq championnats en huit saisons.",
+  "file": "13725a3b1f.wav",
+  "score": 100.0,
+  "heard": "5 championnats en 8 saisons.",
+  "dur": 2.12,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "28414dfecd": {
+  "scene": "S10",
+  "text": "En juillet, Regragui quitte le club.",
+  "file": "28414dfecd.wav",
+  "score": 94.3,
+  "heard": "En juillet, Roger Agui quitte le club.",
+  "dur": 2.03,
+  "takes": 2,
+  "all_scores": [
+   87.9,
+   94.3
+  ]
+ },
+ "4bbacaa38e": {
+  "scene": "S10",
+  "text": "Fin août, il devient sélectionneur du Maroc.",
+  "file": "4bbacaa38e.wav",
+  "score": 100.0,
+  "heard": "fin août, il devient sélectionneur du Maroc.",
+  "dur": 2.67,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "90e8bfd86f": {
+  "scene": "S10",
+  "text": "Quelques mois plus tard, au Qatar, son équipe devient la première sélection africaine à atteindre une demi-finale de Coupe du monde.",
+  "file": "90e8bfd86f.wav",
+  "score": 95.3,
+  "heard": "Quelques mois plus tard, Okata, son équipe devient la première sélection africaine  à atteindre notre demi-final de Coupe du Monde.",
+  "dur": 6.0,
+  "takes": 1,
+  "all_scores": [
+   95.3
+  ]
+ },
+ "fe18c9da9b": {
+  "scene": "S10",
+  "text": "La France l'arrête là, deux à zéro.",
+  "file": "fe18c9da9b.wav",
+  "score": 100.0,
+  "heard": "La France l'arrête là, 2 à 0.",
+  "dur": 1.9,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "2e384652a9": {
+  "scene": "S11",
+  "text": "Un an plus tard, les deux clubs se retrouvent.",
+  "file": "2e384652a9.wav",
+  "score": 100.0,
+  "heard": "Un an plus tard, les deux clubs se retrouvent.",
+  "dur": 2.49,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "b77edd572b": {
+  "scene": "S11",
+  "text": "Encore.",
+  "file": "b77edd572b.wav",
+  "score": 100.0,
+  "heard": "encore.",
+  "dur": 0.54,
+  "takes": 4,
+  "all_scores": [
+   85.0,
+   85.0,
+   85.0,
+   100.0
+  ]
+ },
+ "1c5d786ec0": {
+  "scene": "S11",
+  "text": "Finale 2023.",
+  "file": "1c5d786ec0.wav",
+  "score": 100.0,
+  "heard": "Finale 2023",
+  "dur": 1.4,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "16f98045c8": {
+  "scene": "S11",
+  "text": "Al Ahly contre le Wydad, leur troisième finale l'un contre l'autre depuis 2017.",
+  "file": "16f98045c8.wav",
+  "score": 94.6,
+  "heard": "à la LIS contre le WIDAD, leur troisième final l'un contre l'autre depuis 2017.",
+  "dur": 4.73,
+  "takes": 1,
+  "all_scores": [
+   94.6
+  ]
+ },
+ "74de1cfdde": {
+  "scene": "S11",
+  "text": "Au Caire, Al Ahly gagne deux à un.",
+  "file": "74de1cfdde.wav",
+  "score": 91.8,
+  "heard": "Au Caire, Al-Ali Gagne 2-1.",
+  "dur": 2.52,
+  "takes": 5,
+  "all_scores": [
+   82.5,
+   77.4,
+   72.1,
+   67.9,
+   91.8
+  ]
+ },
+ "027c77b69a": {
+  "scene": "S11",
+  "text": "Le 11 juin 2023, à Casablanca, c'est un partout.",
+  "file": "027c77b69a.wav",
+  "score": 97.7,
+  "heard": "Le 11 juin 2023 à Casablanca, c'est à partout.",
+  "dur": 3.99,
+  "takes": 1,
+  "all_scores": [
+   97.7
+  ]
+ },
+ "87c0070bf3": {
+  "scene": "S11",
+  "text": "Trois buts à deux au total, pour les Égyptiens.",
+  "file": "87c0070bf3.wav",
+  "score": 100.0,
+  "heard": "3 buts à deux au total pour les Égyptiens.",
+  "dur": 1.99,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "74c7db85ca": {
+  "scene": "S11",
+  "text": "Cette fois, la coupe part au Caire.",
+  "file": "74c7db85ca.wav",
+  "score": 96.9,
+  "heard": "Cette fois, la coupe par aucaire.",
+  "dur": 1.87,
+  "takes": 1,
+  "all_scores": [
+   96.9
+  ]
+ },
+ "a2602c6e45": {
+  "scene": "S11",
+  "text": "En six ans, les deux clubs se sont affrontés en finale trois fois.",
+  "file": "a2602c6e45.wav",
+  "score": 100.0,
+  "heard": "En six ans, les deux clubs se sont affrontés en finale trois fois.",
+  "dur": 4.24,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "e65f145c5d": {
+  "scene": "S11",
+  "text": "Le Wydad en a gagné deux, Al Ahly une.",
+  "file": "e65f145c5d.wav",
+  "score": 90.1,
+  "heard": "Le WIDAD en a gagné 2, à l'ali 1.",
+  "dur": 2.74,
+  "takes": 3,
+  "all_scores": [
+   87.7,
+   81.1,
+   90.1
+  ]
+ },
+ "7a9edb7d49": {
+  "scene": "S12",
+  "text": "En juin 2025, le Wydad dispute la Coupe du monde des clubs de la FIFA, aux États-Unis.",
+  "file": "7a9edb7d49.wav",
+  "score": 97.0,
+  "heard": "En juin 2025, LeWide a disputé la Coupe du monde des clubs de la FIFA aux États-Unis.",
+  "dur": 5.03,
+  "takes": 1,
+  "all_scores": [
+   97.0
+  ]
+ },
+ "96c56b651c": {
+  "scene": "S12",
+  "text": "Le tirage le place dans le groupe G.",
+  "file": "96c56b651c.wav",
+  "score": 100.0,
+  "heard": "le tirage, le place dans le groupe G.",
+  "dur": 2.16,
+  "takes": 2,
+  "all_scores": [
+   88.0,
+   100.0
+  ]
+ },
+ "ac6061e929": {
+  "scene": "S12",
+  "text": "Le 18 juin, à Philadelphie, Manchester City s'impose deux à zéro.",
+  "file": "ac6061e929.wav",
+  "score": 97.0,
+  "heard": "Le 18 juin, à Philadelphia, Manchester City s'impose de à zéro.",
+  "dur": 4.16,
+  "takes": 1,
+  "all_scores": [
+   97.0
+  ]
+ },
+ "5052c70455": {
+  "scene": "S12",
+  "text": "Le 22 juin, la Juventus gagne quatre à un.",
+  "file": "5052c70455.wav",
+  "score": 96.9,
+  "heard": "Le 22 juin, la juventure gagne 4 à 1.",
+  "dur": 3.02,
+  "takes": 1,
+  "all_scores": [
+   96.9
+  ]
+ },
+ "8e53d0f5ec": {
+  "scene": "S12",
+  "text": "Le 26 juin, à Washington, Al Ain l'emporte deux à un.",
+  "file": "8e53d0f5ec.wav",
+  "score": 94.4,
+  "heard": "Le 26 juin, à Washington, Alain emporte deux a.",
+  "dur": 3.06,
+  "takes": 1,
+  "all_scores": [
+   94.4
+  ]
+ },
+ "7755a3f639": {
+  "scene": "S12",
+  "text": "Le but marocain est signé Cassius Mailula.",
+  "file": "7755a3f639.wav",
+  "score": 98.8,
+  "heard": "Le but marocain est signé Cassius Malula.",
+  "dur": 2.38,
+  "takes": 1,
+  "all_scores": [
+   98.8
+  ]
+ },
+ "4b6a2907c1": {
+  "scene": "S12",
+  "text": "Trois matchs, trois défaites.",
+  "file": "4b6a2907c1.wav",
+  "score": 98.1,
+  "heard": "Trois matchs, trois défaits.",
+  "dur": 1.38,
+  "takes": 1,
+  "all_scores": [
+   98.1
+  ]
+ },
+ "d95d7ec002": {
+  "scene": "S12",
+  "text": "Deux buts marqués, huit encaissés.",
+  "file": "d95d7ec002.wav",
+  "score": 90.0,
+  "heard": "De but marqué, 8 en caissé",
+  "dur": 2.69,
+  "takes": 2,
+  "all_scores": [
+   77.4,
+   90.0
+  ]
+ },
+ "230bad2ca4": {
+  "scene": "S12",
+  "text": "Huit ans plus tôt, aux Émirats, le Wydad avait déjà perdu ses deux matchs.",
+  "file": "230bad2ca4.wav",
+  "score": 100.0,
+  "heard": "8 ans plus tôt aux Emirats, le Wydad avait déjà perdu ses deux matchs.",
+  "dur": 4.42,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "ea8fc742a6": {
+  "scene": "S12",
+  "text": "En 2025, il en perd trois.",
+  "file": "ea8fc742a6.wav",
+  "score": 100.0,
+  "heard": "En 2025, il en perd trois.",
+  "dur": 3.29,
+  "takes": 2,
+  "all_scores": [
+   85.0,
+   100.0
+  ]
+ },
+ "9ab969d7fc": {
+  "scene": "S12",
+  "text": "Le Wydad a affronté le niveau mondial.",
+  "file": "9ab969d7fc.wav",
+  "score": 94.7,
+  "heard": "Le weed ad a affronté le niveau mondial.",
+  "dur": 2.09,
+  "takes": 1,
+  "all_scores": [
+   94.7
+  ]
+ },
+ "fc2ec42b00": {
+  "scene": "S12",
+  "text": "L'écart s'est vu.",
+  "file": "fc2ec42b00.wav",
+  "score": 100.0,
+  "heard": "L'écart s'est vu.",
+  "dur": 0.87,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "280725e2e4": {
+  "scene": "S13",
+  "text": "Et au pays, la saison 2025-2026 n'apporte pas de consolation.",
+  "file": "280725e2e4.wav",
+  "score": 100.0,
+  "heard": "Et au pays, la saison 2025-2026 n'apporte pas de consolation.",
+  "dur": 4.18,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "c9ac7fc36f": {
+  "scene": "S13",
+  "text": "Le titre revient au Maghreb de Fès, sacré le 5 juillet 2026.",
+  "file": "c9ac7fc36f.wav",
+  "score": 92.5,
+  "heard": "Le titre revient en Maghreb de Fès, s'accueille le 5 juillet 2026.",
+  "dur": 3.96,
+  "takes": 1,
+  "all_scores": [
+   92.5
+  ]
+ },
+ "2668997264": {
+  "scene": "S13",
+  "text": "Le Wydad termine cinquième.",
+  "file": "2668997264.wav",
+  "score": 96.2,
+  "heard": "Le WIDAD termine cinquième.",
+  "dur": 1.67,
+  "takes": 1,
+  "all_scores": [
+   96.2
+  ]
+ },
+ "4b0c8ccab2": {
+  "scene": "S13",
+  "text": "Cinquième, pour le club qui détient le record de titres nationaux.",
+  "file": "4b0c8ccab2.wav",
+  "score": 96.8,
+  "heard": "cinquième pour le club qui détient le record de titre national.",
+  "dur": 3.07,
+  "takes": 1,
+  "all_scores": [
+   96.8
+  ]
+ },
+ "52e9528fcd": {
+  "scene": "S13",
+  "text": "Un an après avoir affronté Manchester City et la Juventus, le Wydad ne monte pas sur le podium.",
+  "file": "52e9528fcd.wav",
+  "score": 95.7,
+  "heard": "Un an après avoir affronté Manche de City et la Juventus, le Wiedad ne monte pas sur le podium.",
+  "dur": 4.71,
+  "takes": 1,
+  "all_scores": [
+   95.7
+  ]
+ },
+ "fbb33875d6": {
+  "scene": "S14",
+  "text": "Quatre-vingt-neuf ans après sa fondation, le présent résiste au Wydad.",
+  "file": "fbb33875d6.wav",
+  "score": 97.8,
+  "heard": "89 ans après sa fondation, le présent résiste au Wiedad.",
+  "dur": 3.15,
+  "takes": 1,
+  "all_scores": [
+   97.8
+  ]
+ },
+ "5709805e76": {
+  "scene": "S14",
+  "text": "Mais ce club a déjà connu les longues attentes.",
+  "file": "5709805e76.wav",
+  "score": 100.0,
+  "heard": "Mais ce club a déjà connu les longues attentes.",
+  "dur": 2.03,
+  "takes": 2,
+  "all_scores": [
+   85.0,
+   100.0
+  ]
+ },
+ "099b7a2c8b": {
+  "scene": "S14",
+  "text": "Vingt-cinq ans entre deux titres de champion d'Afrique.",
+  "file": "099b7a2c8b.wav",
+  "score": 100.0,
+  "heard": "25 ans, entre deux titres de champion d'Afrique.",
+  "dur": 3.37,
+  "takes": 1,
+  "all_scores": [
+   100.0
+  ]
+ },
+ "a37fd80163": {
+  "scene": "S14",
+  "text": "Il a aussi gagné des finales sur un seul but, et en a perdu une sans la terminer.",
+  "file": "a37fd80163.wav",
+  "score": 98.7,
+  "heard": "Il a aussi gagné des finales sur un seul but et on a perdu une sans la terminer.",
+  "dur": 4.03,
+  "takes": 1,
+  "all_scores": [
+   98.7
+  ]
+ },
+ "e768e10c1b": {
+  "scene": "S14",
+  "text": "Tout a commencé par un détour : entrer dans l'eau quand on vous ferme la porte.",
+  "file": "e768e10c1b.wav",
+  "score": 99.3,
+  "heard": "Tout a commencé par un détour, entré dans l'eau quand on vous ferme la porte.",
+  "dur": 3.71,
+  "takes": 1,
+  "all_scores": [
+   99.3
+  ]
+ },
+ "56f3b31631": {
+  "scene": "S14",
+  "text": "Le Wydad a souvent avancé comme ça.",
+  "file": "56f3b31631.wav",
+  "score": 94.3,
+  "heard": "Le weed ad a souvent avancé comme ça.",
+  "dur": 2.74,
+  "takes": 1,
+  "all_scores": [
+   94.3
+  ]
  }
 }

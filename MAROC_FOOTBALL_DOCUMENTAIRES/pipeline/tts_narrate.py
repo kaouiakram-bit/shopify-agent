@@ -23,6 +23,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("tsv"); ap.add_argument("outdir")
 ap.add_argument("--scenes", default="")
 ap.add_argument("--max-takes", type=int, default=3)
+ap.add_argument("--redo-below", type=float, default=0)
 a = ap.parse_args()
 os.makedirs(a.outdir, exist_ok=True)
 torch.set_num_threads(os.cpu_count())
@@ -66,11 +67,17 @@ t0 = time.time()
 for i, (scene, text) in enumerate(rows):
     h = hashlib.sha1(text.encode()).hexdigest()[:10]
     best_path = os.path.join(a.outdir, f"{h}.wav")
-    if h in manifest and os.path.exists(best_path):
-        continue
     takes = []
+    if h in manifest and os.path.exists(best_path):
+        if manifest[h]["score"] >= a.redo_below:
+            continue
+        keep = os.path.join(a.outdir, f"{h}_prev.wav"); os.replace(best_path, keep)
+        sc, heard, dur, cps = score(keep, text)  # re-note avec la normalisation actuelle
+        takes.append(dict(file=keep, score=round(sc, 1), heard=heard.strip(), dur=round(dur, 2), cps=round(cps, 1)))
+        if sc >= a.redo_below:
+            os.replace(keep, best_path); manifest[h]["score"] = round(sc, 1); continue
     for k in range(a.max_takes):
-        torch.manual_seed(1000 + 17 * k + i)
+        torch.manual_seed(1000 + 17 * k + i + (7919 if a.redo_below else 0))
         w = tts.generate(for_tts(text), language_id="fr", exaggeration=0.45,
                          cfg_weight=0.3, temperature=0.7)
         w = trim(w)

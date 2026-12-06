@@ -14,8 +14,8 @@ ap.add_argument("--scenes", default="")
 a = ap.parse_args()
 SR = 48000
 LEAD = 1.0            # silence au tout début
-PAUSE = 0.5           # entre phrases
-SCENE_GAP = 2.6       # carte de chapitre entre scènes
+PAUSE = 0.6           # entre phrases
+SCENE_GAP = 3.2       # carte de chapitre entre scènes
 TITLE_GAP = 5.0       # carte-titre après la scène d'ouverture
 TAIL = 6.0            # générique de fin
 

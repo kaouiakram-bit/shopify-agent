@@ -15,3 +15,8 @@
 - 2026-12-06 — Images : API Wikimedia Commons en HTTP 429 (limitation de débit sur l'IP partagée du cloud) → aucune photo libre récupérée. Contournement : 100 % de visuels générés par code (cartes Natural Earth domaine public, scores, frises, compteurs, fonds animés). À compléter par des photos Commons depuis un poste local.
 - 2026-12-06 — Cartes : terres fusionnées SANS frontières nationales (Natural Earth sépare le Sahara ; on évite tout tracé contestable).
 - 2026-12-06 — Musique : freepd/incompetech bloqués ; Kevin MacLeod (CC BY 4.0) récupéré sur archive.org (4 serveurs de stockage ajoutés à l'environnement, approuvé). Certaines fiches archive.org affichent BY-ND (erreur d'uploader) : la licence de l'auteur est CC BY 4.0, à revérifier sur incompetech.com avant publication.
+- 2026-12-06 — Redémarrage du worker pendant la synthèse (105/140) : reprise sans perte grâce au cache par empreinte de phrase.
+- 2026-12-06 — Notation des prises : les ordinaux (« 69e » vs « soixante-neuvième ») faussaient le score ASR → normalisation corrigée ; prises < 88 refaites (jusqu'à 5 essais). Restent 2 phrases à 83-87 (noms propres Bencharki / El Karti, mal transcrits par Whisper plus que mal prononcés — à écouter).
+- 2026-12-06 — Durée : 9,98 min au premier assemblage → pauses 0,6 s et cartes de chapitre 3,2 s → 10,35 min.
+- 2026-12-06 — Grain animé trop coûteux en débit (735 Mo pour 2,4 min) → grain allégé, plafond 10 Mb/s. Aucune vidéo versionnée dans git (*.mp4 ignorés) : les exports restent dans export/.
+- 2026-12-06 — Description YouTube limitée à 5 000 caractères : liste de sources compactée (assertion dans youtube_package.py).
