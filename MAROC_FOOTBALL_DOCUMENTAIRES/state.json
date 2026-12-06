@@ -1,0 +1,13 @@
+{
+  "club": "wydad_casablanca",
+  "updated": "2026-12-06",
+  "steps": {
+    "1_environnement": "fait: Python 3.11/3.13, FFmpeg 6.1.1, 4 CPU, 15 Go RAM, pas de GPU, 60 Go libres. Réseau: wikipedia/wikimedia/archive.org/huggingface/pypi OK; sites de presse bloqués en direct (passer par WebSearch/web-fetch).",
+    "2_arborescence": "fait",
+    "3_recherche": "en cours: wiki fr/en/ar dans research/raw; recherches web faites sur fondation 1937, 1992, 2002, 2017, 2019 Radès/TAS, 2022, 2023, Mondial des clubs 2025, Botola 2025-26 (MAS champion, WAC 5e), Badou Zaki 1986. claims.csv pas encore écrit.",
+    "4_scenario": "à faire",
+    "5_voix": "venv /home/user/venvs/tts avec chatterbox-tts installé (non testé)",
+    "6_a_11": "à faire"
+  },
+  "next": "écrire research/claims.csv + dossier.md à partir des résultats, puis scénario"
+}
