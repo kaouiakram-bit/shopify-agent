@@ -65,7 +65,7 @@ Ce qui fait la différence, c'est ce but marqué au Ghana. À égalité, la règ
 Le Wydad repart avec le trophée. {C10}
 
 ## [S08] 2017, El Karti | score
-Il faut ensuite attendre 2017 pour revoir le Wydad au sommet de l'Afrique.
+Il faut ensuite attendre 2017 pour revoir le Wydad au sommet de l'Afrique. {C11}
 La compétition s'appelle désormais Ligue des champions de la CAF. En finale, l'adversaire est Al Ahly, le club égyptien. {C11}
 À l'aller, à Borg El Arab, près d'Alexandrie, les deux équipes font un à un. {C11}
 Tout se joue au retour, à Casablanca.

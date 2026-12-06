@@ -28,7 +28,7 @@ for sh in json.load(open(cfg)):
         i = 1
         for s in S:
             if s["start"] >= a and s["end"] <= b + 0.01:
-                lines = textwrap.wrap(s["text"], 26)
+                lines = textwrap.wrap(s["text"], 30)
                 groups = [lines[j:j + 2] for j in range(0, len(lines), 2)]
                 tot = sum(len(" ".join(g)) for g in groups); t0 = s["start"] - a
                 for g in groups:
@@ -40,10 +40,10 @@ for sh in json.load(open(cfg)):
         "[a]scale=-2:1920,crop=1080:1920,boxblur=30:2,eq=brightness=-0.25[bg];"
         "[b]scale=1080:-2[fg];"
         "[bg][fg]overlay=0:(H-h)/2-80,"
-        f"drawtext=fontfile={FONT}:text='{title}':fontcolor=0xF3EDE4:fontsize=74:x=(w-text_w)/2:y=230:"
+        f"drawtext=fontfile={FONT}:text='{title}':fontcolor=0xF3EDE4:fontsize=60:x=(w-text_w)/2:y=230:"
         "box=1:boxcolor=0xC8102E@1:boxborderw=26,"
-        f"subtitles={srt}:force_style='FontName=Inter Display,FontSize=17,Bold=1,PrimaryColour=&H00E4EDF3,"
-        "OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=0,Alignment=2,MarginV=120'"
+        f"subtitles={srt}:force_style='FontName=Inter Display,FontSize=13,Bold=1,PrimaryColour=&H00E4EDF3,"
+        "OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=0,Alignment=2,MarginV=48'"
     )
     out = os.path.join(outdir, sh["id"] + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.2f}", "-to", f"{b:.2f}", "-i", video,

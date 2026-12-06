@@ -140,8 +140,9 @@ SCENES = {
     "S10": [
         dict(at=0, bg=("grad",), els=[
             K("30 mai 2022 · Finale", 0),
-            T("Stade Mohammed-V, Casablanca · match unique", 2, 190, 48),
-            S("Wydad", "", "", "Al Ahly", "Ligue des champions CAF", 4, 330),
+            T("Ligue des champions CAF", 0, 175, 64),
+            T("Stade Mohammed-V, Casablanca · match unique", 2, 260, 40, "Inter-Medium"),
+            S("Wydad", "", "", "Al Ahly", "Finale", 4, 360),
             T("15'  Zouhair El Moutaraji", 5, 600, 56),
             T("48'  Zouhair El Moutaraji", 6, 690, 56),
             S("Wydad", 2, 0, "Al Ahly", "Score final", 7, 800, "L")]),

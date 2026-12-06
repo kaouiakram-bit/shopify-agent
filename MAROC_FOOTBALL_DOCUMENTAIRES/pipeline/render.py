@@ -183,7 +183,8 @@ class Bg:
                 x, y = tr(self.pts[c]); r = 9 + 5 * (0.5 + 0.5 * math.sin(t * 3))
                 d.ellipse([x - r - 8, y - r - 8, x + r + 8, y + r + 8], outline=(200, 16, 46), width=2)
                 d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=(243, 237, 228))
-                d.text((x + 22, y - 2), c, font=font("Inter-SemiBold", 34), fill=(243, 237, 228), anchor="lm")
+                dy = {"Washington": 30, "Philadelphie": -26, "Al Ain": 30}.get(c, -2)
+                d.text((x + 22, y + dy), c, font=font("Inter-SemiBold", 34), fill=(243, 237, 228), anchor="lm")
             d.text((W - 40, H - 30), "Carte stylisée — Natural Earth (domaine public)", font=font("Inter-Regular", 20),
                    fill=(130, 118, 112), anchor="rs")
             return np.asarray(im, np.float32)
