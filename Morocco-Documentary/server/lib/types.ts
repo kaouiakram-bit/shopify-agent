@@ -31,6 +31,8 @@ export interface FactCheck {
 export interface DocScript {
   city: string;
   language: "ar";
+  /** "darija" = arabe marocain parlé (par défaut) ; "msa" = arabe standard (fusha). */
+  dialect?: "darija" | "msa";
   title: string;
   subtitle: string;
   logline: string;
@@ -93,6 +95,7 @@ export interface ProjectSettings {
   height: number;
   fps: number;
   useClaude: boolean;
+  dialect: "darija" | "msa";
 }
 
 export interface Project {

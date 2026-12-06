@@ -48,7 +48,7 @@ const view = (id: string) => {
 app.get("/api/doctor", wrap(() => doctor()));
 app.get("/api/cities", wrap(() => {
   const projects = listProjects();
-  return listCities().map((c) => ({ ...c, hasCuratedScript: fs.existsSync(path.join(config.root, "config", "scripts", `${c.slug}.json`)), projects: projects.filter((p) => p.city === c.slug).length }));
+  return listCities().map((c) => ({ ...c, hasCuratedScript: ["json", "darija.json", "fusha.json"].some((e) => fs.existsSync(path.join(config.root, "config", "scripts", `${c.slug}.${e}`))), projects: projects.filter((p) => p.city === c.slug).length }));
 }));
 app.get("/api/projects", wrap(() => listProjects().map((p) => ({ id: p.id, city: p.city, status: p.status, createdAt: p.createdAt, running: isRunning(p.id) }))));
 app.post("/api/projects", wrap((req) => {

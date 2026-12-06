@@ -2,7 +2,7 @@ import React, { useMemo, useState, useEffect } from "react";
 import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile } from "remotion";
 import type { Timeline } from "../server/lib/types";
 import { FADE, Shot } from "./components/Shot";
-import { ChapterCard, Credits, Grain, ImageCredit, LowerThird, Subtitles, TitleCard, Vignette } from "./components/Overlays";
+import { ChapterCard, ColorGrade, Credits, Grain, ImageCredit, Letterbox, LightLeak, LowerThird, Subtitles, TitleCard, Vignette } from "./components/Overlays";
 
 export interface DocumentaryProps {
   timeline: Timeline;
@@ -39,7 +39,15 @@ export const Documentary: React.FC<DocumentaryProps> = ({ timeline }) => {
           </AbsoluteFill>
         </Sequence>
       ))}
+      <ColorGrade />
       <Vignette />
+      {timeline.scenes.map((scene, i) =>
+        i > 0 && (scene.kind === "intro" || scene.kind === "chapter") ? (
+          <Sequence key={`leak-${i}`} from={Math.max(0, scene.start - 14)} durationInFrames={40} layout="none">
+            <LightLeak duration={40} />
+          </Sequence>
+        ) : null,
+      )}
       {timeline.scenes.map((scene, i) => (
         <Sequence key={`scene-${i}`} from={scene.start} durationInFrames={scene.duration} layout="none">
           {scene.kind === "intro" && <TitleCard title={scene.title || timeline.title} subtitle={scene.subtitle} cityFr={timeline.cityNameFr} duration={scene.duration} />}
@@ -55,8 +63,9 @@ export const Documentary: React.FC<DocumentaryProps> = ({ timeline }) => {
           </Sequence>
         ) : null,
       )}
-      <Subtitles cues={timeline.cues} />
       <Grain />
+      <Letterbox />
+      <Subtitles cues={timeline.cues} />
       {timeline.narration.map((n, i) => (
         <Sequence key={`vo-${i}`} from={n.start} durationInFrames={n.duration + 5} layout="none">
           <Audio src={staticFile(n.src)} />

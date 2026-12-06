@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Cue } from "../../server/lib/types";
 import { theme, toArabicDigits } from "../theme";
 import { Star8 } from "./Zellige";
@@ -7,6 +7,37 @@ import { Star8 } from "./Zellige";
 export const Vignette: React.FC = () => (
   <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none" }} />
 );
+
+/** Bandes cinéma 2.39:1 (format « scope ») qui se referment doucement à l'ouverture. */
+export const Letterbox: React.FC = () => {
+  const frame = useCurrentFrame();
+  const h = interpolate(frame, [0, 45], [540, 138], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const bar: React.CSSProperties = { position: "absolute", left: 0, right: 0, height: h, background: "#000" };
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div style={{ ...bar, top: 0 }} />
+      <div style={{ ...bar, bottom: 0 }} />
+    </AbsoluteFill>
+  );
+};
+
+/** Teinte chaude globale (lumière dorée de l'Atlantique) + légère ombre bleutée dans les noirs. */
+export const ColorGrade: React.FC = () => (
+  <AbsoluteFill style={{ pointerEvents: "none" }}>
+    <AbsoluteFill style={{ background: "linear-gradient(160deg, rgba(255,184,108,0.10) 0%, rgba(0,0,0,0) 45%, rgba(20,40,70,0.14) 100%)", mixBlendMode: "soft-light" }} />
+  </AbsoluteFill>
+);
+
+/** Fuite de lumière dorée pour les transitions entre scènes. */
+export const LightLeak: React.FC<{ duration?: number }> = ({ duration = 36 }) => {
+  const frame = useCurrentFrame();
+  const o = interpolate(frame, [0, duration * 0.45, duration], [0, 0.55, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const x = interpolate(frame, [0, duration], [-20, 70]);
+  if (frame > duration) return null;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", mixBlendMode: "screen", opacity: o, background: `radial-gradient(ellipse 60% 90% at ${x}% 40%, rgba(255,196,120,0.95) 0%, rgba(255,120,60,0.35) 40%, rgba(0,0,0,0) 75%)` }} />
+  );
+};
 
 export const Grain: React.FC = () => {
   const frame = useCurrentFrame();
@@ -50,22 +81,26 @@ export const TitleCard: React.FC<{ title: string; subtitle?: string; cityFr: str
   );
 };
 
+const ARABIC_ORDINALS = ["", "الأول", "الثاني", "الثالث", "الرابع", "الخامس", "السادس", "السابع", "الثامن", "التاسع", "العاشر"];
+
+/** Carte de chapitre : grand numéro en filigrane, titre révélé par un masque, filet doré. */
 export const ChapterCard: React.FC<{ index: number; title: string; duration: number }> = ({ index, title, duration }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const enter = spring({ frame: frame - 6, fps, config: { damping: 200 } });
-  const out = interpolate(frame, [duration - 14, duration], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const enter = spring({ frame: frame - 4, fps, config: { damping: 200, mass: 1.2 } });
+  const reveal = interpolate(frame, [10, 40], [0, 100], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const out = interpolate(frame, [duration - 18, duration], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const drift = interpolate(frame, [0, duration], [0, -30]);
   return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", background: "rgba(8,14,24,0.72)", opacity: out }}>
-      <div dir="rtl" style={{ fontFamily: theme.kufi, fontSize: 36, color: theme.gold, letterSpacing: 2, opacity: enter }}>
-        الفصل {toArabicDigits(index)}
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", background: "radial-gradient(ellipse at center, rgba(8,14,24,0.55) 0%, rgba(4,8,14,0.9) 100%)", opacity: out }}>
+      <div style={{ position: "absolute", fontFamily: theme.amiri, fontWeight: 700, fontSize: 620, color: "rgba(216,180,106,0.09)", transform: `translateX(${drift}px)`, lineHeight: 1 }}>
+        {toArabicDigits(index)}
       </div>
-      <div style={{ display: "flex", alignItems: "center", gap: 28, margin: "18px 0" }}>
-        <div style={{ width: 160 * enter, height: 2, background: theme.gold }} />
-        <Star8 size={44} strokeWidth={2} rotate={45 * enter} />
-        <div style={{ width: 160 * enter, height: 2, background: theme.gold }} />
+      <div dir="rtl" style={{ fontFamily: theme.amiri, fontSize: 40, color: theme.gold, letterSpacing: 6, opacity: enter }}>
+        الفصل {ARABIC_ORDINALS[index] || toArabicDigits(index)}
       </div>
-      <div dir="rtl" style={{ fontFamily: theme.kufi, fontWeight: 700, fontSize: 92, color: theme.ivory, opacity: enter, transform: `translateY(${(1 - enter) * 24}px)`, textShadow: "0 6px 30px rgba(0,0,0,0.7)", padding: "0 120px", textAlign: "center", lineHeight: 1.4 }}>
+      <div style={{ width: 420 * enter, height: 1.5, background: `linear-gradient(90deg, transparent, ${theme.gold}, transparent)`, margin: "26px 0 30px" }} />
+      <div dir="rtl" style={{ fontFamily: theme.kufi, fontWeight: 700, fontSize: 96, color: theme.ivory, textShadow: "0 6px 40px rgba(0,0,0,0.8)", padding: "0 140px", textAlign: "center", lineHeight: 1.4, clipPath: `inset(0 0 0 ${100 - reveal}%)` }}>
         {title}
       </div>
     </AbsoluteFill>
@@ -80,9 +115,9 @@ export const LowerThird: React.FC<{ text: string; duration: number }> = ({ text,
   const out = interpolate(frame, [visible - 15, visible], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   if (frame > visible) return null;
   return (
-    <div dir="rtl" style={{ position: "absolute", top: 70, right: 90, display: "flex", alignItems: "stretch", gap: 18, opacity: enter * out, transform: `translateX(${(1 - enter) * 40}px)` }}>
+    <div dir="rtl" style={{ position: "absolute", top: 172, right: 110, display: "flex", alignItems: "stretch", gap: 18, opacity: enter * out, transform: `translateX(${(1 - enter) * 40}px)` }}>
       <div style={{ width: 6, background: theme.gold, borderRadius: 3 }} />
-      <div style={{ fontFamily: theme.kufi, fontSize: 38, color: theme.ivory, background: "rgba(8,14,24,0.55)", padding: "10px 26px", borderRadius: 6, textShadow: "0 2px 10px rgba(0,0,0,0.6)" }}>
+      <div style={{ fontFamily: theme.kufi, color: theme.ivory, background: "linear-gradient(270deg, rgba(8,14,24,0.6), rgba(8,14,24,0))", padding: "8px 40px 8px 26px", fontSize: 34, textShadow: "0 2px 10px rgba(0,0,0,0.6)" }}>
         {text}
       </div>
     </div>
@@ -91,7 +126,7 @@ export const LowerThird: React.FC<{ text: string; duration: number }> = ({ text,
 
 export const ImageCredit: React.FC<{ text: string }> = ({ text }) =>
   text ? (
-    <div style={{ position: "absolute", top: 26, left: 34, fontFamily: "Helvetica, Arial, sans-serif", fontSize: 17, color: "rgba(255,255,255,0.62)", textShadow: "0 1px 4px rgba(0,0,0,0.9)", maxWidth: 900, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+    <div style={{ position: "absolute", top: 160, left: 40, fontFamily: "Helvetica, Arial, sans-serif", fontSize: 16, color: "rgba(255,255,255,0.55)", textShadow: "0 1px 4px rgba(0,0,0,0.9)", maxWidth: 900, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
       © {text}
     </div>
   ) : null;
@@ -106,22 +141,20 @@ export const Subtitles: React.FC<{ cues: Cue[] }> = ({ cues }) => {
   const local = t - cue.start;
   const opacity = Math.min(1, local / 0.15, (cue.end - t) / 0.12);
   return (
-    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 78, pointerEvents: "none" }}>
+    <AbsoluteFill style={{ alignItems: "center", paddingBottom: 0, height: 138, top: "auto", bottom: 0, justifyContent: "center", pointerEvents: "none" }}>
       <div
         dir="rtl"
         lang="ar"
         style={{
           fontFamily: theme.naskh,
           fontWeight: 700,
-          fontSize: 50,
-          lineHeight: 1.55,
+          fontSize: 40,
+          lineHeight: 1.42,
           color: "#fff",
           textAlign: "center",
           maxWidth: 1500,
-          padding: "8px 30px 14px",
-          background: "rgba(0,0,0,0.42)",
-          borderRadius: 10,
-          textShadow: "0 2px 6px rgba(0,0,0,0.9)",
+          padding: "0 30px",
+          textShadow: "0 0 3px rgba(0,0,0,1), 0 2px 8px rgba(0,0,0,0.95), 0 0 24px rgba(0,0,0,0.6)",
           opacity,
           unicodeBidi: "plaintext",
         }}

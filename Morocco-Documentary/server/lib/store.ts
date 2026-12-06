@@ -44,6 +44,7 @@ export function defaultSettings(): ProjectSettings {
     height: config.height,
     fps: config.fps,
     useClaude: true,
+    dialect: "darija",
   };
 }
 

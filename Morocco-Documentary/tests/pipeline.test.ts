@@ -14,7 +14,7 @@ const { assertApprovedForFullRender, approve, productionFingerprint, ApprovalErr
 const { createProject, projectFile, getCity, loadProject } = await import("../server/lib/store.ts");
 const { readJson, writeJson } = await import("../server/lib/util.ts");
 
-const curated = validateScript(readJson(path.resolve("config/scripts/el-jadida.json")));
+const curated = validateScript(readJson(path.resolve("config/scripts/el-jadida.darija.json")));
 const city = getCity("el-jadida");
 
 test("licences : seules les licences libres réutilisables sont acceptées", () => {
@@ -69,11 +69,15 @@ test("montage : durée proche de 10 minutes, narration ordonnée, sous-titres al
   assert.ok(secs >= 580 && secs <= 640, `durée ${secs}`);
   assert.equal(warnings.length, 0);
   for (let i = 1; i < timeline.narration.length; i++) assert.ok(timeline.narration[i].start >= timeline.narration[i - 1].start + timeline.narration[i - 1].duration);
-  assert.equal(timeline.scenes[0].kind, "intro");
-  assert.equal(timeline.scenes[0].duration, INTRO_SEC * 30);
+  // Ouverture « cold open » : un premier passage narré, puis le titre.
+  assert.equal(timeline.scenes[0].kind, "segment");
+  assert.equal(timeline.scenes[0].start, 0);
+  assert.equal(timeline.scenes[1].kind, "intro");
+  assert.equal(timeline.scenes[1].duration, INTRO_SEC * 30);
+  assert.equal(timeline.scenes[2].kind, "chapter");
   assert.equal(timeline.scenes.at(-1)!.kind, "outro");
   assert.equal(timeline.scenes.at(-1)!.duration, OUTRO_SEC * 30);
-  assert.ok(timeline.cues[0].start >= INTRO_SEC);
+  assert.ok(timeline.cues[0].start > 0 && timeline.cues[0].start < 1);
   // scènes contiguës
   for (let i = 1; i < timeline.scenes.length; i++) assert.equal(timeline.scenes[i].start, timeline.scenes[i - 1].start + timeline.scenes[i - 1].duration);
 });
@@ -95,4 +99,15 @@ test("validation obligatoire : pas de rendu complet sans extrait validé et à j
   writeJson(projectFile(p.id, "script.json"), { modifie: true }); // le scénario change après validation
   assert.throws(() => assertApprovedForFullRender(p), /a changé/);
   assert.ok(loadProject(p.id));
+});
+
+test("darija : lecture orale des nombres et des dates", async () => {
+  const { darijaNumber, spokenDarija } = await import("../server/pipeline/darija.ts");
+  assert.equal(darijaNumber(1502), "ألف وخمس مية وجوج");
+  assert.equal(darijaNumber(1514), "ألف وخمس مية وربعطاش");
+  assert.equal(darijaNumber(1769), "ألف وسبع مية وتسعة وستين");
+  assert.equal(darijaNumber(2004), "ألفين وربعة");
+  assert.equal(darijaNumber(96), "ستة وتسعين");
+  assert.equal(spokenDarija("فعام 1820 خدات"), "فعام ألف وتمن مية وعشرين خدات");
+  assert.equal(curated.dialect, "darija");
 });

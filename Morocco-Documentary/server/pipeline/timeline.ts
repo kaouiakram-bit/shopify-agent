@@ -26,6 +26,8 @@ export interface TimelineInput {
   height: number;
   targetSeconds: number;
   musicSrc?: string;
+  /** Ouverture « cold open » : le premier passage narré précède le titre (style documentaire premium). */
+  coldOpen?: boolean;
 }
 
 const credit = (a: Asset) => `${a.author.slice(0, 60)} · ${a.license} · ${a.source === "wikimedia" ? "Wikimedia Commons" : a.source}`;
@@ -71,29 +73,34 @@ export function buildTimeline(input: TimelineInput): { timeline: Timeline; warni
   const assetsFor = (segId: string) => assets.filter((a) => a.segmentIds.includes(segId));
   const introAsset = assets.find((a) => a.isHistoric && a.width > a.height) || assets[0];
 
-  scenes.push({ kind: "intro", start: 0, duration: f(INTRO_SEC), title: script.title, subtitle: script.subtitle, shots: [shot(introAsset, 0, f(INTRO_SEC))] });
-  t = f(INTRO_SEC);
+  const coldOpen = input.coldOpen !== false && script.chapters[0].segments.length > 1;
+  const emitSegment = (seg: (typeof segments)[number]) => {
+    const clip = clipOf(seg.id);
+    const segFrames = f(NARRATION_LEAD_SEC + clip.duration + SEG_PAD_SEC + extra);
+    const list = assetsFor(seg.id);
+    const shots: TimelineShot[] = [];
+    if (list.length === 0) shots.push(shot(undefined, t, segFrames));
+    else {
+      const each = Math.floor(segFrames / list.length);
+      list.forEach((a, i) => shots.push(shot(a, t + i * each, i === list.length - 1 ? segFrames - each * i : each)));
+    }
+    scenes.push({ kind: "segment", start: t, duration: segFrames, caption: seg.visual.caption, shots });
+    const nStart = t + f(NARRATION_LEAD_SEC);
+    narrationTrack.push({ src: clip.file, start: nStart, duration: f(clip.duration) });
+    cues.push(...splitCues(seg.text, nStart / fps, clip.duration));
+    t += segFrames;
+  };
+
+  if (coldOpen) emitSegment(script.chapters[0].segments[0]);
+  scenes.push({ kind: "intro", start: t, duration: f(INTRO_SEC), title: script.title, subtitle: script.subtitle, shots: [shot(introAsset, t, f(INTRO_SEC))] });
+  t += f(INTRO_SEC);
 
   script.chapters.forEach((ch, ci) => {
-    const chAsset = assetsFor(ch.segments[0].id)[0];
+    const segs = coldOpen && ci === 0 ? ch.segments.slice(1) : ch.segments;
+    const chAsset = assetsFor(segs[0].id)[0];
     scenes.push({ kind: "chapter", start: t, duration: f(CHAPTER_SEC), title: ch.title, chapterIndex: ci + 1, shots: [shot(chAsset, t, f(CHAPTER_SEC))] });
     t += f(CHAPTER_SEC);
-    for (const seg of ch.segments) {
-      const clip = clipOf(seg.id);
-      const segFrames = f(NARRATION_LEAD_SEC + clip.duration + SEG_PAD_SEC + extra);
-      const list = assetsFor(seg.id);
-      const shots: TimelineShot[] = [];
-      if (list.length === 0) shots.push(shot(undefined, t, segFrames));
-      else {
-        const each = Math.floor(segFrames / list.length);
-        list.forEach((a, i) => shots.push(shot(a, t + i * each, i === list.length - 1 ? segFrames - each * i : each)));
-      }
-      scenes.push({ kind: "segment", start: t, duration: segFrames, caption: seg.visual.caption, shots });
-      const nStart = t + f(NARRATION_LEAD_SEC);
-      narrationTrack.push({ src: clip.file, start: nStart, duration: f(clip.duration) });
-      cues.push(...splitCues(seg.text, nStart / fps, clip.duration));
-      t += segFrames;
-    }
+    for (const seg of segs) emitSegment(seg);
   });
 
   const outroAsset = assets.filter((a) => !a.isHistoric).slice(-1)[0] || introAsset;

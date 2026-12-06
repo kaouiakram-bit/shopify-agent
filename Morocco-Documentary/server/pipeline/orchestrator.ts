@@ -58,7 +58,7 @@ export async function produceUntilPreview(id: string) {
       return `${r.articles.length} articles, ${r.archives.length} documents d'archives`;
     });
     await stage(p, "script", async () => {
-      const { script, warnings } = await runScript(id, city, { targetSeconds: p.settings.targetSeconds, useClaude: p.settings.useClaude }, L);
+      const { script, warnings } = await runScript(id, city, { targetSeconds: p.settings.targetSeconds, useClaude: p.settings.useClaude, dialect: p.settings.dialect || "darija" }, L);
       p.warnings.push(...warnings);
       return `${script.chapters.length} chapitres (${script.origin})`;
     });

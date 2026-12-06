@@ -5,6 +5,7 @@ import { projectFile } from "../lib/store.js";
 import { httpFetch, probeDuration, pythonCmd, run, writeJson, readJson, sha256 } from "../lib/util.js";
 import type { DocScript, ProjectSettings } from "../lib/types.js";
 import { loadVoiceProfile } from "./voiceClone.js";
+import { spokenDarija } from "./darija.js";
 
 export type Provider = "elevenlabs" | "edge" | "silent";
 export interface NarrationClip { segmentId: string; file: string; duration: number; textHash: string }
@@ -88,8 +89,10 @@ export async function runVoice(
   const segments = script.chapters.flatMap((c) => c.segments);
   const clips: NarrationClip[] = [];
   let i = 0;
+  const speak = (t: string) => (script.dialect === "msa" ? t : spokenDarija(t));
   for (const seg of segments) {
-    const textHash = sha256(provider, voice, seg.text).slice(0, 16);
+    const spoken = speak(seg.text);
+    const textHash = sha256(provider, voice, spoken).slice(0, 16);
     const rel = `audio/${seg.id}.mp3`;
     const out = path.join(dir, `${seg.id}.mp3`);
     const cached = prev?.clips.find((c) => c.segmentId === seg.id && c.textHash === textHash);
@@ -97,9 +100,9 @@ export async function runVoice(
       clips.push(cached);
     } else {
       const raw = path.join(dir, `${seg.id}.raw.mp3`);
-      if (provider === "elevenlabs") await ttsElevenLabs(seg.text, voice, raw);
-      else if (provider === "edge") await ttsEdge(seg.text, voice, raw);
-      else await silent(seg.text, raw);
+      if (provider === "elevenlabs") await ttsElevenLabs(spoken, voice, raw);
+      else if (provider === "edge") await ttsEdge(spoken, voice, raw);
+      else await silent(spoken, raw);
       if (provider === "silent") fs.renameSync(raw, out);
       else {
         await polish(raw, out);

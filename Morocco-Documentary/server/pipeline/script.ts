@@ -20,6 +20,7 @@ const ChapterSchema = z.object({ id: z.string(), title: z.string(), segments: z.
 export const ScriptSchema = z.object({
   city: z.string(),
   language: z.literal("ar"),
+  dialect: z.enum(["darija", "msa"]).optional(),
   title: z.string(),
   subtitle: z.string(),
   logline: z.string(),
@@ -49,7 +50,7 @@ export function validateScript(raw: unknown): DocScript {
 }
 
 const SYSTEM = `Tu es scénariste de documentaires historiques pour une chaîne marocaine de qualité (style "Al Jazeera Documentary" / "Arte").
-Tu écris la narration en arabe standard moderne (فصحى) clair, élégant et rythmé, destiné à être lu à voix haute.
+Tu écris la narration dans la langue demandée (darija marocaine en écriture arabe, ou arabe standard), claire, élégante et rythmée, destinée à être lue à voix haute.
 Règles :
 - Exactitude historique absolue : n'utilise que des faits présents dans les sources fournies. Pas d'invention de dates, de chiffres ou de citations.
 - Chaque affirmation datée ou chiffrée doit apparaître dans factCheck, avec status "verified" si une source fournie la confirme, sinon "to_verify".
@@ -60,7 +61,7 @@ Règles :
 - visual.caption : courte légende arabe (lieu, date) affichée à l'écran.
 - Ton respectueux de toutes les mémoires (marocaine, portugaise, juive, coloniale), sans jugement anachronique.`;
 
-async function generateWithClaude(city: City, research: Research, targetSeconds: number): Promise<DocScript> {
+async function generateWithClaude(city: City, research: Research, targetSeconds: number, dialect: "darija" | "msa"): Promise<DocScript> {
   const client = new Anthropic();
   const sources = research.articles
     .map((a) => `### ${a.lang}:${a.title} (${a.url})\n${a.extract.slice(0, 40_000)}`)
@@ -77,8 +78,9 @@ async function generateWithClaude(city: City, research: Research, targetSeconds:
       {
         role: "user",
         content: `Ville : ${city.nameFr} (${city.nameAr})${city.historicName ? `, nom historique ${city.historicName}` : ""}, région ${city.region}.
+Langue de narration : ${dialect === "darija" ? "DARIJA MAROCAINE authentique (écrite en lettres arabes, comme on la parle à Casablanca ou El Jadida : كاين، ديال، بزاف، فين، دابا…), ton de conteur chaleureux et premium, sans tomber dans le familier vulgaire" : "arabe standard moderne (فصحى)"}.
 Écris le scénario complet d'un documentaire de ${Math.round(targetSeconds / 60)} minutes : environ ${words} mots de narration au total.
-city = "${city.slug}", language = "ar", origin = "claude". Les identifiants de segments sont uniques (c1s1, c1s2...).
+city = "${city.slug}", language = "ar", dialect = "${dialect}", origin = "claude". Les identifiants de segments sont uniques (c1s1, c1s2...).
 Les sources ci-dessous sont les SEULES autorisées ; reporte leurs URL dans "sources".
 
 ${sources}`,
@@ -88,7 +90,7 @@ ${sources}`,
   if (response.stop_reason === "refusal") throw new Error("Claude a refusé la demande.");
   const parsed = response.parsed_output;
   if (!parsed) throw new Error("Réponse de Claude non conforme au schéma.");
-  return validateScript({ ...parsed, origin: "claude" });
+  return validateScript({ ...parsed, dialect, origin: "claude" });
 }
 
 /** Brouillon automatique sans IA : découpe l'article arabe en segments. À relire avant production. */
@@ -145,7 +147,7 @@ export function autoDraft(city: City, research: Research, targetSeconds: number)
 export async function runScript(
   projectId: string,
   city: City,
-  opts: { targetSeconds: number; useClaude: boolean },
+  opts: { targetSeconds: number; useClaude: boolean; dialect?: "darija" | "msa" },
   log: (m: string) => void,
 ): Promise<{ script: DocScript; warnings: string[] }> {
   const warnings: string[] = [];
@@ -156,14 +158,17 @@ export async function runScript(
     return { script: s, warnings };
   }
   let script: DocScript | null = null;
-  const curated = path.join(config.root, "config", "scripts", `${city.slug}.json`);
-  if (fs.existsSync(curated)) {
+  const dialect = opts.dialect || "darija";
+  const curated = [`${city.slug}.${dialect === "msa" ? "fusha" : "darija"}.json`, `${city.slug}.json`]
+    .map((f) => path.join(config.root, "config", "scripts", f))
+    .find((f) => fs.existsSync(f));
+  if (curated) {
     script = validateScript(readJson(curated));
     log(`Scénario préparé chargé : « ${script.title} »`);
   } else if (opts.useClaude && config.keys.anthropic) {
     const research = readJson<Research>(projectFile(projectId, "research.json"));
     log("Rédaction du scénario par Claude à partir des sources…");
-    script = await generateWithClaude(city, research, opts.targetSeconds);
+    script = await generateWithClaude(city, research, opts.targetSeconds, dialect);
     log(`Scénario rédigé par Claude : ${countWords(script)} mots`);
   } else {
     const research = readJson<Research>(projectFile(projectId, "research.json"));
