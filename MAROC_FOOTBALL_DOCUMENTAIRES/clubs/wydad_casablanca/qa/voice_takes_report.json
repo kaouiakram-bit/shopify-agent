@@ -1815,32 +1815,62 @@
   ]
  },
  "a_4e8c7ca8a5": {
-  "id": "s085",
+  "id": "s084",
   "ref": "Quarante-huitième minute : encore lui, et c'est deux à zéro.",
-  "chosen": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
-  "wer": 0.273,
-  "hyp": "48e minute, encore 8, et c'est 2 à 0.",
+  "chosen": "old_r3",
+  "wer": 0.182,
+  "hyp": "48e minute, encore lui, et c'est 2 à 0.",
   "to_check": false,
   "takes": [
    {
-    "label": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
-    "wer": 0.545,
-    "hyp": "48 minutes en Corée et ses deux à zéro."
+    "label": "old_r1",
+    "wer": 0.273,
+    "hyp": "48e minute encore oui et c'est 2 à 0."
    },
    {
-    "label": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "label": "old_r2",
     "wer": 0.273,
     "hyp": "48e minute, encore 8, et c'est 2 à 0."
    },
    {
-    "label": "retake3 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
-    "wer": 0.364,
-    "hyp": "48e minute, encore lui, et ses deux à zéro."
+    "label": "old_r3",
+    "wer": 0.182,
+    "hyp": "48e minute, encore lui, et c'est 2 à 0."
    },
    {
-    "label": "retake4 (17s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
-    "wer": 0.364,
-    "hyp": "48e minute, encore lui et ses deux à zéro."
+    "label": "old_r4",
+    "wer": 0.182,
+    "hyp": "48e minute, encore lui, et c'est 2 à 0."
+   },
+   {
+    "label": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.273,
+    "hyp": "48ème minute encore 8 et c'est 2 à 0."
+   },
+   {
+    "label": "retake2 (28s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.182,
+    "hyp": "48e minute encore lui, et c'est 2 à 0."
+   },
+   {
+    "label": "retake3 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.273,
+    "hyp": "48e minute encore 8 et c'est 2 à 0."
+   },
+   {
+    "label": "retake4 (14s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.182,
+    "hyp": "48e minute, encore lui, et c'est 2 à 0."
+   },
+   {
+    "label": "retake5 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.55, 'temperature': 0.55})",
+    "wer": 0.182,
+    "hyp": "48e minute encore lui, et c'est 2 à 0."
+   },
+   {
+    "label": "retake6 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.182,
+    "hyp": "48e minute, encore lui, et c'est 2 à 0."
    }
   ]
  },
@@ -1965,37 +1995,67 @@
   ]
  },
  "a_85202d3ff7": {
-  "id": "s092",
+  "id": "s091",
   "ref": "Mohamed Abdelmonem égalise. Un partout.",
-  "chosen": "take0",
-  "wer": 0.6,
-  "hyp": "Mohamed Abdelmanem Igaliz, en partout.",
-  "to_check": true,
+  "chosen": "retake2 (14s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.2,
+  "hyp": "Mohamed Abdelmonem Egaliz Un partout,",
+  "to_check": false,
   "takes": [
    {
     "label": "take0",
-    "wer": 0.6,
-    "hyp": "Mohamed Abdelmanem Igaliz, en partout."
+    "wer": 0.8,
+    "hyp": "Mohamed Abdelmanem Egaliz en parto."
    },
    {
-    "label": "retake1 (13s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "label": "old_r1",
     "wer": 0.6,
-    "hyp": "Mohamed Apelmonem, Égalise, Amparthou, Amparthou"
+    "hyp": "Mohamed Abdelmonem Egaliz"
+   },
+   {
+    "label": "old_r2",
+    "wer": 0.4,
+    "hyp": "Mohamed Abdelmonem Egaliz. En partout."
+   },
+   {
+    "label": "old_r3",
+    "wer": 0.6,
+    "hyp": "Mohamed Abdelmanem, Égalise, Unparto"
+   },
+   {
+    "label": "old_r4",
+    "wer": 0.8,
+    "hyp": "Mohamed, Abd el Mounem et"
+   },
+   {
+    "label": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.6,
+    "hyp": "Mohamed Abdelmonem Egalis Part 2"
    },
    {
     "label": "retake2 (14s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
-    "wer": 0.8,
-    "hyp": "Mohamed Abdelmanem Egaliz, en Bactou."
+    "wer": 0.2,
+    "hyp": "Mohamed Abdelmonem Egaliz Un partout,"
    },
    {
     "label": "retake3 (14s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
-    "wer": 0.6,
-    "hyp": "Mohamed Abdelmonem, Égales, Amparto, Amparto"
+    "wer": 0.8,
+    "hyp": "Mohamed Abdelmanem et Galiz. Un pas"
    },
    {
     "label": "retake4 (14s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.6,
+    "hyp": "Mohamed Abdelmanem Egaliz Un partou"
+   },
+   {
+    "label": "retake5 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.55, 'temperature': 0.55})",
+    "wer": 0.6,
+    "hyp": "Mohamed, Abdelmonem et Galiz, en partout,"
+   },
+   {
+    "label": "retake6 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
     "wer": 0.8,
-    "hyp": "Mohamed Abdelmouneim, Égalees, Ampactou"
+    "hyp": "Mohamed Abdelmanem Egaliz en part"
    }
   ]
  },
@@ -2135,37 +2195,67 @@
   ]
  },
  "a_6974633766": {
-  "id": "s098",
+  "id": "s097",
   "ref": "Enfin Al Aïne : deux à un, malgré un but de Cassius Mailula.",
-  "chosen": "retake2 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
-  "wer": 0.25,
-  "hyp": "enfin Al Ain, 2 à 1, malgré un peu de Cassius Malula.",
+  "chosen": "old_r1",
+  "wer": 0.167,
+  "hyp": "enfin Al Ahyn, 2 à 1 malgré un but de Cassius Maïla.",
   "to_check": false,
   "takes": [
    {
     "label": "take0",
     "wer": 0.333,
-    "hyp": "Al Ain, 2 à 1, malgré un brut de Cassius Mayula."
+    "hyp": "enfin Al Ahlyne 2 à 1 malgré un bruit de Degasius maïula."
+   },
+   {
+    "label": "old_r1",
+    "wer": 0.167,
+    "hyp": "enfin Al Ahyn, 2 à 1 malgré un but de Cassius Maïla."
+   },
+   {
+    "label": "old_r2",
+    "wer": 0.333,
+    "hyp": "Enfin Al Ahlyne, 2 à 1, malgré un peu de Ducatius Malula."
+   },
+   {
+    "label": "old_r3",
+    "wer": 0.167,
+    "hyp": "enfin Al Ahyn, 2 à 1 malgré un but de Cassius Mayula."
+   },
+   {
+    "label": "old_r4",
+    "wer": 0.5,
+    "hyp": "enfin à l'aïne de Anne malgré un but de Cassius Maïla."
    },
    {
     "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
-    "wer": 0.5,
-    "hyp": "Enfin, Al Ain, Deuzaan, malgré un but de cacius maulaire."
+    "wer": 0.167,
+    "hyp": "enfin Al Ahlyne, 2 à 1, malgré un but de Cassius Marilla."
    },
    {
-    "label": "retake2 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
-    "wer": 0.25,
-    "hyp": "enfin Al Ain, 2 à 1, malgré un peu de Cassius Malula."
+    "label": "retake2 (21s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.167,
+    "hyp": "Enfin, Al Ahlyne, 2 à 1 malgré un but de Cassius Malula."
    },
    {
-    "label": "retake3 (20s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
-    "wer": 0.5,
-    "hyp": "Al Ain, Dozaan, malgré un but de Cassius, Mayula"
+    "label": "retake3 (18s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.167,
+    "hyp": "Enfin Al Ahlyne, 2 à 1, malgré un but de Cassius Medulla."
    },
    {
     "label": "retake4 (17s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
-    "wer": 0.5,
-    "hyp": "Al Ahly, De Anne, malgré un but de Cassius Mayula."
+    "wer": 0.333,
+    "hyp": "enfin Al Ahyn, 2A-N malgré un but de Cassius Manula."
+   },
+   {
+    "label": "retake5 (20s, {'exaggeration': 0.45, 'cfg_weight': 0.55, 'temperature': 0.55})",
+    "wer": 0.167,
+    "hyp": "Enfin, Al Ahyn, 2 à 1 malgré un but de Cassius Malula."
+   },
+   {
+    "label": "retake6 (22s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.417,
+    "hyp": "Enfin, Al Ahyn, De Han, malgré un but de Cassius Mayula."
    }
   ]
  },
