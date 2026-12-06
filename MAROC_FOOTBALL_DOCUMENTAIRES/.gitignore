@@ -1,0 +1,8 @@
+# regenerable by script (see state.json "resume")
+__pycache__/
+clubs/*/audio/sentences/
+clubs/*/edit/out/*.wav
+clubs/*/edit/out/_*
+clubs/*/edit/out/preview.mp4
+clubs/*/visuals/generated/
+assets/music/generated/*.wav

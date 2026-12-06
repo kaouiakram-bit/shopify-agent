@@ -1,0 +1,1 @@
+Musique : composée et synthétisée par code pour la chaîne (pipeline/music_gen.py), aucun échantillon ni enregistrement tiers. Libre de droits, propriété de la chaîne.

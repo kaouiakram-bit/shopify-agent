@@ -1,0 +1,2297 @@
+{
+ "a_59ec48b852": {
+  "id": "s001",
+  "ref": "Une finale de Ligue des champions d'Afrique, en Tunisie.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "une finale de Ligue des champions d'Afrique en Tunisie",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "une finale de Ligue des champions d'Afrique en Tunisie"
+   }
+  ]
+ },
+ "a_71cb6a1ed1": {
+  "id": "s002",
+  "ref": "On joue depuis à peu près une heure.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "On joue depuis à peu près une heure.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "On joue depuis à peu près une heure."
+   }
+  ]
+ },
+ "a_5401adf058": {
+  "id": "s003",
+  "ref": "Le Wydad Casablanca croit égaliser. Le but est refusé.",
+  "chosen": "take0",
+  "wer": 0.111,
+  "hyp": "le Wydad Casablanca croit égalisé, le but est refusé.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.111,
+    "hyp": "le Wydad Casablanca croit égalisé, le but est refusé."
+   }
+  ]
+ },
+ "a_7650fa5a28": {
+  "id": "s004",
+  "ref": "Normalement, l'arbitre peut revoir l'action à la vidéo.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Normalement, l'arbitre peut revoir l'action à la vidéo.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Normalement, l'arbitre peut revoir l'action à la vidéo."
+   }
+  ]
+ },
+ "a_6b48511efc": {
+  "id": "s005",
+  "ref": "Ce soir-là, la vidéo ne marche pas.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Ce soir-là, la vidéo ne marche pas.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Ce soir-là, la vidéo ne marche pas."
+   }
+  ]
+ },
+ "a_3297567cb3": {
+  "id": "s006",
+  "ref": "Les joueurs marocains quittent la pelouse, et ils ne reviennent pas.",
+  "chosen": "take0",
+  "wer": 0.091,
+  "hyp": "Les joueurs marocains quittent la pelouse et ne reviennent pas.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.091,
+    "hyp": "Les joueurs marocains quittent la pelouse et ne reviennent pas."
+   }
+  ]
+ },
+ "a_99a2e873a9": {
+  "id": "s007",
+  "ref": "Il faudra plus d'un an, et deux passages devant un tribunal suisse, pour que cette finale soit définitivement tranchée.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "il faudra plus d'un an et deux passages devant un tribunal suisse pour que cette finale soit définitivement tranchée.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "il faudra plus d'un an et deux passages devant un tribunal suisse pour que cette finale soit définitivement tranchée."
+   }
+  ]
+ },
+ "a_4cf9cbd127": {
+  "id": "s008",
+  "ref": "On y reviendra, mais pour comprendre pourquoi un club en arrive là, il faut d'abord savoir d'où il vient.",
+  "chosen": "retake1 (24s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.095,
+  "hyp": "On y reviendra mais pour comprendre pourquoi un clévant arrive là, il faut d'abord savoir d'où il vient.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (24s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.095,
+    "hyp": "On y reviendra mais pour comprendre pourquoi un clévant arrive là, il faut d'abord savoir d'où il vient."
+   }
+  ]
+ },
+ "a_0989c1f043": {
+  "id": "s009",
+  "ref": "Et celui-là, il vient d'une piscine.",
+  "chosen": "retake4 (12s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+  "wer": 0.0,
+  "hyp": "Et celui-là, il vient d'une piscine.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.125,
+    "hyp": "Et salut là, il vient d'une piscine."
+   },
+   {
+    "label": "retake2 (14s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.125,
+    "hyp": "Hey, celui-là, il vient d'une piscine."
+   },
+   {
+    "label": "retake3 (13s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.125,
+    "hyp": "Et salut là, il vient d'une piscine !"
+   },
+   {
+    "label": "retake4 (12s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.0,
+    "hyp": "Et celui-là, il vient d'une piscine."
+   }
+  ]
+ },
+ "a_d60e4517cf": {
+  "id": "s010",
+  "ref": "Casablanca, à la fin des années trente. Le Maroc est sous protectorat français.",
+  "chosen": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.077,
+  "hyp": "Casablanca à la fin des années 30. Le Maroc est sous protectoire français.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.154,
+    "hyp": "Casablanca à la fin des années 30. Le Maroc est sous protector à français."
+   },
+   {
+    "label": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.077,
+    "hyp": "Casablanca à la fin des années 30. Le Maroc est sous protectoire français."
+   }
+  ]
+ },
+ "a_1a45eee826": {
+  "id": "s011",
+  "ref": "Dans la ville, l'accès des Marocains aux piscines est très restreint.",
+  "chosen": "retake4 (18s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+  "wer": 0.083,
+  "hyp": "Dans la ville, l'accès des marocains aux piscines est très restrant.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.167,
+    "hyp": "Dans la ville, l'accès des marocans aux piscines est très restrant."
+   },
+   {
+    "label": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.167,
+    "hyp": "Dans la ville, l'accès des marocains au piscine est très restreint."
+   },
+   {
+    "label": "retake2 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.167,
+    "hyp": "Dans la ville, l'accès des marocains au piscine est très restreint."
+   },
+   {
+    "label": "retake3 (19s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.25,
+    "hyp": "Dans la ville, l'accès des marocains au piscine est très restrant."
+   },
+   {
+    "label": "retake4 (18s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.083,
+    "hyp": "Dans la ville, l'accès des marocains aux piscines est très restrant."
+   }
+  ]
+ },
+ "a_730a35319f": {
+  "id": "s012",
+  "ref": "Pour un jeune Marocain, piquer une tête dans une piscine de la ville n'a rien d'évident.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Pour un jeune marocain, piquer une tête dans une piscine de la ville n'a rien d'évident.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Pour un jeune marocain, piquer une tête dans une piscine de la ville n'a rien d'évident."
+   }
+  ]
+ },
+ "a_b10e4c8b4f": {
+  "id": "s013",
+  "ref": "Un petit groupe de Casablancais cherche une porte d'entrée.",
+  "chosen": "take0",
+  "wer": 0.2,
+  "hyp": "Un petit groupe de casablanquets cherchent une porte d'entrée.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.2,
+    "hyp": "Un petit groupe de casablanquets cherchent une porte d'entrée."
+   },
+   {
+    "label": "retake1 (29s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.2,
+    "hyp": "Un petit groupe de Casablanca cherchent une porte d'entrée."
+   },
+   {
+    "label": "retake2 (18s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.3,
+    "hyp": "Un petit groupe de Casablanca et achèche une porte d'entrée."
+   },
+   {
+    "label": "retake3 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.2,
+    "hyp": "Un petit groupe de casablanquets cherchent une porte d'entrée."
+   },
+   {
+    "label": "retake4 (15s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.2,
+    "hyp": "Un petit groupe de casablanquets cherchent une porte d'entrée."
+   }
+  ]
+ },
+ "a_e1c9bd70c5": {
+  "id": "s014",
+  "ref": "Il la trouve dans un sport qui n'inquiète pas grand monde : le water-polo.",
+  "chosen": "retake3 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+  "wer": 0.0,
+  "hyp": "Il la trouve dans un sport qui n'inquiète pas grand monde, le water polo.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.6,
+    "hyp": "et la touche dans un sparky naked par Grand Monde. Le waiter pour"
+   },
+   {
+    "label": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.4,
+    "hyp": "Il la trouve dans un sport qu'il n'a qu'à grand monde, le waiter polo."
+   },
+   {
+    "label": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.8,
+    "hyp": "et Latout en Saint-Spark, en Anquête-Bag-Hamond, le Water Polo."
+   },
+   {
+    "label": "retake3 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.0,
+    "hyp": "Il la trouve dans un sport qui n'inquiète pas grand monde, le water polo."
+   }
+  ]
+ },
+ "a_b9206ff079": {
+  "id": "s015",
+  "ref": "Un club de natation, avec des Marocains dedans, ça paraît inoffensif.",
+  "chosen": "retake2 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.091,
+  "hyp": "Un club de natation, avec des marroquins dedans, ça paraît inoffensif.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.364,
+    "hyp": "Un club de natation avec des maraux-candidats s'apparaît inoffensif."
+   },
+   {
+    "label": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.273,
+    "hyp": "En club de natation, avec des marocains dedans, s'apparaît inoffensif."
+   },
+   {
+    "label": "retake2 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.091,
+    "hyp": "Un club de natation, avec des marroquins dedans, ça paraît inoffensif."
+   }
+  ]
+ },
+ "a_b7c9590aaa": {
+  "id": "s016",
+  "ref": "Le huit mai mille neuf cent trente-sept, le Wydad Athletic Club est fondé.",
+  "chosen": "retake1 (22s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Le 8 mai 1937, le Wydad Athletic Club est fondé.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.357,
+    "hyp": "Le Rutemai 1937, le Wydad Athletique Club Effondé"
+   },
+   {
+    "label": "retake1 (22s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Le 8 mai 1937, le Wydad Athletic Club est fondé."
+   }
+  ]
+ },
+ "a_b4996e6976": {
+  "id": "s017",
+  "ref": "Celui qui mène le groupe s'appelle Mohamed Benjelloune Touimi.",
+  "chosen": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.2,
+  "hyp": "Celui qui mène le groupe s'appelle Mohamed Benjadon-Tweeny.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.2,
+    "hyp": "Celui qui mène le groupe s'appelle Mohamed Benjadon-Tweeny."
+   },
+   {
+    "label": "retake2 (19s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.2,
+    "hyp": "Celui qui mène le groupe s'appelle Mohamed Benjelouin-Tweeamy."
+   },
+   {
+    "label": "retake3 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.3,
+    "hyp": "Celui qui mène le groupe s'appelle Mohammed Benjalon-Tweeamy."
+   },
+   {
+    "label": "retake4 (17s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.4,
+    "hyp": "c'est lui qui mène le groupe, s'appelle Mohamed Benjelouin-Touimi."
+   }
+  ]
+ },
+ "a_c2477fdad9": {
+  "id": "s018",
+  "ref": "Et le nom, Wydad, d'où vient-il ?",
+  "chosen": "retake3 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+  "wer": 0.0,
+  "hyp": "et le nom, Wydad, d'où vient-il ?",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.5,
+    "hyp": "et le nom Wydad du Vientil, du Vientil."
+   },
+   {
+    "label": "retake1 (13s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.5,
+    "hyp": "et le nom Wydad du Vientil."
+   },
+   {
+    "label": "retake2 (22s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.5,
+    "hyp": "et le nom Wydad du Vientil, du Vientil."
+   },
+   {
+    "label": "retake3 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.0,
+    "hyp": "et le nom, Wydad, d'où vient-il ?"
+   }
+  ]
+ },
+ "a_921bc387ab": {
+  "id": "s019",
+  "ref": "On raconte qu'il viendrait d'un film égyptien qui portait ce titre.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "On raconte qu'il viendrait d'un film égyptien qui portait ce titre.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "On raconte qu'il viendrait d'un film égyptien qui portait ce titre."
+   }
+  ]
+ },
+ "a_a80eb11e9d": {
+  "id": "s020",
+  "ref": "On n'a pas trouvé de preuve solide, alors on le garde au conditionnel.",
+  "chosen": "retake1 (25s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.071,
+  "hyp": "On n'a pas trouvé le preuve solide, alors on le garde au conditionnel.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.214,
+    "hyp": "On n'est pas trouvé de preuves solides, alors on le garde au conditionnel."
+   },
+   {
+    "label": "retake1 (25s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.071,
+    "hyp": "On n'a pas trouvé le preuve solide, alors on le garde au conditionnel."
+   }
+  ]
+ },
+ "a_93a89cba09": {
+  "id": "s021",
+  "ref": "Deux ans plus tard, en mille neuf cent trente-neuf, le club ouvre une section de football.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "2 ans plus tard, en 1939, le club ouvre une section de football.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "2 ans plus tard, en 1939, le club ouvre une section de football."
+   }
+  ]
+ },
+ "a_0cfc89a7d7": {
+  "id": "s022",
+  "ref": "C'est elle qui va porter son nom bien au-delà de Casablanca.",
+  "chosen": "retake1 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "C'est elle qui va porter son nom bien au-delà de Casablanca.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.154,
+    "hyp": "c'est elle qui va porter son nom bien au de la Casablanca."
+   },
+   {
+    "label": "retake1 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "C'est elle qui va porter son nom bien au-delà de Casablanca."
+   }
+  ]
+ },
+ "a_a93b799842": {
+  "id": "s023",
+  "ref": "Quand on remonte le fil, c'est la durée qui frappe.",
+  "chosen": "take0",
+  "wer": 0.091,
+  "hyp": "Quand on remonte le film, c'est la durée qui frappe.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.091,
+    "hyp": "Quand on remonte le film, c'est la durée qui frappe."
+   }
+  ]
+ },
+ "a_ed68fb5c4f": {
+  "id": "s024",
+  "ref": "Le Wydad traverse le protectorat, l'indépendance, puis des décennies de championnat marocain.",
+  "chosen": "take0",
+  "wer": 0.077,
+  "hyp": "Le Wydad traverse le Protektora, l'indépendance, puis des décennies de championnat marocain.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.077,
+    "hyp": "Le Wydad traverse le Protektora, l'indépendance, puis des décennies de championnat marocain."
+   }
+  ]
+ },
+ "a_c7600a64bc": {
+  "id": "s025",
+  "ref": "Il devient l'un des clubs les plus titrés du pays.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "il devient l'un des clubs les plus titres du pays.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "il devient l'un des clubs les plus titres du pays."
+   }
+  ]
+ },
+ "a_cb8a8ab33d": {
+  "id": "s026",
+  "ref": "Son stade historique, c'est Mohammed Cinq, en plein Casablanca.",
+  "chosen": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.1,
+  "hyp": "Son stade historique, c'est Mohammed V en plein Casablanca.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.3,
+    "hyp": "Son stade historique, c'est Mohamed 5, en plaques à Casablanca."
+   },
+   {
+    "label": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.1,
+    "hyp": "Son stade historique, c'est Mohammed V en plein Casablanca."
+   }
+  ]
+ },
+ "a_6b5259a551": {
+  "id": "s027",
+  "ref": "Et parmi tous les joueurs passés par là, il y en a un dont le nom revient toujours : un gardien.",
+  "chosen": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Et parmi tous les joueurs passés par là, il y en a un dont le nom revient toujours, un gardien,",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Et parmi tous les joueurs passés par là, il y en a un dont le nom revient toujours, un gardien,"
+   }
+  ]
+ },
+ "a_20f3924b1e": {
+  "id": "s028",
+  "ref": "Il s'appelle Badou Zaki.",
+  "chosen": "take0",
+  "wer": 0.6,
+  "hyp": "Ça s'appelle Badouzaki.",
+  "to_check": true,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.6,
+    "hyp": "Ça s'appelle Badouzaki."
+   },
+   {
+    "label": "retake1 (11s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.6,
+    "hyp": "et s'appelle Badouzaki."
+   },
+   {
+    "label": "retake2 (19s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.6,
+    "hyp": "et s'appelle Badouzaki."
+   },
+   {
+    "label": "retake3 (21s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.6,
+    "hyp": "et s'appelle Badouzaki."
+   },
+   {
+    "label": "retake4 (10s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.6,
+    "hyp": "s'appelle Badouzaki."
+   }
+  ]
+ },
+ "a_e489645331": {
+  "id": "s029",
+  "ref": "Il arrive au Wydad en mille neuf cent soixante-dix-huit, et il y joue huit saisons.",
+  "chosen": "take0",
+  "wer": 0.059,
+  "hyp": "Il arrive au Wydad en 1978 et il est joué huit saisons.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.059,
+    "hyp": "Il arrive au Wydad en 1978 et il est joué huit saisons."
+   }
+  ]
+ },
+ "a_99de3ad197": {
+  "id": "s030",
+  "ref": "En mille neuf cent quatre-vingt-six, le Maroc dispute la Coupe du monde au Mexique.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "En 1986, le Maroc dispute la Coupe du Monde au Mexique.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "En 1986, le Maroc dispute la Coupe du Monde au Mexique."
+   }
+  ]
+ },
+ "a_b67fd7ee72": {
+  "id": "s031",
+  "ref": "Il réussit ce qu'aucune équipe africaine n'avait fait avant lui : finir premier de son groupe.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "il réussit ce qu'aucune équipe africaine n'avait fait avant lui, finir premier de son groupe.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "il réussit ce qu'aucune équipe africaine n'avait fait avant lui, finir premier de son groupe."
+   }
+  ]
+ },
+ "a_5b0d4bb2a2": {
+  "id": "s032",
+  "ref": "Dans les buts, il y a Badou Zaki.",
+  "chosen": "retake1 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.25,
+  "hyp": "Dans les buts, il y a Badozaki.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.375,
+    "hyp": "Dans les Brutes, il y a Badouzaki."
+   },
+   {
+    "label": "retake1 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.25,
+    "hyp": "Dans les buts, il y a Badozaki."
+   },
+   {
+    "label": "retake2 (11s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.375,
+    "hyp": "Dans les buts, il n'y a pas d"
+   },
+   {
+    "label": "retake3 (13s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.375,
+    "hyp": "Dans les Brutes, il y a Vadouzaki."
+   },
+   {
+    "label": "retake4 (14s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.25,
+    "hyp": "Dans les buts, il y a Badouzaki"
+   }
+  ]
+ },
+ "a_1eee88d5b2": {
+  "id": "s033",
+  "ref": "La même année, le magazine France Football le désigne meilleur joueur africain.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "La même année, le magazine France Football le désigne meilleur joueur africain.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "La même année, le magazine France Football le désigne meilleur joueur africain."
+   }
+  ]
+ },
+ "a_48bfda2528": {
+  "id": "s034",
+  "ref": "Il arrive premier du vote, avec cent vingt-cinq points.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Il arrive premier du vote avec 125 points.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Il arrive premier du vote avec 125 points."
+   }
+  ]
+ },
+ "a_3753498cc8": {
+  "id": "s035",
+  "ref": "Entre-temps, il a quitté Casablanca pour Majorque, en Espagne.",
+  "chosen": "take0",
+  "wer": 0.1,
+  "hyp": "entre-temps, il a quitté Casablanca pour Majorca en Espagne.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.1,
+    "hyp": "entre-temps, il a quitté Casablanca pour Majorca en Espagne."
+   }
+  ]
+ },
+ "a_d181d38f68": {
+  "id": "s036",
+  "ref": "Un Ballon d'or africain pour un gardien, c'est rare.",
+  "chosen": "take0",
+  "wer": 0.091,
+  "hyp": "un baron d'or africain pour un gardien, c'est rare,",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.091,
+    "hyp": "un baron d'or africain pour un gardien, c'est rare,"
+   }
+  ]
+ },
+ "a_2f4b032fc4": {
+  "id": "s037",
+  "ref": "Mais en club, le Wydad n'a encore jamais gagné la grande coupe d'Afrique.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Mais en club, le Wydad n'a encore jamais gagné la Grande Coupe d'Afrique.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Mais en club, le Wydad n'a encore jamais gagné la Grande Coupe d'Afrique."
+   }
+  ]
+ },
+ "a_37fe5b85b2": {
+  "id": "s038",
+  "ref": "Il va falloir attendre six ans.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Il va falloir attendre 6 ans,",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Il va falloir attendre 6 ans,"
+   }
+  ]
+ },
+ "a_0636710ef3": {
+  "id": "s039",
+  "ref": "En mille neuf cent quatre-vingt-douze, le Wydad atteint la finale de la Coupe d'Afrique des clubs champions.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "en 1992. Le Wydad atteint la finale de la Coupe d'Afrique des clubs champions.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "en 1992. Le Wydad atteint la finale de la Coupe d'Afrique des clubs champions."
+   }
+  ]
+ },
+ "a_1d55d9f3c9": {
+  "id": "s040",
+  "ref": "La compétition prendra plus tard le nom de Ligue des champions.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "La compétition prendra plus tard le nom de ligue des champions.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "La compétition prendra plus tard le nom de ligue des champions."
+   }
+  ]
+ },
+ "a_b38aa3f4e0": {
+  "id": "s041",
+  "ref": "En face, Al-Hilal, un club soudanais.",
+  "chosen": "take0",
+  "wer": 0.286,
+  "hyp": "en face à L'Hilal, un club soudanais.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.286,
+    "hyp": "en face à L'Hilal, un club soudanais."
+   },
+   {
+    "label": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.286,
+    "hyp": "en face à l'Hilal, un club soudanais."
+   },
+   {
+    "label": "retake2 (32s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.429,
+    "hyp": "en face à L'Hilal, un club soudainais."
+   },
+   {
+    "label": "retake3 (23s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.429,
+    "hyp": "en face à L'Hilal, un club soudainé."
+   },
+   {
+    "label": "retake4 (20s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.286,
+    "hyp": "en face à l'Hilal, un club soudanais."
+   }
+  ]
+ },
+ "a_d8d5e07871": {
+  "id": "s042",
+  "ref": "Le match aller se joue à Casablanca.",
+  "chosen": "take0",
+  "wer": 0.286,
+  "hyp": "Le match, Al Ahly se joue à Casablanca.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.286,
+    "hyp": "Le match, Al Ahly se joue à Casablanca."
+   },
+   {
+    "label": "retake1 (22s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.286,
+    "hyp": "Le match Al Ahly se joue à Casablanca."
+   },
+   {
+    "label": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.286,
+    "hyp": "Le match allait se jouer à Casablanca."
+   },
+   {
+    "label": "retake3 (20s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.286,
+    "hyp": "Le match Al Ahly se joue à Casablanca,"
+   },
+   {
+    "label": "retake4 (14s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.286,
+    "hyp": "Le match Al Ahly se joue à Casablanca."
+   }
+  ]
+ },
+ "a_5a8ea69b9d": {
+  "id": "s043",
+  "ref": "Pendant très longtemps, le score ne bouge pas.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Pendant très longtemps, le score ne bouge pas.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Pendant très longtemps, le score ne bouge pas."
+   }
+  ]
+ },
+ "a_5a7e88b611": {
+  "id": "s044",
+  "ref": "Quatre-vingt-septième minute : penalty pour le Wydad. Daoudi le transforme.",
+  "chosen": "retake3 (42s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+  "wer": 0.273,
+  "hyp": "87e minute, pénalty pour le Wydad. Daoudi le transforme.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.364,
+    "hyp": "87e minute, Penauti pour le Wydad, Daoudi le transforme."
+   },
+   {
+    "label": "retake1 (21s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.545,
+    "hyp": "87e minute, penalty pour le Wydad, d'Audit de"
+   },
+   {
+    "label": "retake2 (34s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.364,
+    "hyp": "87e minute, Penalti pour le Wydad, Daoudi le transforme."
+   },
+   {
+    "label": "retake3 (42s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.273,
+    "hyp": "87e minute, pénalty pour le Wydad. Daoudi le transforme."
+   },
+   {
+    "label": "retake4 (56s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.273,
+    "hyp": "87e minute, Penalty pour le Wydad. Daoudi le transforme."
+   }
+  ]
+ },
+ "a_9ace812d47": {
+  "id": "s045",
+  "ref": "Trois minutes plus tard, Fertout ajoute le deuxième.",
+  "chosen": "take0",
+  "wer": 0.125,
+  "hyp": "Trois minutes plus tard, Fertho ajoute le deuxième.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.125,
+    "hyp": "Trois minutes plus tard, Fertho ajoute le deuxième."
+   },
+   {
+    "label": "retake1 (26s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.25,
+    "hyp": "Trois minutes plus tard, Fertou ajoute la deuxième."
+   },
+   {
+    "label": "retake2 (19s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.125,
+    "hyp": "Trois minutes plus tard, Fertot ajoute le deuxième."
+   },
+   {
+    "label": "retake3 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.375,
+    "hyp": "Trois minutes plus tard. Faire-toi ajouter le deuxième."
+   },
+   {
+    "label": "retake4 (13s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.375,
+    "hyp": "Trois minutes plus tard, faire tout ajouter le deuxième."
+   }
+  ]
+ },
+ "a_37fb2c0fe4": {
+  "id": "s046",
+  "ref": "Au retour, au Soudan, personne ne marque.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Au retour au Soudan, personne ne marque.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Au retour au Soudan, personne ne marque."
+   }
+  ]
+ },
+ "a_ef8d046aef": {
+  "id": "s047",
+  "ref": "Le Wydad est champion d'Afrique pour la première fois de son histoire.",
+  "chosen": "take0",
+  "wer": 0.077,
+  "hyp": "Le Wydad est champion d'Atriques pour la première fois de son histoire.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.077,
+    "hyp": "Le Wydad est champion d'Atriques pour la première fois de son histoire."
+   }
+  ]
+ },
+ "a_0daa0a1b0b": {
+  "id": "s048",
+  "ref": "Dix ans plus tard, le Wydad joue une autre finale continentale : la Coupe d'Afrique des vainqueurs de coupe.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "10 ans plus tard, le Wydad joue une autre finale continentale, la Coupe d'Afrique des vainqueurs de coupe.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "10 ans plus tard, le Wydad joue une autre finale continentale, la Coupe d'Afrique des vainqueurs de coupe."
+   }
+  ]
+ },
+ "a_516224869b": {
+  "id": "s049",
+  "ref": "L'adversaire s'appelle Asante Kotoko, un club du Ghana.",
+  "chosen": "take0",
+  "wer": 0.1,
+  "hyp": "L'adversaire s'appelle Asante Kotoko en Club du Ghana.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.1,
+    "hyp": "L'adversaire s'appelle Asante Kotoko en Club du Ghana."
+   }
+  ]
+ },
+ "a_d55905869f": {
+  "id": "s050",
+  "ref": "À l'aller, à Casablanca, Mohamed Madihi marque en seconde période. Un à zéro.",
+  "chosen": "take0",
+  "wer": 0.357,
+  "hyp": "Al Ahly, à Casablanca, Mohamed Madihi, marque en seconde période, à Nazeo.",
+  "to_check": true,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.357,
+    "hyp": "Al Ahly, à Casablanca, Mohamed Madihi, marque en seconde période, à Nazeo."
+   },
+   {
+    "label": "retake1 (24s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.571,
+    "hyp": "Al Ahly, Casablanca, Mohamed Madihi, Mark en seconde période. Anazero."
+   },
+   {
+    "label": "retake2 (22s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.5,
+    "hyp": "Al Ahly, à Casablanca, Mohamed Madihi, Marc en seconde période, Anna Zého."
+   },
+   {
+    "label": "retake3 (24s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.571,
+    "hyp": "Al Ahly, Casablanca, Mohamed Madihi, Marc en seconde période. Ana Zého."
+   },
+   {
+    "label": "retake4 (24s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.571,
+    "hyp": "Al Ahly, Casablanca, Mohamed Madihi, Mark en seconde période, en Azeho."
+   }
+  ]
+ },
+ "a_ae01242495": {
+  "id": "s051",
+  "ref": "Le retour se joue au Ghana, à Kumasi. Le Wydad y perd deux buts à un.",
+  "chosen": "retake3 (24s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+  "wer": 0.0,
+  "hyp": "Le retour se joue au Ghana à Kumasi. Le Wydad y perd 2 buts à 1.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.188,
+    "hyp": "L'orator se joue au Ghana, à Kumasi. Le Wydad y perd deux buts à An."
+   },
+   {
+    "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.125,
+    "hyp": "Le retour se joue au Ghana, à Kumasi. Noaidad y perd deux buts à un."
+   },
+   {
+    "label": "retake2 (18s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.188,
+    "hyp": "Le retour se joue au Ghana, à Kumasi, le Wydad y perd deux bits en."
+   },
+   {
+    "label": "retake3 (24s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.0,
+    "hyp": "Le retour se joue au Ghana à Kumasi. Le Wydad y perd 2 buts à 1."
+   }
+  ]
+ },
+ "a_8c289f7f3d": {
+  "id": "s052",
+  "ref": "Sur l'ensemble des deux matchs, c'est deux partout.",
+  "chosen": "take0",
+  "wer": 0.1,
+  "hyp": "Sur l'ensemble des deux matchs, c'est deux par",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.1,
+    "hyp": "Sur l'ensemble des deux matchs, c'est deux par"
+   }
+  ]
+ },
+ "a_7c70f25bf6": {
+  "id": "s053",
+  "ref": "Reste la règle des buts marqués à l'extérieur.",
+  "chosen": "retake1 (35s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Reste la règle des buts marqués à l'extérieur,",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.222,
+    "hyp": "Restez la règle des Brits Marqués à l'extérieur."
+   },
+   {
+    "label": "retake1 (35s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Reste la règle des buts marqués à l'extérieur,"
+   }
+  ]
+ },
+ "a_afb957a489": {
+  "id": "s054",
+  "ref": "Le Wydad en a marqué un à Kumasi. Kotoko n'en a marqué aucun à Casablanca.",
+  "chosen": "retake4 (25s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+  "wer": 0.188,
+  "hyp": "Le Wydad en a marqué Anakumasi, Kotoko n'en a marqué aucun à Casablanca.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.812,
+    "hyp": "Wydad, Anakumasi, Kotoko, Okena, Casablanca"
+   },
+   {
+    "label": "retake1 (22s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.375,
+    "hyp": "Le Wydad en a marqué en Akumasi, Kotoko en a marqué au Kanaka, Casablanca."
+   },
+   {
+    "label": "retake2 (22s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.688,
+    "hyp": "Le Wydad en MRK en Komasi, Kotoko en MRK au Kanakasablanca"
+   },
+   {
+    "label": "retake3 (26s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.75,
+    "hyp": "Le Wydad, Onamarké, Onakumasi, Kotoko, Onamarké, Okana, Casablanca"
+   },
+   {
+    "label": "retake4 (25s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.188,
+    "hyp": "Le Wydad en a marqué Anakumasi, Kotoko n'en a marqué aucun à Casablanca."
+   }
+  ]
+ },
+ "a_f684ea2774": {
+  "id": "s055",
+  "ref": "Le trophée prend donc la route du Maroc.",
+  "chosen": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Le trophée prend donc la route du Maroc.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Le trophée prend donc la route du Maroc."
+   }
+  ]
+ },
+ "a_84c44f2928": {
+  "id": "s056",
+  "ref": "Aucun autre club marocain n'a gagné cette compétition.",
+  "chosen": "take0",
+  "wer": 0.111,
+  "hyp": "Aucun autre club marocain a gagné cette compétition.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.111,
+    "hyp": "Aucun autre club marocain a gagné cette compétition."
+   }
+  ]
+ },
+ "a_438016bbd3": {
+  "id": "s057",
+  "ref": "La Ligue des champions, elle, se fait attendre.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "La Ligue des Champions, elle se fait attendre.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "La Ligue des Champions, elle se fait attendre."
+   }
+  ]
+ },
+ "a_9087003c2a": {
+  "id": "s058",
+  "ref": "En deux mille onze, le Wydad atteint la finale contre l'Espérance de Tunis.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "En 2011, le Wydad atteint la finale contre l'espérance de Tunis.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "En 2011, le Wydad atteint la finale contre l'espérance de Tunis."
+   }
+  ]
+ },
+ "a_790f381d8b": {
+  "id": "s059",
+  "ref": "Zéro à zéro à Casablanca, puis défaite un à zéro à Tunis. Encore raté.",
+  "chosen": "retake2 (18s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.071,
+  "hyp": "0 à 0 à Casablanca, puis défaite 1 à 0 à Tunis, encore hâté.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (27s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.643,
+    "hyp": "Zého, Azého, Al Casablanca, puis défaite en Azého, Atunis. Encore raté."
+   },
+   {
+    "label": "retake2 (18s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.071,
+    "hyp": "0 à 0 à Casablanca, puis défaite 1 à 0 à Tunis, encore hâté."
+   }
+  ]
+ },
+ "a_36513d48bd": {
+  "id": "s060",
+  "ref": "Il faut patienter jusqu'en deux mille dix-sept.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Il faut patienter jusqu'en 2017.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Il faut patienter jusqu'en 2017."
+   }
+  ]
+ },
+ "a_beaf6b024b": {
+  "id": "s061",
+  "ref": "Nouvelle finale, contre Al Ahly, le géant égyptien.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Nouvelle finale contre Al Ahly, le géant égyptien.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Nouvelle finale contre Al Ahly, le géant égyptien."
+   }
+  ]
+ },
+ "a_7cd84ec87c": {
+  "id": "s062",
+  "ref": "À l'aller, à Alexandrie, le Wydad ramène un match nul, un partout.",
+  "chosen": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.385,
+  "hyp": "Al Ahly, à Alexandrie, le Wydad ramène en match nul, en partout.",
+  "to_check": true,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.692,
+    "hyp": "Al Ahly, Alexandrie, Le Wydad, Hamen, Match Null, Empartout Empartout"
+   },
+   {
+    "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.385,
+    "hyp": "Al Ahly, à Alexandrie, le Wydad ramène en match nul, en partout."
+   },
+   {
+    "label": "retake2 (21s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.385,
+    "hyp": "Al Ahly, Alexandrie, le Wydad ramène à match nul un partout."
+   },
+   {
+    "label": "retake3 (20s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.538,
+    "hyp": "Al Ahly, Alexandrie, le Wydad ramenant match nul, un bar"
+   },
+   {
+    "label": "retake4 (18s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.385,
+    "hyp": "Al Ahly, Alexandrie, Wydad ramène un match nul un partout."
+   }
+  ]
+ },
+ "a_918d4d55af": {
+  "id": "s063",
+  "ref": "Tout se joue au retour, à Casablanca.",
+  "chosen": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.0,
+  "hyp": "Tout se joue au retour, à Casablanca.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.286,
+    "hyp": "tous se jouent au retour à Casablanca."
+   },
+   {
+    "label": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.286,
+    "hyp": "tous se jouent au retour à Casablanca."
+   },
+   {
+    "label": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.0,
+    "hyp": "Tout se joue au retour, à Casablanca."
+   }
+  ]
+ },
+ "a_d25b100869": {
+  "id": "s064",
+  "ref": "Soixante-neuvième minute. Achraf Bencharki envoie un centre.",
+  "chosen": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.5,
+  "hyp": "69e minute, à CurvePensherky, envoie un centre.",
+  "to_check": true,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.625,
+    "hyp": "69e minute, à Krav Benchirky, envoie un centre."
+   },
+   {
+    "label": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.5,
+    "hyp": "69e minute, à CurvePensherky, envoie un centre."
+   },
+   {
+    "label": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.875,
+    "hyp": "69e minute, à Curve Ben Charquille, envoi un centre."
+   },
+   {
+    "label": "retake3 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.625,
+    "hyp": "69e minute. À Kotben-Turkey, envoie un centre."
+   },
+   {
+    "label": "retake4 (17s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.875,
+    "hyp": "69e minute, à Krav-ben-Turkey, on"
+   }
+  ]
+ },
+ "a_0decc19f66": {
+  "id": "s065",
+  "ref": "Walid El Karti monte plus haut que tout le monde, et marque de la tête.",
+  "chosen": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.133,
+  "hyp": "Walid El-Karty montre plus haut que tout le monde et marque de la tête.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.2,
+    "hyp": "Walid Al-Karty montre plus haut que tout le monde et marque de la tête."
+   },
+   {
+    "label": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.133,
+    "hyp": "Walid El-Karty montre plus haut que tout le monde et marque de la tête."
+   },
+   {
+    "label": "retake2 (20s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.267,
+    "hyp": "Wally Del Carty montre plus haut que tout le monde et marque de la tête."
+   },
+   {
+    "label": "retake3 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.2,
+    "hyp": "Walid Al-Karty montre plus haut que tout le monde et marque de la tête."
+   },
+   {
+    "label": "retake4 (29s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.6,
+    "hyp": "Walid Al-Kharty, Mont-Puy-Oketour-Monde, et Marc de la Tête"
+   }
+  ]
+ },
+ "a_0acc54ab93": {
+  "id": "s066",
+  "ref": "Un à zéro. Deux à un sur les deux matchs.",
+  "chosen": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "1 à 0, 2 à 1 sur les 2 matchs",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.3,
+    "hyp": "et Azeho, deux à un sur les deux matchs."
+   },
+   {
+    "label": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "1 à 0, 2 à 1 sur les 2 matchs"
+   }
+  ]
+ },
+ "a_f0b3ed019c": {
+  "id": "s067",
+  "ref": "Vingt-cinq ans après mille neuf cent quatre-vingt-douze, le Wydad est de nouveau champion d'Afrique.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "25 ans après 1992, le Wydad est de nouveau champion d'Afrique.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "25 ans après 1992, le Wydad est de nouveau champion d'Afrique."
+   }
+  ]
+ },
+ "a_2c136b7d5d": {
+  "id": "s068",
+  "ref": "Il décroche au passage sa place pour la Coupe du monde des clubs, aux Émirats arabes unis.",
+  "chosen": "take0",
+  "wer": 0.059,
+  "hyp": "Il décroche au passage sa place pour la Coupe du Mont des Clubs, aux Émirats-Arabes Unis.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.059,
+    "hyp": "Il décroche au passage sa place pour la Coupe du Mont des Clubs, aux Émirats-Arabes Unis."
+   }
+  ]
+ },
+ "a_94d98f9b17": {
+  "id": "s069",
+  "ref": "Deux ans plus tard, nous voilà à Radès, pour la finale retour contre l'Espérance de Tunis.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Deux ans plus tard, nous voilà à Radès. Pour la finale, retour contre l'espérance de Tunis.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Deux ans plus tard, nous voilà à Radès. Pour la finale, retour contre l'espérance de Tunis."
+   }
+  ]
+ },
+ "a_2b18a3241e": {
+  "id": "s070",
+  "ref": "C'est le soir du début : le but refusé, la vidéo en panne, les joueurs qui ne reviennent pas.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "C'est le soir du début, le but refusé, la vidéo en panne, les joueurs qui ne reviennent pas.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "C'est le soir du début, le but refusé, la vidéo en panne, les joueurs qui ne reviennent pas."
+   }
+  ]
+ },
+ "a_7556fa8862": {
+  "id": "s071",
+  "ref": "La suite se joue loin du terrain.",
+  "chosen": "retake1 (13s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "La suite se joue loin du terrain.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.143,
+    "hyp": "La suite se joue au loin du terrain."
+   },
+   {
+    "label": "retake1 (13s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "La suite se joue loin du terrain."
+   }
+  ]
+ },
+ "a_0c6a9f5e37": {
+  "id": "s072",
+  "ref": "Le comité exécutif de la Caf ordonne d'abord de rejouer le match sur terrain neutre.",
+  "chosen": "retake2 (22s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.0,
+  "hyp": "Le comité exécutif de la CAF ordonne d'abord de rejouer le match sur terrain neutre.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (24s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.125,
+    "hyp": "Le comité exécutif de la CAF ordonne d'abord de rejouer le match sur Terre-en-Neutre."
+   },
+   {
+    "label": "retake2 (22s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.0,
+    "hyp": "Le comité exécutif de la CAF ordonne d'abord de rejouer le match sur terrain neutre."
+   }
+  ]
+ },
+ "a_f56b3157f2": {
+  "id": "s073",
+  "ref": "Les deux clubs saisissent le tribunal arbitral du sport.",
+  "chosen": "take0",
+  "wer": 0.111,
+  "hyp": "Les deux clubs saisissent le tribunal arbitrage du sport.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.111,
+    "hyp": "Les deux clubs saisissent le tribunal arbitrage du sport."
+   }
+  ]
+ },
+ "a_7938ebd2fd": {
+  "id": "s074",
+  "ref": "Le trente et un juillet deux mille dix-neuf, ce tribunal juge que le comité exécutif n'avait pas compétence pour ordonner un nouveau match.",
+  "chosen": "take0",
+  "wer": 0.08,
+  "hyp": "Le 30 et un juillet 2019, ce criminel juge que le comité exécutif n'avait pas compétences pour ordonner un nouveau match.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.08,
+    "hyp": "Le 30 et un juillet 2019, ce criminel juge que le comité exécutif n'avait pas compétences pour ordonner un nouveau match."
+   }
+  ]
+ },
+ "a_6246818802": {
+  "id": "s075",
+  "ref": "Début août, la Caf considère le Wydad comme perdant. L'Espérance est déclarée championne.",
+  "chosen": "retake1 (22s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.071,
+  "hyp": "Début août, la cave considère le Wydad comme perdant. L'espérance est déclarée championne.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (22s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.071,
+    "hyp": "Début août, la cave considère le Wydad comme perdant. L'espérance est déclarée championne."
+   }
+  ]
+ },
+ "a_4bb794ee08": {
+  "id": "s076",
+  "ref": "Le Wydad fait appel, jusqu'au tribunal arbitral du sport.",
+  "chosen": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.1,
+  "hyp": "Le Wydad fait appel jusqu'au tribunal arbitrage du sport.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.3,
+    "hyp": "Le Wydad fait la peine jusqu'au tribunal arbitrage du sport."
+   },
+   {
+    "label": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.1,
+    "hyp": "Le Wydad fait appel jusqu'au tribunal arbitrage du sport."
+   }
+  ]
+ },
+ "a_b9a33adfeb": {
+  "id": "s077",
+  "ref": "En septembre deux mille vingt, cet appel est rejeté.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "En septembre 2020, cet appel est rejeté.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "En septembre 2020, cet appel est rejeté."
+   }
+  ]
+ },
+ "a_f90a24f95d": {
+  "id": "s078",
+  "ref": "L'Espérance garde le titre.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "L'Espérance garde le titre.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "L'Espérance garde le titre."
+   }
+  ]
+ },
+ "a_e7078a160c": {
+  "id": "s079",
+  "ref": "Trois ans plus tard, le Wydad est de nouveau en finale.",
+  "chosen": "take0",
+  "wer": 0.091,
+  "hyp": "Trois ans plus tard, le Wydad est de nouveau en Chinelle.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.091,
+    "hyp": "Trois ans plus tard, le Wydad est de nouveau en Chinelle."
+   }
+  ]
+ },
+ "a_d22229a50d": {
+  "id": "s080",
+  "ref": "Cette fois, il n'y a qu'un seul match.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "cette fois, il n'y a qu'un seul match.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "cette fois, il n'y a qu'un seul match."
+   }
+  ]
+ },
+ "a_6b974f0a68": {
+  "id": "s081",
+  "ref": "La Caf l'a placé à Casablanca, au stade Mohammed Cinq, un choix contesté par Al Ahly.",
+  "chosen": "retake4 (22s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+  "wer": 0.118,
+  "hyp": "La CAF l'a placé à Casablanca au stade Mohamed 5 en choix contesté par Al Ahly.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (20s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.412,
+    "hyp": "La CAF, la placerre Casablanca, au stade Mohamed V, en choix contesté par Al Ahly."
+   },
+   {
+    "label": "retake2 (24s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.235,
+    "hyp": "La CAF l'a placée à Casablanca, au Stade Mohamed V, en choix contesté par Al Ahly."
+   },
+   {
+    "label": "retake3 (21s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.353,
+    "hyp": "Lacaf, la placée à Casablanca, au stade Mohammed V, un choix contesté par Al Ahly."
+   },
+   {
+    "label": "retake4 (22s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.118,
+    "hyp": "La CAF l'a placé à Casablanca au stade Mohamed 5 en choix contesté par Al Ahly."
+   }
+  ]
+ },
+ "a_4e64720121": {
+  "id": "s082",
+  "ref": "Le trente mai deux mille vingt-deux, l'adversaire est donc encore Al Ahly.",
+  "chosen": "take0",
+  "wer": 0.071,
+  "hyp": "Le 30 mai 2022, l'adversaire est donc encore à Al Ahly.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.071,
+    "hyp": "Le 30 mai 2022, l'adversaire est donc encore à Al Ahly."
+   }
+  ]
+ },
+ "a_ef6335e82e": {
+  "id": "s083",
+  "ref": "Sur le banc du Wydad, Walid Regragui.",
+  "chosen": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.143,
+  "hyp": "sur le banc du Wydad, Walid Hokraqi.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.857,
+    "hyp": "C'est le bond de Wydad, Wallet Regreggy."
+   },
+   {
+    "label": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.143,
+    "hyp": "sur le banc du Wydad, Walid Hokraqi."
+   },
+   {
+    "label": "retake2 (18s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.714,
+    "hyp": "C'est le bon du Wydad, wallet for"
+   },
+   {
+    "label": "retake3 (19s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.429,
+    "hyp": "Sir Le Bon du Wydad, Walid Hakagi."
+   },
+   {
+    "label": "retake4 (17s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.571,
+    "hyp": "C'est le bon du Wydad, Walid Haggagi."
+   }
+  ]
+ },
+ "a_266a827f88": {
+  "id": "s084",
+  "ref": "Quinzième minute : Zouhair El Moutaraji ouvre le score.",
+  "chosen": "retake1 (23s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.375,
+  "hyp": "15e minute, Zuhair El-Moutaragi ouvre le score.",
+  "to_check": true,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.875,
+    "hyp": "15e minute, Zuhair and Moutaragi ou Florescaire."
+   },
+   {
+    "label": "retake1 (23s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.375,
+    "hyp": "15e minute, Zuhair El-Moutaragi ouvre le score."
+   },
+   {
+    "label": "retake2 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.375,
+    "hyp": "15e minute, Zwer el Moutaragi ouvre le score"
+   },
+   {
+    "label": "retake3 (16s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.625,
+    "hyp": "15e minute, Zwer et Moutaragi ouvrent le score."
+   },
+   {
+    "label": "retake4 (19s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.375,
+    "hyp": "15e minute, Zoë El-Motaghi ouvre le score."
+   }
+  ]
+ },
+ "a_4e8c7ca8a5": {
+  "id": "s085",
+  "ref": "Quarante-huitième minute : encore lui, et c'est deux à zéro.",
+  "chosen": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.273,
+  "hyp": "48e minute, encore 8, et c'est 2 à 0.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.545,
+    "hyp": "48 minutes en Corée et ses deux à zéro."
+   },
+   {
+    "label": "retake2 (15s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.273,
+    "hyp": "48e minute, encore 8, et c'est 2 à 0."
+   },
+   {
+    "label": "retake3 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.364,
+    "hyp": "48e minute, encore lui, et ses deux à zéro."
+   },
+   {
+    "label": "retake4 (17s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.364,
+    "hyp": "48e minute, encore lui et ses deux à zéro."
+   }
+  ]
+ },
+ "a_7b3b54df9f": {
+  "id": "s086",
+  "ref": "Le Wydad remporte sa troisième Ligue des champions.",
+  "chosen": "retake2 (11s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.0,
+  "hyp": "Le Wydad remporte sa troisième ligue des champions.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.25,
+    "hyp": "Le Wydad a remporté la troisième ligue des champions."
+   },
+   {
+    "label": "retake2 (11s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.0,
+    "hyp": "Le Wydad remporte sa troisième ligue des champions."
+   }
+  ]
+ },
+ "a_176dda6870": {
+  "id": "s087",
+  "ref": "Regragui quitte le club à la fin de la saison.",
+  "chosen": "take0",
+  "wer": 0.1,
+  "hyp": "Oregragi quitte le club à la fin de la saison.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.1,
+    "hyp": "Oregragi quitte le club à la fin de la saison."
+   }
+  ]
+ },
+ "a_5e34973f66": {
+  "id": "s088",
+  "ref": "Le trente et un août, la fédération lui confie l'équipe nationale, moins de trois mois avant la Coupe du monde au Qatar.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Le 31 août, la Fédération lui confie l'équipe nationale moins de 3 mois avant la Coupe du Monde au Qatar.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Le 31 août, la Fédération lui confie l'équipe nationale moins de 3 mois avant la Coupe du Monde au Qatar."
+   }
+  ]
+ },
+ "a_2c0ec7e51b": {
+  "id": "s089",
+  "ref": "En deux mille vingt-trois, les deux mêmes clubs se retrouvent en finale.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "En 2023, les deux mêmes clubs se retrouvent en finale.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "En 2023, les deux mêmes clubs se retrouvent en finale."
+   }
+  ]
+ },
+ "a_06f60ae379": {
+  "id": "s090",
+  "ref": "Al Ahly gagne deux à un au Caire.",
+  "chosen": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Al Ahly gagne 2 à 1 au Caire.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.125,
+    "hyp": "Al Ahly gagne, 2 à 1, au car."
+   },
+   {
+    "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Al Ahly gagne 2 à 1 au Caire."
+   }
+  ]
+ },
+ "a_d697448195": {
+  "id": "s091",
+  "ref": "Au retour, à Casablanca, Yahia Attiyat Allah donne l'avantage au Wydad.",
+  "chosen": "take0",
+  "wer": 0.333,
+  "hyp": "Au retour à Casablanca, Yaya Atya Al Ah donne l'avantage au Wydad.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.333,
+    "hyp": "Au retour à Casablanca, Yaya Atya Al Ah donne l'avantage au Wydad."
+   },
+   {
+    "label": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.333,
+    "hyp": "Autour, à Casablanca, Yahya, Atia Allah, donne l'avantage au Wydad."
+   },
+   {
+    "label": "retake2 (20s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.75,
+    "hyp": "Autour à Casablanca, Yaya Acha Alah, Don La Vantage ou Wydad"
+   },
+   {
+    "label": "retake3 (23s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.667,
+    "hyp": "Auto, Retour, Casablanca, Yaya, Atya, Allah, Don Levantage, Wydad"
+   },
+   {
+    "label": "retake4 (22s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.667,
+    "hyp": "Autre tour à Casablanca, yaya atiya ala, don la vantage au Wydad"
+   }
+  ]
+ },
+ "a_85202d3ff7": {
+  "id": "s092",
+  "ref": "Mohamed Abdelmonem égalise. Un partout.",
+  "chosen": "take0",
+  "wer": 0.6,
+  "hyp": "Mohamed Abdelmanem Igaliz, en partout.",
+  "to_check": true,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.6,
+    "hyp": "Mohamed Abdelmanem Igaliz, en partout."
+   },
+   {
+    "label": "retake1 (13s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.6,
+    "hyp": "Mohamed Apelmonem, Égalise, Amparthou, Amparthou"
+   },
+   {
+    "label": "retake2 (14s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.8,
+    "hyp": "Mohamed Abdelmanem Egaliz, en Bactou."
+   },
+   {
+    "label": "retake3 (14s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.6,
+    "hyp": "Mohamed Abdelmonem, Égales, Amparto, Amparto"
+   },
+   {
+    "label": "retake4 (14s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.8,
+    "hyp": "Mohamed Abdelmouneim, Égalees, Ampactou"
+   }
+  ]
+ },
+ "a_fee3126749": {
+  "id": "s093",
+  "ref": "Le trophée part en Égypte. C'est le onzième pour Al Ahly.",
+  "chosen": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.083,
+  "hyp": "Le trophée part en Égypte. C'est le 11e pour Al Ahly.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.25,
+    "hyp": "Le Crofé par en Égypte. C'est le 11e pour Al Ahly."
+   },
+   {
+    "label": "retake1 (16s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.083,
+    "hyp": "Le trophée part en Égypte. C'est le 11e pour Al Ahly."
+   }
+  ]
+ },
+ "a_f3388aea28": {
+  "id": "s094",
+  "ref": "En deux mille vingt-cinq, le Wydad dispute la nouvelle Coupe du monde des clubs, aux États-Unis.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "En 2025, le Wydad dispute la Nouvelle Coupe du Monde des Clubs aux États-Unis.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "En 2025, le Wydad dispute la Nouvelle Coupe du Monde des Clubs aux États-Unis."
+   }
+  ]
+ },
+ "a_ee30c2c660": {
+  "id": "s095",
+  "ref": "Premier match à Philadelphie, contre Manchester City.",
+  "chosen": "take0",
+  "wer": 0.143,
+  "hyp": "Premier match à Philadelphia contre Manchester City",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.143,
+    "hyp": "Premier match à Philadelphia contre Manchester City"
+   },
+   {
+    "label": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 1.0,
+    "hyp": "et beaucoup plus d'un philadelphien contre"
+   },
+   {
+    "label": "retake2 (13s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.143,
+    "hyp": "Premier match à Philadelphia contre Manchester City."
+   },
+   {
+    "label": "retake3 (14s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.143,
+    "hyp": "Chromier match à Philadelphie contre Manchester City"
+   },
+   {
+    "label": "retake4 (15s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.143,
+    "hyp": "Premier match à Philadelphia contre Manchester City."
+   }
+  ]
+ },
+ "a_bc17a0fbbd": {
+  "id": "s096",
+  "ref": "Phil Foden, puis Jérémy Doku. Défaite deux à zéro.",
+  "chosen": "retake3 (19s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+  "wer": 0.111,
+  "hyp": "Phil Foden, puis Jeremy Docku, défaite 2 à 0.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.556,
+    "hyp": "Thyl Foden, Priserémi Dokou, Défait 2 à 0."
+   },
+   {
+    "label": "retake1 (18s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.444,
+    "hyp": "Phil Foden, Prix-Gérémie D'Ocu, défaite 2 à 0."
+   },
+   {
+    "label": "retake2 (21s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.667,
+    "hyp": "Phil Foden, Prix Jeremy Dooku, Défaites de Azeho"
+   },
+   {
+    "label": "retake3 (19s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.111,
+    "hyp": "Phil Foden, puis Jeremy Docku, défaite 2 à 0."
+   }
+  ]
+ },
+ "a_6a4983a94d": {
+  "id": "s097",
+  "ref": "Ensuite, la Juventousse : quatre à un.",
+  "chosen": "retake4 (12s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+  "wer": 0.333,
+  "hyp": "Ensuite, la juventousse, quatre ans.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.5,
+    "hyp": "Ensuite, la juve en tous quatre à un."
+   },
+   {
+    "label": "retake1 (11s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.667,
+    "hyp": "Ensuite, la Juventus-Katra"
+   },
+   {
+    "label": "retake2 (12s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.667,
+    "hyp": "Ensuite, la juve en tous quatre"
+   },
+   {
+    "label": "retake3 (13s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.5,
+    "hyp": "Ensuite, la Juventus, 4 ans."
+   },
+   {
+    "label": "retake4 (12s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.333,
+    "hyp": "Ensuite, la juventousse, quatre ans."
+   }
+  ]
+ },
+ "a_6974633766": {
+  "id": "s098",
+  "ref": "Enfin Al Aïne : deux à un, malgré un but de Cassius Mailula.",
+  "chosen": "retake2 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+  "wer": 0.25,
+  "hyp": "enfin Al Ain, 2 à 1, malgré un peu de Cassius Malula.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.333,
+    "hyp": "Al Ain, 2 à 1, malgré un brut de Cassius Mayula."
+   },
+   {
+    "label": "retake1 (19s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.5,
+    "hyp": "Enfin, Al Ain, Deuzaan, malgré un but de cacius maulaire."
+   },
+   {
+    "label": "retake2 (17s, {'exaggeration': 0.4, 'cfg_weight': 0.5, 'temperature': 0.6})",
+    "wer": 0.25,
+    "hyp": "enfin Al Ain, 2 à 1, malgré un peu de Cassius Malula."
+   },
+   {
+    "label": "retake3 (20s, {'exaggeration': 0.4, 'cfg_weight': 0.6, 'temperature': 0.5})",
+    "wer": 0.5,
+    "hyp": "Al Ain, Dozaan, malgré un but de Cassius, Mayula"
+   },
+   {
+    "label": "retake4 (17s, {'exaggeration': 0.35, 'cfg_weight': 0.5, 'temperature': 0.65})",
+    "wer": 0.5,
+    "hyp": "Al Ahly, De Anne, malgré un but de Cassius Mayula."
+   }
+  ]
+ },
+ "a_a768f68a21": {
+  "id": "s099",
+  "ref": "Trois matchs, et pas un seul point.",
+  "chosen": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Trois matchs et pas un seul point.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Trois matchs et pas un seul point."
+   }
+  ]
+ },
+ "a_c521ecd9dc": {
+  "id": "s100",
+  "ref": "Au Maroc, la saison suivante n'arrange rien.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "au Maroc, la saison suivante n'arrange rien.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "au Maroc, la saison suivante n'arrange rien."
+   }
+  ]
+ },
+ "a_e2ed5c3779": {
+  "id": "s101",
+  "ref": "Le titre revient au Maghreb de Fès, champion pour la première fois depuis quarante et un ans.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Le titre revient au Maghreb de Fès, champion pour la première fois depuis 41 ans.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Le titre revient au Maghreb de Fès, champion pour la première fois depuis 41 ans."
+   }
+  ]
+ },
+ "a_22c81eacce": {
+  "id": "s102",
+  "ref": "Le Wydad, lui, termine la saison à la cinquième place.",
+  "chosen": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Le Wydad, lui, termine la saison à la cinquième place.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Le Wydad, lui, termine la saison à la cinquième place."
+   }
+  ]
+ },
+ "a_1d3edf3ab0": {
+  "id": "s103",
+  "ref": "Cinquième, pour ce club, c'est peu.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Cinquième pour ce club, c'est peu.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Cinquième pour ce club, c'est peu."
+   }
+  ]
+ },
+ "a_938adc2b57": {
+  "id": "s104",
+  "ref": "Ce n'est pourtant pas son premier creux.",
+  "chosen": "retake1 (12s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Ce n'est pourtant pas son premier creux.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.125,
+    "hyp": "Ce n'est pourtant pas son premier cas."
+   },
+   {
+    "label": "retake1 (12s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Ce n'est pourtant pas son premier creux."
+   }
+  ]
+ },
+ "a_e366d9d919": {
+  "id": "s105",
+  "ref": "Il a attendu vingt-cinq ans entre deux Ligues des champions.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Il a attendu 25 ans entre deux ligues des champions.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Il a attendu 25 ans entre deux ligues des champions."
+   }
+  ]
+ },
+ "a_2ee5d72d22": {
+  "id": "s106",
+  "ref": "Il a perdu une finale sur tapis vert, après avoir quitté le terrain.",
+  "chosen": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Il a perdu une finale sur tapis vert après avoir quitté le terrain.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.154,
+    "hyp": "Il a perdu une finale sur Tapiverre après avoir quitté le terrain."
+   },
+   {
+    "label": "retake1 (17s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Il a perdu une finale sur tapis vert après avoir quitté le terrain."
+   }
+  ]
+ },
+ "a_5a8359a2e9": {
+  "id": "s107",
+  "ref": "Trois ans plus tard, il battait Al Ahly en finale, chez lui.",
+  "chosen": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.0,
+  "hyp": "Trois ans plus tard, il battait Al Ahly en finale chez lui.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.167,
+    "hyp": "Trois ans plus tard, il va être Al Ahly en finale chez lui."
+   },
+   {
+    "label": "retake1 (15s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.0,
+    "hyp": "Trois ans plus tard, il battait Al Ahly en finale chez lui."
+   }
+  ]
+ },
+ "a_ecebf80d73": {
+  "id": "s108",
+  "ref": "Tout ça a commencé au bord d'une piscine.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "Tout ça a commencé au bord d'une piscine.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "Tout ça a commencé au bord d'une piscine."
+   }
+  ]
+ },
+ "a_7e16b43fe8": {
+  "id": "s109",
+  "ref": "La saison qui vient dira s'il sait encore remonter.",
+  "chosen": "take0",
+  "wer": 0.0,
+  "hyp": "La saison qui vient dira s'il sait encore remonter.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.0,
+    "hyp": "La saison qui vient dira s'il sait encore remonter."
+   }
+  ]
+ },
+ "a_ee44cba391": {
+  "id": "s110",
+  "ref": "Prochain épisode : on traverse Casablanca pour aller voir le voisin.",
+  "chosen": "retake1 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+  "wer": 0.1,
+  "hyp": "Prochaine épisode, on traverse Casablanca pour aller voir le voisin.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.2,
+    "hyp": "prochain épisode, on traverse Casablanca pour aller voir les voisins."
+   },
+   {
+    "label": "retake1 (14s, {'exaggeration': 0.45, 'cfg_weight': 0.45, 'temperature': 0.75})",
+    "wer": 0.1,
+    "hyp": "Prochaine épisode, on traverse Casablanca pour aller voir le voisin."
+   }
+  ]
+ },
+ "a_8208f2d0a2": {
+  "id": "s111",
+  "ref": "Et vous, quel club marocain voulez-vous voir raconté ici ? Dites-le en commentaire.",
+  "chosen": "take0",
+  "wer": 0.071,
+  "hyp": "Et vous, quel club marocain voulez-vous voir raconter ici ? Dites-le en commentaire.",
+  "to_check": false,
+  "takes": [
+   {
+    "label": "take0",
+    "wer": 0.071,
+    "hyp": "Et vous, quel club marocain voulez-vous voir raconter ici ? Dites-le en commentaire."
+   }
+  ]
+ }
+}

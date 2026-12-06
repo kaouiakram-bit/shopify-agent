@@ -1,13 +1,18 @@
 {
   "club": "wydad_casablanca",
-  "updated": "2026-12-06",
+  "updated": "2026-12-06T23:55Z",
   "steps": {
-    "1_environnement": "fait: Python 3.11/3.13, FFmpeg 6.1.1, 4 CPU, 15 Go RAM, pas de GPU, 60 Go libres. Réseau: wikipedia/wikimedia/archive.org/huggingface/pypi OK; sites de presse bloqués en direct (passer par WebSearch/web-fetch).",
+    "1_environnement": "fait (conteneur Linux: ffmpeg 6.1.1, venv /home/user/venvs/tts avec chatterbox-tts, faster-whisper, setuptools<81)",
     "2_arborescence": "fait",
-    "3_recherche": "en cours: wiki fr/en/ar dans research/raw; recherches web faites sur fondation 1937, 1992, 2002, 2017, 2019 Radès/TAS, 2022, 2023, Mondial des clubs 2025, Botola 2025-26 (MAS champion, WAC 5e), Badou Zaki 1986. claims.csv pas encore écrit.",
-    "4_scenario": "à faire",
-    "5_voix": "venv /home/user/venvs/tts avec chatterbox-tts installé (non testé)",
-    "6_a_11": "à faire"
+    "3_recherche": "fait: research/claims.csv (42 faits), research/sources.tsv, research/raw/",
+    "4_scenario": "fait: script/script_v4.md (relu par un relecteur indépendant, qa/relecture_independante_v2.md)",
+    "5_voix": "fait: audio/final/ (meilleure prise choisie par ASR), rapport qa/voice_takes_report.json",
+    "6_visuels": "fait: visuals/commons (12 photos), visuals/generated (59 images), visuals/rights_register.csv",
+    "7_musique": "fait: assets/music/generated (musique générée par code)",
+    "8_montage": "en cours: edit/render.py -> edit/out/wydad_v1.mp4 + .srt",
+    "9_youtube": "en cours: youtube/",
+    "10_shorts": "script prêt: edit/make_shorts.py",
+    "11_qa": "script prêt: edit/qa_check.py"
   },
-  "next": "écrire research/claims.csv + dossier.md à partir des résultats, puis scénario"
+  "resume": "cd clubs/wydad_casablanca/edit && python render.py && python make_youtube.py && python make_shorts.py && python qa_check.py"
 }

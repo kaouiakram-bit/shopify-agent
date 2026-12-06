@@ -1,0 +1,800 @@
+{
+ "s001": {
+  "audio": "a_59ec48b852",
+  "ref": "Une finale de Ligue des champions d'Afrique, en Tunisie.",
+  "hyp": "une finale de Ligue des champions d'Afrique en Tunisie",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s002": {
+  "audio": "a_71cb6a1ed1",
+  "ref": "On joue depuis à peu près une heure.",
+  "hyp": "On joue depuis à peu près une heure.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s003": {
+  "audio": "a_5401adf058",
+  "ref": "Le Wydad Casablanca croit égaliser. Le but est refusé.",
+  "hyp": "le Wydad Casablanca croix égalisé, le but est refusé.",
+  "wer": 0.222,
+  "flag": false
+ },
+ "s004": {
+  "audio": "a_7650fa5a28",
+  "ref": "Normalement, l'arbitre peut revoir l'action à la vidéo.",
+  "hyp": "Normalement, l'arbitre peut revoir l'action à la vidéo.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s005": {
+  "audio": "a_6b48511efc",
+  "ref": "Ce soir-là, la vidéo ne marche pas.",
+  "hyp": "Ce soir-là, la vidéo ne marche pas.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s006": {
+  "audio": "a_3297567cb3",
+  "ref": "Les joueurs marocains quittent la pelouse, et ils ne reviennent pas.",
+  "hyp": "Les joueurs marocains quittent la pelouse et ne reviennent pas.",
+  "wer": 0.091,
+  "flag": false
+ },
+ "s007": {
+  "audio": "a_99a2e873a9",
+  "ref": "Il faudra plus d'un an, et deux passages devant un tribunal suisse, pour que cette finale soit définitivement tranchée.",
+  "hyp": "il faudra plus d'un an et deux passages devant un tribunal suisse  pour que cette finale soit définitivement tranchée.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s008": {
+  "audio": "a_455051d438",
+  "ref": "On y reviendra.",
+  "hyp": "On y revient-t-à.",
+  "wer": 1.0,
+  "flag": true
+ },
+ "s009": {
+  "audio": "a_8463147b99",
+  "ref": "Pour comprendre pourquoi un club en arrive là, il faut d'abord savoir d'où il vient.",
+  "hyp": "Faut comprendre pourquoi un chef en arrive là, il faut d'abord savoir d'où il vient.",
+  "wer": 0.118,
+  "flag": false
+ },
+ "s010": {
+  "audio": "a_af3e134799",
+  "ref": "Et celui-là vient d'une piscine.",
+  "hyp": "Et celui-là vient d'une piscine.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s011": {
+  "audio": "a_d60e4517cf",
+  "ref": "Casablanca, à la fin des années trente. Le Maroc est sous protectorat français.",
+  "hyp": "Casablanca à la fin des années 30. Le Maroc est sous protectorat français.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s012": {
+  "audio": "a_1a45eee826",
+  "ref": "Dans la ville, l'accès des Marocains aux piscines est très restreint.",
+  "hyp": "Dans la ville, l'accès des marocans aux piscines est très restrant.",
+  "wer": 0.167,
+  "flag": false
+ },
+ "s013": {
+  "audio": "a_730a35319f",
+  "ref": "Pour un jeune Marocain, piquer une tête dans une piscine de la ville n'a rien d'évident.",
+  "hyp": "Pour un jeune marocain, piquer une tête dans une piscine de la ville n'a rien d'évident.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s014": {
+  "audio": "a_b10e4c8b4f",
+  "ref": "Un petit groupe de Casablancais cherche une porte d'entrée.",
+  "hyp": "un petit groupe de casablanquets cherchent une porte d'entrée.  Un même C-Ray.",
+  "wer": 0.6,
+  "flag": true
+ },
+ "s015": {
+  "audio": "a_e1c9bd70c5",
+  "ref": "Il la trouve dans un sport qui n'inquiète pas grand monde : le water-polo.",
+  "hyp": "et la touche dans un sparky naked par Grand Monde.  Le waiter pour l'eau.",
+  "wer": 0.733,
+  "flag": true
+ },
+ "s016": {
+  "audio": "a_b9206ff079",
+  "ref": "Un club de natation, avec des Marocains dedans, ça paraît inoffensif.",
+  "hyp": "Un club de natation avec des maraux candidats s'apparaît inoffensif.",
+  "wer": 0.364,
+  "flag": true
+ },
+ "s017": {
+  "audio": "a_b7c9590aaa",
+  "ref": "Le huit mai mille neuf cent trente-sept, le Wydad Athletic Club est fondé.",
+  "hyp": "Le Rutemai 1937, le Wydad Athletic Club, Effondé",
+  "wer": 0.286,
+  "flag": true
+ },
+ "s018": {
+  "audio": "a_91ad14c008",
+  "ref": "Celui qui mène le groupe s'appelle Mohamed Benjelloun Touimi.",
+  "hyp": "C'est lui qui mène le groupe, s'appelle Mohamed Banjalon-Tweeny.",
+  "wer": 0.5,
+  "flag": true
+ },
+ "s019": {
+  "audio": "a_c2477fdad9",
+  "ref": "Et le nom, Wydad, d'où vient-il ?",
+  "hyp": "El Anon, Wydad, Duvientil, Duvientil",
+  "wer": 0.875,
+  "flag": true
+ },
+ "s020": {
+  "audio": "a_921bc387ab",
+  "ref": "On raconte qu'il viendrait d'un film égyptien qui portait ce titre.",
+  "hyp": "On raconte qu'il viendrait d'un film égyptien qui portait ce titre.  Isya M.",
+  "wer": 0.154,
+  "flag": false
+ },
+ "s021": {
+  "audio": "a_a80eb11e9d",
+  "ref": "On n'a pas trouvé de preuve solide, alors on le garde au conditionnel.",
+  "hyp": "On n'est pas trouvé de preuves solides, alors on le garde au conditionnel.",
+  "wer": 0.214,
+  "flag": false
+ },
+ "s022": {
+  "audio": "a_93a89cba09",
+  "ref": "Deux ans plus tard, en mille neuf cent trente-neuf, le club ouvre une section de football.",
+  "hyp": "2 ans plus tard, en 1939, le club ouvre une section de football.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s023": {
+  "audio": "a_0cfc89a7d7",
+  "ref": "C'est elle qui va porter son nom bien au-delà de Casablanca.",
+  "hyp": "c'est elle qui va porter son nom bien au de la Casablanca.",
+  "wer": 0.154,
+  "flag": false
+ },
+ "s024": {
+  "audio": "a_a93b799842",
+  "ref": "Quand on remonte le fil, c'est la durée qui frappe.",
+  "hyp": "Quand on remonte le film, c'est la durée qui frappe.  Si, la durée qui...",
+  "wer": 0.455,
+  "flag": true
+ },
+ "s025": {
+  "audio": "a_ed68fb5c4f",
+  "ref": "Le Wydad traverse le protectorat, l'indépendance, puis des décennies de championnat marocain.",
+  "hyp": "Le Wydad traverse le Protektora, l'indépendance, puis des décennies de championnat marocain.",
+  "wer": 0.077,
+  "flag": false
+ },
+ "s026": {
+  "audio": "a_c7600a64bc",
+  "ref": "Il devient l'un des clubs les plus titrés du pays.",
+  "hyp": "il devient l'un des clubs les plus titres du pays.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s027": {
+  "audio": "a_cb8a8ab33d",
+  "ref": "Son stade historique, c'est Mohammed Cinq, en plein Casablanca.",
+  "hyp": "Son stade historique, c'est Mohamed 5, en plaques à Casablanca.",
+  "wer": 0.3,
+  "flag": true
+ },
+ "s028": {
+  "audio": "a_f092df6378",
+  "ref": "Et parmi tous les joueurs passés par là, il y en a un dont le nom revient toujours.",
+  "hyp": "et parmi tous les joueurs passés par là, il y en a un dont le nom revient tout joueur.",
+  "wer": 0.111,
+  "flag": false
+ },
+ "s029": {
+  "audio": "a_e43d67f1fb",
+  "ref": "Un gardien.",
+  "hyp": "Angardia",
+  "wer": 1.0,
+  "flag": true
+ },
+ "s030": {
+  "audio": "a_20f3924b1e",
+  "ref": "Il s'appelle Badou Zaki.",
+  "hyp": "Ça s'appelle Badouzaki.",
+  "wer": 0.6,
+  "flag": true
+ },
+ "s031": {
+  "audio": "a_e489645331",
+  "ref": "Il arrive au Wydad en mille neuf cent soixante-dix-huit, et il y joue huit saisons.",
+  "hyp": "Il arrive au Wydad en 1978 et il est joué huit saisons.",
+  "wer": 0.059,
+  "flag": false
+ },
+ "s032": {
+  "audio": "a_99de3ad197",
+  "ref": "En mille neuf cent quatre-vingt-six, le Maroc dispute la Coupe du monde au Mexique.",
+  "hyp": "En 1986, le Maroc dispute la Coupe du Monde au Mexique.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s033": {
+  "audio": "a_b67fd7ee72",
+  "ref": "Il réussit ce qu'aucune équipe africaine n'avait fait avant lui : finir premier de son groupe.",
+  "hyp": "Il réussit ce qu'aucune équipe africaine n'avait fait avant lui, finir premier de son groupe.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s034": {
+  "audio": "a_5b0d4bb2a2",
+  "ref": "Dans les buts, il y a Badou Zaki.",
+  "hyp": "Dans les Brutes, il y a Badozaki",
+  "wer": 0.375,
+  "flag": true
+ },
+ "s035": {
+  "audio": "a_1eee88d5b2",
+  "ref": "La même année, le magazine France Football le désigne meilleur joueur africain.",
+  "hyp": "La même année, le magazine France Football le désigne meilleur joueur africain.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s036": {
+  "audio": "a_48bfda2528",
+  "ref": "Il arrive premier du vote, avec cent vingt-cinq points.",
+  "hyp": "Il arrive premier du vote avec 125 points.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s037": {
+  "audio": "a_3753498cc8",
+  "ref": "Entre-temps, il a quitté Casablanca pour Majorque, en Espagne.",
+  "hyp": "entretemps, il a quitté Casablanca pour Majorca en Espagne.",
+  "wer": 0.3,
+  "flag": true
+ },
+ "s038": {
+  "audio": "a_d181d38f68",
+  "ref": "Un Ballon d'or africain pour un gardien, c'est rare.",
+  "hyp": "un baron d'or africain pour un gardien, c'est rare, c'est rare.",
+  "wer": 0.364,
+  "flag": true
+ },
+ "s039": {
+  "audio": "a_2f4b032fc4",
+  "ref": "Mais en club, le Wydad n'a encore jamais gagné la grande coupe d'Afrique.",
+  "hyp": "Mais en club, le Wydad n'a encore jamais gagné la Grande Coupe d'Afrique.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s040": {
+  "audio": "a_37fe5b85b2",
+  "ref": "Il va falloir attendre six ans.",
+  "hyp": "Il va falloir attendre 6 ans. 6 ans.",
+  "wer": 0.333,
+  "flag": true
+ },
+ "s041": {
+  "audio": "a_0636710ef3",
+  "ref": "En mille neuf cent quatre-vingt-douze, le Wydad atteint la finale de la Coupe d'Afrique des clubs champions.",
+  "hyp": "en 1992. Le Wydad atteint la finale de la Coupe d'Afrique des clubs champions.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s042": {
+  "audio": "a_1d55d9f3c9",
+  "ref": "La compétition prendra plus tard le nom de Ligue des champions.",
+  "hyp": "La compétition prendra plus tard le nom de ligue des champions.  La champion, Sikies.",
+  "wer": 0.273,
+  "flag": true
+ },
+ "s043": {
+  "audio": "a_b38aa3f4e0",
+  "ref": "En face, Al-Hilal, un club soudanais.",
+  "hyp": "en face à L'Hilal, un club soudanais.  À nos cités d'eau, all !",
+  "wer": 1.143,
+  "flag": true
+ },
+ "s044": {
+  "audio": "a_d8d5e07871",
+  "ref": "Le match aller se joue à Casablanca.",
+  "hyp": "Le match, Al Ahly se joue à Casablanca.",
+  "wer": 0.286,
+  "flag": true
+ },
+ "s045": {
+  "audio": "a_5a8ea69b9d",
+  "ref": "Pendant très longtemps, le score ne bouge pas.",
+  "hyp": "Pendant très longtemps, le score ne bouge pas.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s046": {
+  "audio": "a_5a7e88b611",
+  "ref": "Quatre-vingt-septième minute : penalty pour le Wydad. Daoudi le transforme.",
+  "hyp": "87e minute, Penauti pour le Wydad, Daoudi le transforme.",
+  "wer": 0.364,
+  "flag": true
+ },
+ "s047": {
+  "audio": "a_9ace812d47",
+  "ref": "Trois minutes plus tard, Fertout ajoute le deuxième.",
+  "hyp": "Trois minutes plus tard, Fertho ajoute le deuxième.",
+  "wer": 0.125,
+  "flag": false
+ },
+ "s048": {
+  "audio": "a_37fb2c0fe4",
+  "ref": "Au retour, au Soudan, personne ne marque.",
+  "hyp": "Au retour au Soudan, personne ne marque.  Némarque?",
+  "wer": 0.143,
+  "flag": false
+ },
+ "s049": {
+  "audio": "a_ef8d046aef",
+  "ref": "Le Wydad est champion d'Afrique pour la première fois de son histoire.",
+  "hyp": "Le Wydad est champion d'Atlantique pour la première fois de son histoire.  Romain, Yémen, Haït",
+  "wer": 0.308,
+  "flag": true
+ },
+ "s050": {
+  "audio": "a_0daa0a1b0b",
+  "ref": "Dix ans plus tard, le Wydad joue une autre finale continentale : la Coupe d'Afrique des vainqueurs de coupe.",
+  "hyp": "10 ans plus tard, le Wydad joue une autre finale continentale, la Coupe d'Afrique des vainqueurs de Coupe.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s051": {
+  "audio": "a_516224869b",
+  "ref": "L'adversaire s'appelle Asante Kotoko, un club du Ghana.",
+  "hyp": "L'adversaire s'appelle Asante Kotoko en Club du Ghana.",
+  "wer": 0.1,
+  "flag": false
+ },
+ "s052": {
+  "audio": "a_d55905869f",
+  "ref": "À l'aller, à Casablanca, Mohamed Madihi marque en seconde période. Un à zéro.",
+  "hyp": "Al Ahly, à Casablanca, Mohamed Madihi, Marc en seconde période,  Anaseo.",
+  "wer": 0.5,
+  "flag": true
+ },
+ "s053": {
+  "audio": "a_ae01242495",
+  "ref": "Le retour se joue au Ghana, à Kumasi. Le Wydad y perd deux buts à un.",
+  "hyp": "L'orator se joue au Ghana, à Kumasi. Le Wydad y perd deux buts à An.",
+  "wer": 0.188,
+  "flag": false
+ },
+ "s054": {
+  "audio": "a_8c289f7f3d",
+  "ref": "Sur l'ensemble des deux matchs, c'est deux partout.",
+  "hyp": "sur l'ensemble des deux matchs, c'est deux par tous.",
+  "wer": 0.2,
+  "flag": false
+ },
+ "s055": {
+  "audio": "a_7c70f25bf6",
+  "ref": "Reste la règle des buts marqués à l'extérieur.",
+  "hyp": "Restez la règle des Brits Marques à l'extérieur.",
+  "wer": 0.222,
+  "flag": false
+ },
+ "s056": {
+  "audio": "a_afb957a489",
+  "ref": "Le Wydad en a marqué un à Kumasi. Kotoko n'en a marqué aucun à Casablanca.",
+  "hyp": "Wydad, Anakumasi, Kotoko, Oken, Casablanca",
+  "wer": 0.812,
+  "flag": true
+ },
+ "s057": {
+  "audio": "a_559b8a6f00",
+  "ref": "Le trophée part au Maroc.",
+  "hyp": "Le trophée par Omarok. Chère tous les corps.  Bah l'arteur, qu'elle rie? M'être chère?  Laman, m'être chère tout quoi?",
+  "wer": 4.2,
+  "flag": true
+ },
+ "s058": {
+  "audio": "a_84c44f2928",
+  "ref": "Aucun autre club marocain n'a gagné cette compétition.",
+  "hyp": "Aucun autre club marocain a gagné cette compétition.",
+  "wer": 0.111,
+  "flag": false
+ },
+ "s059": {
+  "audio": "a_438016bbd3",
+  "ref": "La Ligue des champions, elle, se fait attendre.",
+  "hyp": "La Ligue des Champions, elle, se fait attendre.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s060": {
+  "audio": "a_9087003c2a",
+  "ref": "En deux mille onze, le Wydad atteint la finale contre l'Espérance de Tunis.",
+  "hyp": "En 2011, le Wydad atteint la finale contre l'espérance de Tunis.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s061": {
+  "audio": "a_ad100efc3e",
+  "ref": "Zéro à zéro à Casablanca, défaite un à zéro à Tunis.",
+  "hyp": "0 à 0 à Casablanca, de fait 1 à 0 à Tunis.",
+  "wer": 0.182,
+  "flag": false
+ },
+ "s062": {
+  "audio": "a_6147b114b8",
+  "ref": "Encore raté.",
+  "hyp": "Angkor-Reti",
+  "wer": 1.0,
+  "flag": true
+ },
+ "s063": {
+  "audio": "a_36513d48bd",
+  "ref": "Il faut patienter jusqu'en deux mille dix-sept.",
+  "hyp": "Il faut patienter jusqu'en 2017.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s064": {
+  "audio": "a_beaf6b024b",
+  "ref": "Nouvelle finale, contre Al Ahly, le géant égyptien.",
+  "hyp": "Nouvelle finale contre Al Ahly, le géant égyptien.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s065": {
+  "audio": "a_7cd84ec87c",
+  "ref": "À l'aller, à Alexandrie, le Wydad ramène un match nul, un partout.",
+  "hyp": "Al Ahly, Alexandrie, Le Wydad, Haman, Match Null, Empartout.  Empartout.",
+  "wer": 0.692,
+  "flag": true
+ },
+ "s066": {
+  "audio": "a_918d4d55af",
+  "ref": "Tout se joue au retour, à Casablanca.",
+  "hyp": "tous se jouent au retour à Casablanca.",
+  "wer": 0.286,
+  "flag": true
+ },
+ "s067": {
+  "audio": "a_d25b100869",
+  "ref": "Soixante-neuvième minute. Achraf Bencharki envoie un centre.",
+  "hyp": "69e minute, à CAF Benchirky, envoie un centre.",
+  "wer": 0.625,
+  "flag": true
+ },
+ "s068": {
+  "audio": "a_0decc19f66",
+  "ref": "Walid El Karti monte plus haut que tout le monde, et marque de la tête.",
+  "hyp": "Walid Al-Karty monte plus haut que tout le monde et marque de la tête.",
+  "wer": 0.133,
+  "flag": false
+ },
+ "s069": {
+  "audio": "a_0acc54ab93",
+  "ref": "Un à zéro. Deux à un sur les deux matchs.",
+  "hyp": "et Azeho, deux à un sur les deux matchs.",
+  "wer": 0.3,
+  "flag": true
+ },
+ "s070": {
+  "audio": "a_f0b3ed019c",
+  "ref": "Vingt-cinq ans après mille neuf cent quatre-vingt-douze, le Wydad est de nouveau champion d'Afrique.",
+  "hyp": "25 ans après 1992, le Wydad est de nouveau champion d'Afrique.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s071": {
+  "audio": "a_2c136b7d5d",
+  "ref": "Il décroche au passage sa place pour la Coupe du monde des clubs, aux Émirats arabes unis.",
+  "hyp": "Il décroche au passage sa place pour la Coupe du Mont des Clubs, aux Émirats-Arabes Unis.",
+  "wer": 0.059,
+  "flag": false
+ },
+ "s072": {
+  "audio": "a_94d98f9b17",
+  "ref": "Deux ans plus tard, nous voilà à Radès, pour la finale retour contre l'Espérance de Tunis.",
+  "hyp": "Deux ans plus tard, nous voilà à Radès.  Pour la finale, retour contre l'espérance de Tunis.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s073": {
+  "audio": "a_2b18a3241e",
+  "ref": "C'est le soir du début : le but refusé, la vidéo en panne, les joueurs qui ne reviennent pas.",
+  "hyp": "C'est le soir du début, le but refusé, la vidéo en panne, les joueurs qui ne reviennent pas.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s074": {
+  "audio": "a_7556fa8862",
+  "ref": "La suite se joue loin du terrain.",
+  "hyp": "La suite se joue au loin du terrain.",
+  "wer": 0.143,
+  "flag": false
+ },
+ "s075": {
+  "audio": "a_dd2b54ac4b",
+  "ref": "Le comité exécutif de la C.A.F. ordonne d'abord de rejouer le match sur terrain neutre.",
+  "hyp": "Le comité exécutif de la CKF ordonne d'abord de rejouer le match sur Terre-Nautre.",
+  "wer": 0.188,
+  "flag": false
+ },
+ "s076": {
+  "audio": "a_f56b3157f2",
+  "ref": "Les deux clubs saisissent le tribunal arbitral du sport.",
+  "hyp": "Les deux clubs saisissent le tribunal arbitrage du sport.",
+  "wer": 0.111,
+  "flag": false
+ },
+ "s077": {
+  "audio": "a_7938ebd2fd",
+  "ref": "Le trente et un juillet deux mille dix-neuf, ce tribunal juge que le comité exécutif n'avait pas compétence pour ordonner un nouveau match.",
+  "hyp": "Le 30 et un juillet 2019, ce criminel juge que le comité exécutif n'avait pas compétences pour ordonner un nouveau match.  Chenès est trois anscien.",
+  "wer": 0.24,
+  "flag": false
+ },
+ "s078": {
+  "audio": "a_d6d328bd6d",
+  "ref": "Début août, la C.A.F. considère le Wydad comme perdant. L'Espérance est déclarée championne.",
+  "hyp": "début Haute, la CKF considère le Wydad comme perdant. L'espérance est déclarée championne.",
+  "wer": 0.143,
+  "flag": false
+ },
+ "s079": {
+  "audio": "a_4bb794ee08",
+  "ref": "Le Wydad fait appel, jusqu'au tribunal arbitral du sport.",
+  "hyp": "Le Wydad fait la peine jusqu'au tribunal arbitral du sport.",
+  "wer": 0.2,
+  "flag": false
+ },
+ "s080": {
+  "audio": "a_b9a33adfeb",
+  "ref": "En septembre deux mille vingt, cet appel est rejeté.",
+  "hyp": "En septembre 2020, cet appel est rejeté.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s081": {
+  "audio": "a_f90a24f95d",
+  "ref": "L'Espérance garde le titre.",
+  "hyp": "L'Espérance garde le titre.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s082": {
+  "audio": "a_e7078a160c",
+  "ref": "Trois ans plus tard, le Wydad est de nouveau en finale.",
+  "hyp": "Trois ans plus tard, le Wydad est de nouveau en Chinelle.  Un...",
+  "wer": 0.182,
+  "flag": false
+ },
+ "s083": {
+  "audio": "a_d22229a50d",
+  "ref": "Cette fois, il n'y a qu'un seul match.",
+  "hyp": "cette fois, il n'y a qu'un seul match.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s084": {
+  "audio": "a_2e247890d8",
+  "ref": "La C.A.F. l'a placé à Casablanca, au stade Mohammed Cinq, un choix contesté par Al Ahly.",
+  "hyp": "La CKF l'a placée à Casablanca au Stade Mohamed V en choix contesté par Al Ahly.",
+  "wer": 0.294,
+  "flag": true
+ },
+ "s085": {
+  "audio": "a_4e64720121",
+  "ref": "Le trente mai deux mille vingt-deux, l'adversaire est donc encore Al Ahly.",
+  "hyp": "Le 30 mai 2022, l'adversaire est donc encore à Al Ahly.",
+  "wer": 0.071,
+  "flag": false
+ },
+ "s086": {
+  "audio": "a_ef6335e82e",
+  "ref": "Sur le banc du Wydad, Walid Regragui.",
+  "hyp": "C'est le bond du Wydad, wallet regragi.",
+  "wer": 0.714,
+  "flag": true
+ },
+ "s087": {
+  "audio": "a_266a827f88",
+  "ref": "Quinzième minute : Zouhair El Moutaraji ouvre le score.",
+  "hyp": "15e minute, Zuhair and Moutaragi ou Florescaire.",
+  "wer": 0.875,
+  "flag": true
+ },
+ "s088": {
+  "audio": "a_4f43f69c48",
+  "ref": "Quarante-huitième : encore lui.",
+  "hyp": "Caron 3TM, Ancourly",
+  "wer": 1.0,
+  "flag": true
+ },
+ "s089": {
+  "audio": "a_ba8079c976",
+  "ref": "Deux à zéro. Troisième Ligue des champions pour le Wydad.",
+  "hyp": "2 à 0, troisième league des champions pour le Wydad.",
+  "wer": 0.1,
+  "flag": false
+ },
+ "s090": {
+  "audio": "a_176dda6870",
+  "ref": "Regragui quitte le club à la fin de la saison.",
+  "hyp": "Oregragi quitte le club à la fin de la saison.",
+  "wer": 0.1,
+  "flag": false
+ },
+ "s091": {
+  "audio": "a_5e34973f66",
+  "ref": "Le trente et un août, la fédération lui confie l'équipe nationale, moins de trois mois avant la Coupe du monde au Qatar.",
+  "hyp": "Le 31 août, la Fédération lui confie l'équipe nationale moins de 3 mois avant la Coupe du Monde au Qatar.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s092": {
+  "audio": "a_2c0ec7e51b",
+  "ref": "En deux mille vingt-trois, les deux mêmes clubs se retrouvent en finale.",
+  "hyp": "En 2023, les deux mêmes clubs se retrouvent en finale.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s093": {
+  "audio": "a_06f60ae379",
+  "ref": "Al Ahly gagne deux à un au Caire.",
+  "hyp": "Al Ahly gagne, deux à un, au car.",
+  "wer": 0.125,
+  "flag": false
+ },
+ "s094": {
+  "audio": "a_d697448195",
+  "ref": "Au retour, à Casablanca, Yahia Attiyat Allah donne l'avantage au Wydad.",
+  "hyp": "Au retour à Casablanca, Yaya Atya Al Ah donne l'avantage au Wydad.",
+  "wer": 0.333,
+  "flag": true
+ },
+ "s095": {
+  "audio": "a_85202d3ff7",
+  "ref": "Mohamed Abdelmonem égalise. Un partout.",
+  "hyp": "Mohamed Abdelmanem Igaliz, en partout.",
+  "wer": 0.6,
+  "flag": true
+ },
+ "s096": {
+  "audio": "a_fee3126749",
+  "ref": "Le trophée part en Égypte. C'est le onzième pour Al Ahly.",
+  "hyp": "La Crofée par en Égypte. C'est le 11e pour Al Ahly.",
+  "wer": 0.333,
+  "flag": true
+ },
+ "s097": {
+  "audio": "a_f3388aea28",
+  "ref": "En deux mille vingt-cinq, le Wydad dispute la nouvelle Coupe du monde des clubs, aux États-Unis.",
+  "hyp": "En 2025, le Wydad dispute la Nouvelle Coupe du Monde des Clubs aux États-Unis.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s098": {
+  "audio": "a_ee30c2c660",
+  "ref": "Premier match à Philadelphie, contre Manchester City.",
+  "hyp": "Premier match à Philadelphia contre Manchester City.",
+  "wer": 0.143,
+  "flag": false
+ },
+ "s099": {
+  "audio": "a_bc17a0fbbd",
+  "ref": "Phil Foden, puis Jérémy Doku. Défaite deux à zéro.",
+  "hyp": "Thiel Foden, Priserémi Dokou, Défait 2 à 0",
+  "wer": 0.556,
+  "flag": true
+ },
+ "s100": {
+  "audio": "a_6a4983a94d",
+  "ref": "Ensuite, la Juventousse : quatre à un.",
+  "hyp": "Ensuite, la juve en tous quatre à un.",
+  "wer": 0.5,
+  "flag": true
+ },
+ "s101": {
+  "audio": "a_6974633766",
+  "ref": "Enfin Al Aïne : deux à un, malgré un but de Cassius Mailula.",
+  "hyp": "Al Ain, 2 à 1, malgré un brut de Cassius Mayula.",
+  "wer": 0.333,
+  "flag": true
+ },
+ "s102": {
+  "audio": "a_e8a3c1ad49",
+  "ref": "Trois matchs, zéro point.",
+  "hyp": "Trois match, 0 points.",
+  "wer": 0.5,
+  "flag": true
+ },
+ "s103": {
+  "audio": "a_c521ecd9dc",
+  "ref": "Au Maroc, la saison suivante n'arrange rien.",
+  "hyp": "au Maroc, la saison suivante n'arrange rien.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s104": {
+  "audio": "a_e2ed5c3779",
+  "ref": "Le titre revient au Maghreb de Fès, champion pour la première fois depuis quarante et un ans.",
+  "hyp": "Le titre revient au Maghreb de Fès, champion pour la première fois depuis 41 ans.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s105": {
+  "audio": "a_5c6fcedc72",
+  "ref": "Le Wydad, lui, termine cinquième.",
+  "hyp": "Le Wydad, Louis, Termin Sankyam  Tixay",
+  "wer": 0.8,
+  "flag": true
+ },
+ "s106": {
+  "audio": "a_1d3edf3ab0",
+  "ref": "Cinquième, pour ce club, c'est peu.",
+  "hyp": "Cinquième pour ce club, c'est peu. C'est peu!",
+  "wer": 0.429,
+  "flag": true
+ },
+ "s107": {
+  "audio": "a_938adc2b57",
+  "ref": "Ce n'est pourtant pas son premier creux.",
+  "hyp": "Ce n'est pourtant pas son premier cas.",
+  "wer": 0.125,
+  "flag": false
+ },
+ "s108": {
+  "audio": "a_e366d9d919",
+  "ref": "Il a attendu vingt-cinq ans entre deux Ligues des champions.",
+  "hyp": "Il a attendu 25 ans entre deux ligues des champions.  Cette repose, par Cromyenne, il a tendu 20 trophaux et...",
+  "wer": 0.909,
+  "flag": true
+ },
+ "s109": {
+  "audio": "a_2ee5d72d22",
+  "ref": "Il a perdu une finale sur tapis vert, après avoir quitté le terrain.",
+  "hyp": "Il a perdu une finale sur Tapiverre après avoir quitté le terrain.",
+  "wer": 0.154,
+  "flag": false
+ },
+ "s110": {
+  "audio": "a_5a8359a2e9",
+  "ref": "Trois ans plus tard, il battait Al Ahly en finale, chez lui.",
+  "hyp": "Trois ans plus tard, il va être à Al Ahly en finale chez lui.",
+  "wer": 0.25,
+  "flag": false
+ },
+ "s111": {
+  "audio": "a_ecebf80d73",
+  "ref": "Tout ça a commencé au bord d'une piscine.",
+  "hyp": "Tout ça a commencé au bord d'une piscine.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s112": {
+  "audio": "a_7e16b43fe8",
+  "ref": "La saison qui vient dira s'il sait encore remonter.",
+  "hyp": "La saison qui vient dira s'il s'est encore remonté.",
+  "wer": 0.3,
+  "flag": true
+ },
+ "s113": {
+  "audio": "a_ee44cba391",
+  "ref": "Prochain épisode : on traverse Casablanca pour aller voir le voisin.",
+  "hyp": "prochain épisode, on traverse Casablanca pour aller voir le voisin.",
+  "wer": 0.0,
+  "flag": false
+ },
+ "s114": {
+  "audio": "a_8208f2d0a2",
+  "ref": "Et vous, quel club marocain voulez-vous voir raconté ici ? Dites-le en commentaire.",
+  "hyp": "Et vous, quel club marocain voulez-vous voir raconter ici ? Dites-le en commentaire !",
+  "wer": 0.071,
+  "flag": false
+ }
+}
