@@ -28,7 +28,7 @@ export function sha256(...parts: (string | Buffer)[]) {
 }
 
 /** fetch avec User-Agent identifiable, délais et reprises (respect des limites Wikimedia). */
-export async function httpFetch(url: string, init: RequestInit = {}, retries = 4): Promise<Response> {
+export async function httpFetch(url: string, init: RequestInit = {}, retries = 6): Promise<Response> {
   let lastErr: unknown;
   for (let i = 0; i <= retries; i++) {
     try {
@@ -40,7 +40,7 @@ export async function httpFetch(url: string, init: RequestInit = {}, retries = 4
       if (res.status === 429 || res.status >= 500) {
         lastErr = new Error(`HTTP ${res.status} sur ${new URL(url).host}`);
         const ra = Number(res.headers.get("retry-after")) || 0;
-        const wait = Math.max(ra * 1000, 2000 * 2 ** i);
+        const wait = Math.min(Math.max(ra * 1000, 2000 * 2 ** i), 90_000);
         if (i < retries) console.warn(`  ↻ ${new URL(url).host} : HTTP ${res.status}, nouvel essai dans ${Math.round(wait / 1000)} s`);
         await sleep(wait);
         continue;

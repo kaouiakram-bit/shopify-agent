@@ -51,7 +51,7 @@ function toCandidates(pages: any[]): Candidate[] {
 }
 
 const API = "https://commons.wikimedia.org/w/api.php";
-const PROPS = "prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=2400&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist|DateTimeOriginal";
+const PROPS = "prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=1920&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist|DateTimeOriginal";
 
 async function commonsSearch(query: string, limit = 20): Promise<Candidate[]> {
   const url = `${API}?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=${limit}&gsrsearch=${encodeURIComponent(`${query} filetype:bitmap`)}&${PROPS}`;
@@ -60,14 +60,24 @@ async function commonsSearch(query: string, limit = 20): Promise<Candidate[]> {
   return toCandidates(pages);
 }
 
-async function commonsFiles(titles: string[]): Promise<Candidate[]> {
-  if (!titles.length) return [];
-  const url = `${API}?action=query&format=json&titles=${encodeURIComponent(titles.join("|"))}&${PROPS}`;
-  const d = await httpJson(url);
-  const pages = Object.values(d?.query?.pages || {}).filter((p: any) => p.missing === undefined);
-  // conserve l'ordre demandé
-  const byTitle = new Map(toCandidates(pages).map((c) => [c.title, c]));
-  return titles.map((t) => byTitle.get(t.replace(/_/g, " "))).filter(Boolean) as Candidate[];
+/** Métadonnées de fichiers Commons, par lots de 40 (une requête pour tout le scénario). */
+async function commonsFiles(titles: string[]): Promise<Map<string, Candidate>> {
+  const out = new Map<string, Candidate>();
+  const uniq = [...new Set(titles.map((t) => t.replace(/_/g, " ")))];
+  for (let i = 0; i < uniq.length; i += 40) {
+    const batch = uniq.slice(i, i + 40);
+    const url = `${API}?action=query&format=json&titles=${encodeURIComponent(batch.join("|"))}&${PROPS}`;
+    const d = await httpJson(url);
+    const norm = new Map<string, string>((d?.query?.normalized || []).map((n: any) => [n.to, n.from]));
+    const pages = Object.values(d?.query?.pages || {}).filter((p: any) => p.missing === undefined);
+    for (const c of toCandidates(pages)) {
+      out.set(c.title, c);
+      const from = norm.get(c.title);
+      if (from) out.set(from, c);
+    }
+    await sleep(500);
+  }
+  return out;
 }
 
 function acceptable(c: Candidate, historic: boolean) {
@@ -157,24 +167,33 @@ export async function runAssets(projectId: string, city: City, script: DocScript
   };
 
   const segments = script.chapters.flatMap((c) => c.segments);
+  let pinned = new Map<string, Candidate>();
+  const allPins = segments.flatMap((s) => s.visual.pin || []);
+  if (allPins.length) {
+    try {
+      pinned = await commonsFiles(allPins);
+      log(`Archives imposées par le scénario : ${pinned.size ? new Set(pinned.values()).size : 0}/${new Set(allPins).size} trouvées sur Wikimedia Commons`);
+    } catch (e) {
+      warnings.push(`Métadonnées Commons indisponibles : ${(e as Error).message}`);
+    }
+  }
   for (const seg of segments) {
-    const need = shotsNeeded(seg);
+    // Archives imposées par le scénario = choix éditorial vérifié : on ne les complète pas par des recherches hasardeuses.
+    const need = seg.visual.pin?.length ? Math.min(seg.visual.pin.length, 4) : shotsNeeded(seg);
     const historic = seg.visual.kind === "map" || seg.visual.kind === "archive";
     const picked: Candidate[] = [];
     const taken = (c: Candidate) => picked.some((p) => p.title === c.title);
     const globallyUsed = (c: Candidate) => [...used.values()].some((a) => a.title === c.title && a.segmentIds.length > 0 && !a.segmentIds.includes(seg.id));
     // 1. fichiers imposés par le scénario
-    if (seg.visual.pin?.length) {
-      try {
-        for (const c of await commonsFiles(seg.visual.pin)) if (isReusableLicense(c.license) && !taken(c)) picked.push(c);
-      } catch (e) {
-        warnings.push(`Fichiers imposés indisponibles (${seg.id}) : ${(e as Error).message}`);
-      }
-      await sleep(300);
+    for (const t of seg.visual.pin || []) {
+      const c = pinned.get(t.replace(/_/g, " "));
+      if (!c) warnings.push(`Fichier imposé introuvable (${seg.id}) : ${t}`);
+      else if (!isReusableLicense(c.license)) warnings.push(`Fichier imposé écarté (licence ${c.license}) : ${t}`);
+      else if (!taken(c)) picked.push(c);
     }
     // 2. recherche par mots-clés du segment, puis requêtes générales de la ville
     const queries = [seg.visual.query, ...city.commonsQueries].filter(Boolean) as string[];
-    for (const q of queries) {
+    for (const q of picked.length >= need ? [] : queries) {
       if (picked.length >= need) break;
       const ranked = (await search(q)).filter((c) => acceptable(c, historic) && !taken(c)).sort((a, b) => score(b, historic) - score(a, historic));
       for (const c of ranked.filter((c) => !globallyUsed(c))) {
@@ -183,7 +202,7 @@ export async function runAssets(projectId: string, city: City, script: DocScript
       }
     }
     // 3. dernier recours : réutiliser une image déjà employée
-    if (picked.length === 0) {
+    if (picked.length === 0 && city.commonsQueries.length) {
       const any = (await search(city.commonsQueries[0])).filter((c) => acceptable(c, false));
       if (any[0]) picked.push(any[0]);
     }
