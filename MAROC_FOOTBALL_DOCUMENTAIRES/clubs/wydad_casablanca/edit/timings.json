@@ -1,0 +1,1181 @@
+{
+ "duration": 620.8017083333355,
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "scene",
+   "start": 1.0,
+   "end": 39.532541666666674
+  },
+  {
+   "id": "gap_S02",
+   "kind": "title",
+   "next": "S02",
+   "start": 39.532541666666674,
+   "end": 44.532541666666674
+  },
+  {
+   "id": "S02",
+   "kind": "scene",
+   "start": 44.532541666666674,
+   "end": 77.33254166666666
+  },
+  {
+   "id": "gap_S03",
+   "kind": "chapter",
+   "next": "S03",
+   "start": 77.33254166666666,
+   "end": 80.53254166666666
+  },
+  {
+   "id": "S03",
+   "kind": "scene",
+   "start": 80.53254166666666,
+   "end": 100.87783333333329
+  },
+  {
+   "id": "gap_S04",
+   "kind": "chapter",
+   "next": "S04",
+   "start": 100.87783333333329,
+   "end": 104.07783333333329
+  },
+  {
+   "id": "S04",
+   "kind": "scene",
+   "start": 104.07783333333329,
+   "end": 142.39008333333325
+  },
+  {
+   "id": "gap_S04b",
+   "kind": "chapter",
+   "next": "S04b",
+   "start": 142.39008333333325,
+   "end": 145.59008333333324
+  },
+  {
+   "id": "S04b",
+   "kind": "scene",
+   "start": 145.59008333333324,
+   "end": 177.75312499999987
+  },
+  {
+   "id": "gap_S05",
+   "kind": "chapter",
+   "next": "S05",
+   "start": 177.75312499999987,
+   "end": 180.95312499999986
+  },
+  {
+   "id": "S05",
+   "kind": "scene",
+   "start": 180.95312499999986,
+   "end": 209.2817916666665
+  },
+  {
+   "id": "gap_S06",
+   "kind": "chapter",
+   "next": "S06",
+   "start": 209.2817916666665,
+   "end": 212.48179166666648
+  },
+  {
+   "id": "S06",
+   "kind": "scene",
+   "start": 212.48179166666648,
+   "end": 237.08945833333314
+  },
+  {
+   "id": "gap_S07",
+   "kind": "chapter",
+   "next": "S07",
+   "start": 237.08945833333314,
+   "end": 240.28945833333313
+  },
+  {
+   "id": "S07",
+   "kind": "scene",
+   "start": 240.28945833333313,
+   "end": 271.23274999999995
+  },
+  {
+   "id": "gap_S08",
+   "kind": "chapter",
+   "next": "S08",
+   "start": 271.23274999999995,
+   "end": 274.43274999999994
+  },
+  {
+   "id": "S08",
+   "kind": "scene",
+   "start": 274.43274999999994,
+   "end": 338.4921250000004
+  },
+  {
+   "id": "gap_S09",
+   "kind": "chapter",
+   "next": "S09",
+   "start": 338.4921250000004,
+   "end": 341.6921250000004
+  },
+  {
+   "id": "S09",
+   "kind": "scene",
+   "start": 341.6921250000004,
+   "end": 392.3283333333342
+  },
+  {
+   "id": "gap_S10",
+   "kind": "chapter",
+   "next": "S10",
+   "start": 392.3283333333342,
+   "end": 395.52833333333416
+  },
+  {
+   "id": "S10",
+   "kind": "scene",
+   "start": 395.52833333333416,
+   "end": 473.82616666666786
+  },
+  {
+   "id": "gap_S11",
+   "kind": "chapter",
+   "next": "S11",
+   "start": 473.82616666666786,
+   "end": 477.02616666666785
+  },
+  {
+   "id": "S11",
+   "kind": "scene",
+   "start": 477.02616666666785,
+   "end": 512.3417083333347
+  },
+  {
+   "id": "gap_S12",
+   "kind": "chapter",
+   "next": "S12",
+   "start": 512.3417083333347,
+   "end": 515.5417083333348
+  },
+  {
+   "id": "S12",
+   "kind": "scene",
+   "start": 515.5417083333348,
+   "end": 561.0102083333352
+  },
+  {
+   "id": "gap_S13",
+   "kind": "chapter",
+   "next": "S13",
+   "start": 561.0102083333352,
+   "end": 564.2102083333352
+  },
+  {
+   "id": "S13",
+   "kind": "scene",
+   "start": 564.2102083333352,
+   "end": 586.9296666666686
+  },
+  {
+   "id": "gap_S14",
+   "kind": "chapter",
+   "next": "S14",
+   "start": 586.9296666666686,
+   "end": 590.1296666666686
+  },
+  {
+   "id": "S14",
+   "kind": "scene",
+   "start": 590.1296666666686,
+   "end": 614.8017083333355
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "start": 614.8017083333355,
+   "end": 620.8017083333355
+  }
+ ],
+ "sentences": [
+  {
+   "scene": "S01",
+   "k": 0,
+   "text": "Le club qui détient le record de titres de champion du Maroc n'est pas né sur un terrain de football.",
+   "start": 1.0,
+   "end": 6.383
+  },
+  {
+   "scene": "S01",
+   "k": 1,
+   "text": "Il est né autour d'une piscine.",
+   "start": 7.233,
+   "end": 9.0
+  },
+  {
+   "scene": "S01",
+   "k": 2,
+   "text": "Et pour comprendre le Wydad de Casablanca, ses grandes nuits africaines comme ses défaites qui laissent des traces, il faut repartir de là.",
+   "start": 9.6,
+   "end": 16.324
+  },
+  {
+   "scene": "S01",
+   "k": 3,
+   "text": "De l'eau, en 1937.",
+   "start": 17.174,
+   "end": 19.983
+  },
+  {
+   "scene": "S01",
+   "k": 4,
+   "text": "Dans ce film, on va suivre ce club sur près de quatre-vingt-dix ans.",
+   "start": 20.584,
+   "end": 25.437
+  },
+  {
+   "scene": "S01",
+   "k": 5,
+   "text": "Trois titres de champion d'Afrique, une finale qui s'est terminée devant un tribunal, et une saison 2026 qui pose des questions.",
+   "start": 26.037,
+   "end": 32.935
+  },
+  {
+   "scene": "S01",
+   "k": 6,
+   "text": "Chaque fait raconté ici a été recoupé.",
+   "start": 33.785,
+   "end": 36.16
+  },
+  {
+   "scene": "S01",
+   "k": 7,
+   "text": "Ce qui n'a pas pu l'être a été laissé de côté.",
+   "start": 36.76,
+   "end": 38.933
+  },
+  {
+   "scene": "S02",
+   "k": 0,
+   "text": "Nous sommes à Casablanca, sous le protectorat français.",
+   "start": 44.533,
+   "end": 47.625
+  },
+  {
+   "scene": "S02",
+   "k": 1,
+   "text": "Les Marocains n'ont pas librement accès aux piscines de la ville.",
+   "start": 48.225,
+   "end": 52.302
+  },
+  {
+   "scene": "S02",
+   "k": 2,
+   "text": "Un homme, Mohamed Benjelloun Touimi, cherche un moyen de contourner ces restrictions.",
+   "start": 52.902,
+   "end": 58.139
+  },
+  {
+   "scene": "S02",
+   "k": 3,
+   "text": "Sa réponse tient en un mot : water-polo.",
+   "start": 58.739,
+   "end": 60.912
+  },
+  {
+   "scene": "S02",
+   "k": 4,
+   "text": "Une section sportive, une équipe, et donc une raison officielle d'entrer dans l'eau.",
+   "start": 61.512,
+   "end": 65.779
+  },
+  {
+   "scene": "S02",
+   "k": 5,
+   "text": "Le 8 mai 1937, le Wydad Athletic Club est fondé.",
+   "start": 66.379,
+   "end": 70.69
+  },
+  {
+   "scene": "S02",
+   "k": 6,
+   "text": "L'origine de son nom fait l'objet de plusieurs récits.",
+   "start": 71.29,
+   "end": 73.895
+  },
+  {
+   "scene": "S02",
+   "k": 7,
+   "text": "Aucun n'est assez solide pour être retenu ici.",
+   "start": 74.495,
+   "end": 76.733
+  },
+  {
+   "scene": "S03",
+   "k": 0,
+   "text": "Le football arrive deux ans plus tard, en 1939.",
+   "start": 80.533,
+   "end": 83.816
+  },
+  {
+   "scene": "S03",
+   "k": 1,
+   "text": "Les récits ne s'accordent pas sur le jour exact.",
+   "start": 84.416,
+   "end": 88.312
+  },
+  {
+   "scene": "S03",
+   "k": 2,
+   "text": "L'année, elle, ne fait pas débat.",
+   "start": 88.912,
+   "end": 90.999
+  },
+  {
+   "scene": "S03",
+   "k": 3,
+   "text": "À ce moment-là, rien ne dit que cette section deviendra le cœur du club.",
+   "start": 91.599,
+   "end": 95.501
+  },
+  {
+   "scene": "S03",
+   "k": 4,
+   "text": "Pourtant, c'est elle qui va porter son nom bien au-delà de Casablanca.",
+   "start": 96.101,
+   "end": 100.278
+  },
+  {
+   "scene": "S04",
+   "k": 0,
+   "text": "Avançons jusqu'au milieu des années cinquante.",
+   "start": 104.078,
+   "end": 106.401
+  },
+  {
+   "scene": "S04",
+   "k": 1,
+   "text": "Le Maroc devient indépendant, et le championnat reprend, pour la saison 1956-1957.",
+   "start": 107.001,
+   "end": 113.941
+  },
+  {
+   "scene": "S04",
+   "k": 2,
+   "text": "Le premier champion de cette nouvelle ère, c'est le Wydad.",
+   "start": 114.541,
+   "end": 117.251
+  },
+  {
+   "scene": "S04",
+   "k": 3,
+   "text": "Le club né pour entrer dans une piscine se retrouve en tête du football d'un pays libre.",
+   "start": 117.851,
+   "end": 122.519
+  },
+  {
+   "scene": "S04",
+   "k": 4,
+   "text": "Le symbole est facile, mais il est exact.",
+   "start": 123.119,
+   "end": 125.613
+  },
+  {
+   "scene": "S04",
+   "k": 5,
+   "text": "Le Wydad n'en est pas à son premier titre.",
+   "start": 126.213,
+   "end": 128.545
+  },
+  {
+   "scene": "S04",
+   "k": 6,
+   "text": "Le club compte déjà plusieurs sacres de l'époque du protectorat, le premier en 1948.",
+   "start": 129.145,
+   "end": 134.404
+  },
+  {
+   "scene": "S04",
+   "k": 7,
+   "text": "Les registres actuels les additionnent tous.",
+   "start": 135.004,
+   "end": 137.38
+  },
+  {
+   "scene": "S04",
+   "k": 8,
+   "text": "C'est de là que vient le total dont on parlera plus loin.",
+   "start": 137.98,
+   "end": 141.79
+  },
+  {
+   "scene": "S04b",
+   "k": 0,
+   "text": "Cette même saison 1956-1957 voit naître autre chose : le premier derby face au Raja.",
+   "start": 145.59,
+   "end": 154.964
+  },
+  {
+   "scene": "S04b",
+   "k": 1,
+   "text": "Le Raja est fondé en 1949, dans la même ville.",
+   "start": 155.564,
+   "end": 159.558
+  },
+  {
+   "scene": "S04b",
+   "k": 2,
+   "text": "Le premier match entre les deux clubs revient au Raja, un à zéro.",
+   "start": 160.158,
+   "end": 164.459
+  },
+  {
+   "scene": "S04b",
+   "k": 3,
+   "text": "Casablanca vient de trouver sa grande rivalité.",
+   "start": 165.059,
+   "end": 168.034
+  },
+  {
+   "scene": "S04b",
+   "k": 4,
+   "text": "Dans ce film, le Raja restera surtout une présence en arrière-plan.",
+   "start": 168.634,
+   "end": 172.246
+  },
+  {
+   "scene": "S04b",
+   "k": 5,
+   "text": "Mais à Casablanca, on ne parle jamais tout à fait du Wydad sans penser à l'autre.",
+   "start": 172.846,
+   "end": 177.153
+  },
+  {
+   "scene": "S05",
+   "k": 0,
+   "text": "À la fin des années soixante-dix, un nom s'installe dans les buts du Wydad : Badou Zaki.",
+   "start": 180.953,
+   "end": 185.744
+  },
+  {
+   "scene": "S05",
+   "k": 1,
+   "text": "Il garde la cage du club de 1978 à 1986.",
+   "start": 186.344,
+   "end": 191.461
+  },
+  {
+   "scene": "S05",
+   "k": 2,
+   "text": "La même année, en 1986, il dispute la Coupe du monde avec la sélection marocaine.",
+   "start": 192.061,
+   "end": 198.538
+  },
+  {
+   "scene": "S05",
+   "k": 3,
+   "text": "Et en 1986 encore, il reçoit le Ballon d'or africain.",
+   "start": 199.138,
+   "end": 204.452
+  },
+  {
+   "scene": "S05",
+   "k": 4,
+   "text": "Un gardien de but, désigné meilleur joueur africain de l'année.",
+   "start": 205.052,
+   "end": 208.682
+  },
+  {
+   "scene": "S06",
+   "k": 0,
+   "text": "Le premier titre continental du Wydad, il faudra l'attendre jusqu'en 1992.",
+   "start": 212.482,
+   "end": 217.854
+  },
+  {
+   "scene": "S06",
+   "k": 1,
+   "text": "Finale de la Coupe d'Afrique des clubs champions, face à Al-Hilal, le club soudanais.",
+   "start": 218.454,
+   "end": 222.564
+  },
+  {
+   "scene": "S06",
+   "k": 2,
+   "text": "Match aller à Casablanca : deux à zéro pour le Wydad.",
+   "start": 223.164,
+   "end": 226.462
+  },
+  {
+   "scene": "S06",
+   "k": 3,
+   "text": "Match retour à Omdurman : zéro à zéro.",
+   "start": 227.062,
+   "end": 230.503
+  },
+  {
+   "scene": "S06",
+   "k": 4,
+   "text": "Pas de but au retour, et il n'en fallait pas.",
+   "start": 231.103,
+   "end": 233.375
+  },
+  {
+   "scene": "S06",
+   "k": 5,
+   "text": "Le Wydad tient son premier titre africain.",
+   "start": 233.975,
+   "end": 236.489
+  },
+  {
+   "scene": "S07",
+   "k": 0,
+   "text": "Dix ans plus tard, autre compétition, autre adversaire.",
+   "start": 240.289,
+   "end": 244.107
+  },
+  {
+   "scene": "S07",
+   "k": 1,
+   "text": "La Coupe des vainqueurs de coupe africaine oppose le Wydad aux Ghanéens d'Asante Kotoko.",
+   "start": 244.707,
+   "end": 249.57
+  },
+  {
+   "scene": "S07",
+   "k": 2,
+   "text": "À Casablanca, le Wydad gagne un à zéro.",
+   "start": 250.17,
+   "end": 253.106
+  },
+  {
+   "scene": "S07",
+   "k": 3,
+   "text": "À Kumasi, il perd deux à un.",
+   "start": 253.706,
+   "end": 255.836
+  },
+  {
+   "scene": "S07",
+   "k": 4,
+   "text": "Deux buts partout sur l'ensemble des deux matchs.",
+   "start": 256.436,
+   "end": 258.962
+  },
+  {
+   "scene": "S07",
+   "k": 5,
+   "text": "Ce qui fait la différence, c'est ce but marqué au Ghana.",
+   "start": 259.562,
+   "end": 263.097
+  },
+  {
+   "scene": "S07",
+   "k": 6,
+   "text": "À égalité, la règle des buts à l'extérieur départage les deux équipes.",
+   "start": 263.697,
+   "end": 267.736
+  },
+  {
+   "scene": "S07",
+   "k": 7,
+   "text": "Le Wydad repart avec le trophée.",
+   "start": 268.336,
+   "end": 270.633
+  },
+  {
+   "scene": "S08",
+   "k": 0,
+   "text": "Il faut ensuite attendre 2017 pour revoir le Wydad au sommet de l'Afrique.",
+   "start": 274.433,
+   "end": 278.714
+  },
+  {
+   "scene": "S08",
+   "k": 1,
+   "text": "La compétition s'appelle désormais Ligue des champions de la CAF.",
+   "start": 279.314,
+   "end": 283.114
+  },
+  {
+   "scene": "S08",
+   "k": 2,
+   "text": "En finale, l'adversaire est Al Ahly, le club égyptien.",
+   "start": 283.714,
+   "end": 287.696
+  },
+  {
+   "scene": "S08",
+   "k": 3,
+   "text": "À l'aller, à Borg El Arab, près d'Alexandrie, les deux équipes font un à un.",
+   "start": 288.296,
+   "end": 293.132
+  },
+  {
+   "scene": "S08",
+   "k": 4,
+   "text": "Tout se joue au retour, à Casablanca.",
+   "start": 293.732,
+   "end": 297.046
+  },
+  {
+   "scene": "S08",
+   "k": 5,
+   "text": "Soixante-neuvième minute.",
+   "start": 297.646,
+   "end": 299.036
+  },
+  {
+   "scene": "S08",
+   "k": 6,
+   "text": "Achraf Bencharki centre.",
+   "start": 299.636,
+   "end": 301.122
+  },
+  {
+   "scene": "S08",
+   "k": 7,
+   "text": "Walid El Karti marque.",
+   "start": 301.722,
+   "end": 303.3
+  },
+  {
+   "scene": "S08",
+   "k": 8,
+   "text": "Un à zéro.",
+   "start": 303.9,
+   "end": 304.615
+  },
+  {
+   "scene": "S08",
+   "k": 9,
+   "text": "Le score ne bougera plus.",
+   "start": 305.215,
+   "end": 306.551
+  },
+  {
+   "scene": "S08",
+   "k": 10,
+   "text": "Vingt-cinq ans après 1992, le Wydad est de nouveau champion d'Afrique.",
+   "start": 307.151,
+   "end": 312.325
+  },
+  {
+   "scene": "S08",
+   "k": 11,
+   "text": "Ce titre ouvre la porte du Mondial des clubs, organisé cette année-là aux Émirats arabes unis.",
+   "start": 312.925,
+   "end": 318.503
+  },
+  {
+   "scene": "S08",
+   "k": 12,
+   "text": "Le premier match, face aux Mexicains de Pachuca, part en prolongation.",
+   "start": 319.353,
+   "end": 323.263
+  },
+  {
+   "scene": "S08",
+   "k": 13,
+   "text": "Le Wydad perd un à zéro.",
+   "start": 323.863,
+   "end": 325.913
+  },
+  {
+   "scene": "S08",
+   "k": 14,
+   "text": "Trois jours plus tard, dans le match pour la cinquième place, les Japonais d'Urawa gagnent trois à deux.",
+   "start": 326.513,
+   "end": 331.878
+  },
+  {
+   "scene": "S08",
+   "k": 15,
+   "text": "Deux matchs, deux défaites.",
+   "start": 332.728,
+   "end": 334.704
+  },
+  {
+   "scene": "S08",
+   "k": 16,
+   "text": "Sur le moment, ça ressemble à un apprentissage.",
+   "start": 335.304,
+   "end": 337.892
+  },
+  {
+   "scene": "S09",
+   "k": 0,
+   "text": "Deux ans plus tard, nouvelle finale, contre l'Espérance de Tunis.",
+   "start": 341.692,
+   "end": 345.332
+  },
+  {
+   "scene": "S09",
+   "k": 1,
+   "text": "Et cette fois, l'histoire ne se règle pas sur le terrain.",
+   "start": 345.932,
+   "end": 348.688
+  },
+  {
+   "scene": "S09",
+   "k": 2,
+   "text": "Match retour à Radès.",
+   "start": 349.288,
+   "end": 350.945
+  },
+  {
+   "scene": "S09",
+   "k": 3,
+   "text": "Le Wydad marque un but.",
+   "start": 351.545,
+   "end": 353.22
+  },
+  {
+   "scene": "S09",
+   "k": 4,
+   "text": "L'arbitre le refuse.",
+   "start": 353.82,
+   "end": 355.142
+  },
+  {
+   "scene": "S09",
+   "k": 5,
+   "text": "L'assistance vidéo, elle, ne fonctionne pas ce soir-là.",
+   "start": 355.742,
+   "end": 359.106
+  },
+  {
+   "scene": "S09",
+   "k": 6,
+   "text": "Le Wydad refuse de reprendre le jeu.",
+   "start": 359.706,
+   "end": 361.751
+  },
+  {
+   "scene": "S09",
+   "k": 7,
+   "text": "Ce qui suit dure plus d'un an, et se joue loin des pelouses.",
+   "start": 362.351,
+   "end": 365.784
+  },
+  {
+   "scene": "S09",
+   "k": 8,
+   "text": "La CAF ordonne d'abord que le match soit rejoué.",
+   "start": 366.384,
+   "end": 368.761
+  },
+  {
+   "scene": "S09",
+   "k": 9,
+   "text": "Le Tribunal arbitral du sport annule cette décision le 31 juillet 2019.",
+   "start": 369.361,
+   "end": 374.051
+  },
+  {
+   "scene": "S09",
+   "k": 10,
+   "text": "Le Wydad saisit à son tour le Tribunal arbitral du sport.",
+   "start": 374.651,
+   "end": 378.174
+  },
+  {
+   "scene": "S09",
+   "k": 11,
+   "text": "Le 18 septembre 2020, son appel est rejeté.",
+   "start": 378.774,
+   "end": 382.143
+  },
+  {
+   "scene": "S09",
+   "k": 12,
+   "text": "Le titre reste à l'Espérance.",
+   "start": 382.743,
+   "end": 384.374
+  },
+  {
+   "scene": "S09",
+   "k": 13,
+   "text": "Ce soir-là, à Radès, le match n'est pas allé à son terme.",
+   "start": 384.974,
+   "end": 388.166
+  },
+  {
+   "scene": "S09",
+   "k": 14,
+   "text": "Les instances ont tranché.",
+   "start": 388.766,
+   "end": 390.013
+  },
+  {
+   "scene": "S09",
+   "k": 15,
+   "text": "Le dossier est clos.",
+   "start": 390.613,
+   "end": 391.728
+  },
+  {
+   "scene": "S10",
+   "k": 0,
+   "text": "Le 30 mai 2022, le Wydad retrouve une finale de Ligue des champions.",
+   "start": 395.528,
+   "end": 400.323
+  },
+  {
+   "scene": "S10",
+   "k": 1,
+   "text": "Cette fois, pas d'aller-retour.",
+   "start": 400.923,
+   "end": 402.762
+  },
+  {
+   "scene": "S10",
+   "k": 2,
+   "text": "Un seul match, au stade Mohammed-V de Casablanca.",
+   "start": 403.362,
+   "end": 406.92
+  },
+  {
+   "scene": "S10",
+   "k": 3,
+   "text": "Trois ans après Radès, le Wydad a l'occasion de gagner une finale sur le terrain, et nulle part ailleurs.",
+   "start": 407.52,
+   "end": 413.155
+  },
+  {
+   "scene": "S10",
+   "k": 4,
+   "text": "En face, encore Al Ahly.",
+   "start": 414.005,
+   "end": 416.066
+  },
+  {
+   "scene": "S10",
+   "k": 5,
+   "text": "Quinzième minute : Zouhair El Moutaraji ouvre le score.",
+   "start": 416.666,
+   "end": 420.818
+  },
+  {
+   "scene": "S10",
+   "k": 6,
+   "text": "Quarante-huitième minute : le même El Moutaraji double la mise.",
+   "start": 421.418,
+   "end": 425.187
+  },
+  {
+   "scene": "S10",
+   "k": 7,
+   "text": "Deux à zéro.",
+   "start": 425.787,
+   "end": 426.73
+  },
+  {
+   "scene": "S10",
+   "k": 8,
+   "text": "Le Wydad est champion d'Afrique pour la troisième fois.",
+   "start": 427.33,
+   "end": 430.014
+  },
+  {
+   "scene": "S10",
+   "k": 9,
+   "text": "Sur le banc, un entraîneur dont le nom va bientôt dépasser le club : Walid Regragui.",
+   "start": 430.614,
+   "end": 436.129
+  },
+  {
+   "scene": "S10",
+   "k": 10,
+   "text": "La même année, le Wydad remporte aussi le championnat du Maroc.",
+   "start": 436.729,
+   "end": 440.126
+  },
+  {
+   "scene": "S10",
+   "k": 11,
+   "text": "C'est son vingt-deuxième titre national, un record.",
+   "start": 440.726,
+   "end": 443.453
+  },
+  {
+   "scene": "S10",
+   "k": 12,
+   "text": "Ce titre de 2022 n'arrive pas seul.",
+   "start": 444.053,
+   "end": 446.624
+  },
+  {
+   "scene": "S10",
+   "k": 13,
+   "text": "Le Wydad a aussi été champion en 2015, en 2017, en 2019 et en 2021.",
+   "start": 447.224,
+   "end": 453.687
+  },
+  {
+   "scene": "S10",
+   "k": 14,
+   "text": "Cinq championnats en huit saisons.",
+   "start": 454.287,
+   "end": 456.633
+  },
+  {
+   "scene": "S10",
+   "k": 15,
+   "text": "En juillet, Regragui quitte le club.",
+   "start": 457.233,
+   "end": 459.472
+  },
+  {
+   "scene": "S10",
+   "k": 16,
+   "text": "Fin août, il devient sélectionneur du Maroc.",
+   "start": 460.072,
+   "end": 463.021
+  },
+  {
+   "scene": "S10",
+   "k": 17,
+   "text": "Quelques mois plus tard, au Qatar, son équipe devient la première sélection africaine à atteindre une demi-finale de Coupe du monde.",
+   "start": 463.621,
+   "end": 470.274
+  },
+  {
+   "scene": "S10",
+   "k": 18,
+   "text": "La France l'arrête là, deux à zéro.",
+   "start": 471.124,
+   "end": 473.226
+  },
+  {
+   "scene": "S11",
+   "k": 0,
+   "text": "Un an plus tard, les deux clubs se retrouvent.",
+   "start": 477.026,
+   "end": 479.769
+  },
+  {
+   "scene": "S11",
+   "k": 1,
+   "text": "Encore.",
+   "start": 480.369,
+   "end": 480.951
+  },
+  {
+   "scene": "S11",
+   "k": 2,
+   "text": "Finale 2023.",
+   "start": 481.551,
+   "end": 483.084
+  },
+  {
+   "scene": "S11",
+   "k": 3,
+   "text": "Al Ahly contre le Wydad, leur troisième finale l'un contre l'autre depuis 2017.",
+   "start": 483.684,
+   "end": 488.929
+  },
+  {
+   "scene": "S11",
+   "k": 4,
+   "text": "Au Caire, Al Ahly gagne deux à un.",
+   "start": 489.529,
+   "end": 492.318
+  },
+  {
+   "scene": "S11",
+   "k": 5,
+   "text": "Le 11 juin 2023, à Casablanca, c'est un partout.",
+   "start": 492.918,
+   "end": 497.338
+  },
+  {
+   "scene": "S11",
+   "k": 6,
+   "text": "Trois buts à deux au total, pour les Égyptiens.",
+   "start": 497.938,
+   "end": 500.145
+  },
+  {
+   "scene": "S11",
+   "k": 7,
+   "text": "Cette fois, la coupe part au Caire.",
+   "start": 500.745,
+   "end": 502.802
+  },
+  {
+   "scene": "S11",
+   "k": 8,
+   "text": "En six ans, les deux clubs se sont affrontés en finale trois fois.",
+   "start": 503.402,
+   "end": 508.105
+  },
+  {
+   "scene": "S11",
+   "k": 9,
+   "text": "Le Wydad en a gagné deux, Al Ahly une.",
+   "start": 508.705,
+   "end": 511.742
+  },
+  {
+   "scene": "S12",
+   "k": 0,
+   "text": "En juin 2025, le Wydad dispute la Coupe du monde des clubs de la FIFA, aux États-Unis.",
+   "start": 515.542,
+   "end": 521.126
+  },
+  {
+   "scene": "S12",
+   "k": 1,
+   "text": "Le tirage le place dans le groupe G.",
+   "start": 521.726,
+   "end": 524.111
+  },
+  {
+   "scene": "S12",
+   "k": 2,
+   "text": "Le 18 juin, à Philadelphie, Manchester City s'impose deux à zéro.",
+   "start": 524.711,
+   "end": 529.325
+  },
+  {
+   "scene": "S12",
+   "k": 3,
+   "text": "Le 22 juin, la Juventus gagne quatre à un.",
+   "start": 529.925,
+   "end": 533.277
+  },
+  {
+   "scene": "S12",
+   "k": 4,
+   "text": "Le 26 juin, à Washington, Al Ain l'emporte deux à un.",
+   "start": 533.877,
+   "end": 537.268
+  },
+  {
+   "scene": "S12",
+   "k": 5,
+   "text": "Le but marocain est signé Cassius Mailula.",
+   "start": 537.868,
+   "end": 540.499
+  },
+  {
+   "scene": "S12",
+   "k": 6,
+   "text": "Trois matchs, trois défaites.",
+   "start": 541.099,
+   "end": 542.619
+  },
+  {
+   "scene": "S12",
+   "k": 7,
+   "text": "Deux buts marqués, huit encaissés.",
+   "start": 543.219,
+   "end": 546.192
+  },
+  {
+   "scene": "S12",
+   "k": 8,
+   "text": "Huit ans plus tôt, aux Émirats, le Wydad avait déjà perdu ses deux matchs.",
+   "start": 546.792,
+   "end": 551.7
+  },
+  {
+   "scene": "S12",
+   "k": 9,
+   "text": "En 2025, il en perd trois.",
+   "start": 552.3,
+   "end": 555.94
+  },
+  {
+   "scene": "S12",
+   "k": 10,
+   "text": "Le Wydad a affronté le niveau mondial.",
+   "start": 556.54,
+   "end": 558.85
+  },
+  {
+   "scene": "S12",
+   "k": 11,
+   "text": "L'écart s'est vu.",
+   "start": 559.45,
+   "end": 560.41
+  },
+  {
+   "scene": "S13",
+   "k": 0,
+   "text": "Et au pays, la saison 2025-2026 n'apporte pas de consolation.",
+   "start": 564.21,
+   "end": 568.842
+  },
+  {
+   "scene": "S13",
+   "k": 1,
+   "text": "Le titre revient au Maghreb de Fès, sacré le 5 juillet 2026.",
+   "start": 569.442,
+   "end": 573.834
+  },
+  {
+   "scene": "S13",
+   "k": 2,
+   "text": "Le Wydad termine cinquième.",
+   "start": 574.434,
+   "end": 576.268
+  },
+  {
+   "scene": "S13",
+   "k": 3,
+   "text": "Cinquième, pour le club qui détient le record de titres nationaux.",
+   "start": 576.868,
+   "end": 580.261
+  },
+  {
+   "scene": "S13",
+   "k": 4,
+   "text": "Un an après avoir affronté Manchester City et la Juventus, le Wydad ne monte pas sur le podium.",
+   "start": 580.861,
+   "end": 586.08
+  },
+  {
+   "scene": "S14",
+   "k": 0,
+   "text": "Quatre-vingt-neuf ans après sa fondation, le présent résiste au Wydad.",
+   "start": 590.13,
+   "end": 593.622
+  },
+  {
+   "scene": "S14",
+   "k": 1,
+   "text": "Mais ce club a déjà connu les longues attentes.",
+   "start": 594.222,
+   "end": 596.463
+  },
+  {
+   "scene": "S14",
+   "k": 2,
+   "text": "Vingt-cinq ans entre deux titres de champion d'Afrique.",
+   "start": 597.063,
+   "end": 600.8
+  },
+  {
+   "scene": "S14",
+   "k": 3,
+   "text": "Il a aussi gagné des finales sur un seul but, et en a perdu une sans la terminer.",
+   "start": 601.4,
+   "end": 605.859
+  },
+  {
+   "scene": "S14",
+   "k": 4,
+   "text": "Tout a commencé par un détour : entrer dans l'eau quand on vous ferme la porte.",
+   "start": 606.459,
+   "end": 610.568
+  },
+  {
+   "scene": "S14",
+   "k": 5,
+   "text": "Le Wydad a souvent avancé comme ça.",
+   "start": 611.168,
+   "end": 614.202
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+element,type,origine,auteur,licence,usage,statut
+Fonds « eau » animés,généré par code,pipeline/render.py (water_frame),chaîne,propriété de la chaîne,S01 S02 S14 carte-titre,OK
+Fonds dégradés + grain + vignettage,généré par code,pipeline/render.py,chaîne,propriété de la chaîne,toutes scènes,OK
+Cartes stylisées (Maroc/Afrique/Monde),généré par code à partir de données,Natural Earth naturalearth_lowres via geopandas 0.14.4 (pipeline/make_maps.py),Natural Earth,domaine public,S02 S04 S06-S13,OK - terres fusionnées sans frontières nationales (choix éditorial)
+Tableaux de scores / frises / compteurs / cartes-titres,généré par code,pipeline/render.py + visuals/visual_spec.py,chaîne,propriété de la chaîne ; données factuelles (claims.csv),toutes scènes,OK
+Police Inter / Inter Display,police,rsms/inter (paquet système),Rasmus Andersson,SIL Open Font License 1.1,tous les textes,OK
+Miniature,généré par code,pipeline/thumbnail.py,chaîne,propriété de la chaîne,youtube/,OK
+Photos Wikimedia Commons,non utilisées,API Commons en 429 (limitation de débit) depuis le conteneur,—,—,—,BLOQUÉ - à ajouter dans une version suivante
+Logos de clubs / images TV / YouTube,non utilisés,—,—,—,—,EXCLU par principe

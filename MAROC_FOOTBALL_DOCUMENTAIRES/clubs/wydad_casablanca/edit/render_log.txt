@@ -1,0 +1,34 @@
+S01 38.5s
+gap_S02 5.0s
+S02 32.8s
+gap_S03 3.2s
+S03 20.3s
+gap_S04 3.2s
+S04 38.3s
+gap_S04b 3.2s
+S04b 32.2s
+gap_S05 3.2s
+S05 28.3s
+gap_S06 3.2s
+S06 24.6s
+gap_S07 3.2s
+S07 30.9s
+gap_S08 3.2s
+S08 64.1s
+gap_S09 3.2s
+S09 50.6s
+gap_S10 3.2s
+S10 78.3s
+gap_S11 3.2s
+S11 35.3s
+gap_S12 3.2s
+S12 45.5s
+gap_S13 3.2s
+S13 22.7s
+gap_S14 3.2s
+S14 24.7s
+outro 6.0s
+short1_ne_dans_l_eau 27.8s clubs/wydad_casablanca/shorts/short1_ne_dans_l_eau.mp4
+short2_el_karti_2017 25.6s clubs/wydad_casablanca/shorts/short2_el_karti_2017.mp4
+short3_rades_2019 36.7s clubs/wydad_casablanca/shorts/short3_rades_2019.mp4
+ALL_OK

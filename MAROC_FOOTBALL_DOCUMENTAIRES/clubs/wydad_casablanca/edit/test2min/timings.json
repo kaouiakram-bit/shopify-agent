@@ -1,0 +1,268 @@
+{
+ "duration": 144.19008333333332,
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "scene",
+   "start": 1.0,
+   "end": 38.73254166666666
+  },
+  {
+   "id": "gap_S02",
+   "kind": "title",
+   "next": "S02",
+   "start": 38.73254166666666,
+   "end": 43.73254166666666
+  },
+  {
+   "id": "S02",
+   "kind": "scene",
+   "start": 43.73254166666666,
+   "end": 75.73254166666666
+  },
+  {
+   "id": "gap_S03",
+   "kind": "chapter",
+   "next": "S03",
+   "start": 75.73254166666666,
+   "end": 78.33254166666666
+  },
+  {
+   "id": "S03",
+   "kind": "scene",
+   "start": 78.33254166666666,
+   "end": 98.17783333333333
+  },
+  {
+   "id": "gap_S04",
+   "kind": "chapter",
+   "next": "S04",
+   "start": 98.17783333333333,
+   "end": 100.77783333333332
+  },
+  {
+   "id": "S04",
+   "kind": "scene",
+   "start": 100.77783333333332,
+   "end": 138.19008333333332
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "start": 138.19008333333332,
+   "end": 144.19008333333332
+  }
+ ],
+ "sentences": [
+  {
+   "scene": "S01",
+   "k": 0,
+   "text": "Le club qui détient le record de titres de champion du Maroc n'est pas né sur un terrain de football.",
+   "start": 1.0,
+   "end": 6.383
+  },
+  {
+   "scene": "S01",
+   "k": 1,
+   "text": "Il est né autour d'une piscine.",
+   "start": 7.133,
+   "end": 8.9
+  },
+  {
+   "scene": "S01",
+   "k": 2,
+   "text": "Et pour comprendre le Wydad de Casablanca, ses grandes nuits africaines comme ses défaites qui laissent des traces, il faut repartir de là.",
+   "start": 9.4,
+   "end": 16.124
+  },
+  {
+   "scene": "S01",
+   "k": 3,
+   "text": "De l'eau, en 1937.",
+   "start": 16.874,
+   "end": 19.683
+  },
+  {
+   "scene": "S01",
+   "k": 4,
+   "text": "Dans ce film, on va suivre ce club sur près de quatre-vingt-dix ans.",
+   "start": 20.183,
+   "end": 25.037
+  },
+  {
+   "scene": "S01",
+   "k": 5,
+   "text": "Trois titres de champion d'Afrique, une finale qui s'est terminée devant un tribunal, et une saison 2026 qui pose des questions.",
+   "start": 25.537,
+   "end": 32.435
+  },
+  {
+   "scene": "S01",
+   "k": 6,
+   "text": "Chaque fait raconté ici a été recoupé.",
+   "start": 33.185,
+   "end": 35.56
+  },
+  {
+   "scene": "S01",
+   "k": 7,
+   "text": "Ce qui n'a pas pu l'être a été laissé de côté.",
+   "start": 36.06,
+   "end": 38.233
+  },
+  {
+   "scene": "S02",
+   "k": 0,
+   "text": "Nous sommes à Casablanca, sous le protectorat français.",
+   "start": 43.733,
+   "end": 46.825
+  },
+  {
+   "scene": "S02",
+   "k": 1,
+   "text": "Les Marocains n'ont pas librement accès aux piscines de la ville.",
+   "start": 47.325,
+   "end": 51.402
+  },
+  {
+   "scene": "S02",
+   "k": 2,
+   "text": "Un homme, Mohamed Benjelloun Touimi, cherche un moyen de contourner ces restrictions.",
+   "start": 51.902,
+   "end": 57.139
+  },
+  {
+   "scene": "S02",
+   "k": 3,
+   "text": "Sa réponse tient en un mot : water-polo.",
+   "start": 57.639,
+   "end": 59.812
+  },
+  {
+   "scene": "S02",
+   "k": 4,
+   "text": "Une section sportive, une équipe, et donc une raison officielle d'entrer dans l'eau.",
+   "start": 60.312,
+   "end": 64.579
+  },
+  {
+   "scene": "S02",
+   "k": 5,
+   "text": "Le 8 mai 1937, le Wydad Athletic Club est fondé.",
+   "start": 65.079,
+   "end": 69.39
+  },
+  {
+   "scene": "S02",
+   "k": 6,
+   "text": "L'origine de son nom fait l'objet de plusieurs récits.",
+   "start": 69.89,
+   "end": 72.495
+  },
+  {
+   "scene": "S02",
+   "k": 7,
+   "text": "Aucun n'est assez solide pour être retenu ici.",
+   "start": 72.995,
+   "end": 75.233
+  },
+  {
+   "scene": "S03",
+   "k": 0,
+   "text": "Le football arrive deux ans plus tard, en 1939.",
+   "start": 78.333,
+   "end": 81.616
+  },
+  {
+   "scene": "S03",
+   "k": 1,
+   "text": "Les récits ne s'accordent pas sur le jour exact.",
+   "start": 82.116,
+   "end": 86.012
+  },
+  {
+   "scene": "S03",
+   "k": 2,
+   "text": "L'année, elle, ne fait pas débat.",
+   "start": 86.512,
+   "end": 88.599
+  },
+  {
+   "scene": "S03",
+   "k": 3,
+   "text": "À ce moment-là, rien ne dit que cette section deviendra le cœur du club.",
+   "start": 89.099,
+   "end": 93.001
+  },
+  {
+   "scene": "S03",
+   "k": 4,
+   "text": "Pourtant, c'est elle qui va porter son nom bien au-delà de Casablanca.",
+   "start": 93.501,
+   "end": 97.678
+  },
+  {
+   "scene": "S04",
+   "k": 0,
+   "text": "Avançons jusqu'au milieu des années cinquante.",
+   "start": 100.778,
+   "end": 103.101
+  },
+  {
+   "scene": "S04",
+   "k": 1,
+   "text": "Le Maroc devient indépendant, et le championnat reprend, pour la saison 1956-1957.",
+   "start": 103.601,
+   "end": 110.541
+  },
+  {
+   "scene": "S04",
+   "k": 2,
+   "text": "Le premier champion de cette nouvelle ère, c'est le Wydad.",
+   "start": 111.041,
+   "end": 113.751
+  },
+  {
+   "scene": "S04",
+   "k": 3,
+   "text": "Le club né pour entrer dans une piscine se retrouve en tête du football d'un pays libre.",
+   "start": 114.251,
+   "end": 118.919
+  },
+  {
+   "scene": "S04",
+   "k": 4,
+   "text": "Le symbole est facile, mais il est exact.",
+   "start": 119.419,
+   "end": 121.913
+  },
+  {
+   "scene": "S04",
+   "k": 5,
+   "text": "Le Wydad n'en est pas à son premier titre.",
+   "start": 122.413,
+   "end": 124.745
+  },
+  {
+   "scene": "S04",
+   "k": 6,
+   "text": "Le club compte déjà plusieurs sacres de l'époque du protectorat, le premier en 1948.",
+   "start": 125.245,
+   "end": 130.504
+  },
+  {
+   "scene": "S04",
+   "k": 7,
+   "text": "Les registres actuels les additionnent tous.",
+   "start": 131.004,
+   "end": 133.38
+  },
+  {
+   "scene": "S04",
+   "k": 8,
+   "text": "C'est de là que vient le total dont on parlera plus loin.",
+   "start": 133.88,
+   "end": 137.69
+  }
+ ]
+}

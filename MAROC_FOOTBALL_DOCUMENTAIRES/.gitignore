@@ -6,3 +6,8 @@ clubs/*/edit/out/_*
 clubs/*/edit/out/preview.mp4
 clubs/*/visuals/generated/
 assets/music/generated/*.wav
+# from the other session
+clubs/*/audio/takes/*_t*.wav
+clubs/*/music/src/*.mp3
+*.mp4
+clubs/*/edit/**/*.wav

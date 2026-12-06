@@ -1,0 +1,22 @@
+# Décisions
+
+- 2026-12-06 — Le cahier des charges `Prompt_Usine_Documentaires_Foot_Maroc.md` n'est pas présent dans le conteneur (dossiers d'upload vides, absent du dépôt). Travail mené à partir des consignes du message ; à réaligner dès que le fichier est fourni.
+- 2026-12-06 — Sites de presse (lematin, le360, rsssf, cafonline…) refusés par le proxy réseau en accès direct. Contournement : recherche web + lecture via l'outil de recherche ; Wikipédia via l'API.
+- 2026-12-06 — Wikipédia compte comme UNE source au plus (fr/en/ar non indépendantes entre elles). Plusieurs chiffres du palmarès y sont contradictoires (Supercoupes 7 vs 15) : exclus du scénario.
+- 2026-12-06 (session 2) — Cahier des charges toujours absent de cet environnement (aucun ordinateur local attaché ; session cloud). Travail mené sur les consignes du message.
+- 2026-12-06 — Sites de presse toujours bloqués en direct depuis le cloud (lematin, ghanaweb, rsssf, espn, fifa…). Recoupements faits via l'outil de recherche web ; URL notées dans claims.csv quand disponibles.
+- 2026-12-06 — Palmarès : « 22 titres » confirmé hors Wikipédia (TelQuel 2022, SNRT, Guinness). Formulé « 22e titre en 2022, record » ; le total inclut les titres de l'époque du protectorat (dit à l'antenne).
+- 2026-12-06 — Badou Zaki : 2e source trouvée (foot-africa / Aujourd'hui le Maroc / Afrik-Foot) → confirmé.
+- 2026-12-06 — Scénario relu par un sous-agent indépendant : 2 points bloquants (« plus de 50 ans sans titre continental » contredit par les titres nord-africains 1948-50 ; « chez lui » au stade Mohammed-V = 1 seule source) et 7 points à corriger, tous appliqués (v2). Rapport : qa/relecture_scenario.md.
+- 2026-12-06 — Voix : Chatterbox Multilingual installé en venv Python 3.11 (pip/PyPI ; l'index PyTorch CPU est bloqué → torch CUDA de PyPI, fonctionne sur CPU). Poids HF : CDN us.aws.cdn.hf.co et cas-server.xethub.hf.co ajoutés à l'environnement (approuvé). Manque `pkg_resources` → setuptools<81.
+- 2026-12-06 — Voix fictive « Atlas » : une phrase neutre générée avec la voix par défaut du modèle (voix synthétique), puis transformée (hauteur −2 demi-tons environ, égalisation) → assets/voice/atlas_ref.wav, utilisée comme référence pour toute la narration. Aucun enregistrement d'une personne réelle. Réserve : la provenance de la voix par défaut du modèle n'est pas documentée par l'éditeur.
+- 2026-12-06 — Débit : Chatterbox parle vite (≈ 3,5 mots/s) → cfg_weight 0,3 + ralentissement atempo 0,9 à l'assemblage + pauses. Contrôle qualité automatique des prises par reconnaissance vocale (faster-whisper small) : jusqu'à 3 prises par phrase, meilleure gardée.
+- 2026-12-06 — Vitesse CPU : ≈ 30-45 s de calcul par phrase (≈ 5-7× le temps réel). Validation d'abord sur les scènes S01-S04 (≈ 2 min), puis le reste.
+- 2026-12-06 — Images : API Wikimedia Commons en HTTP 429 (limitation de débit sur l'IP partagée du cloud) → aucune photo libre récupérée. Contournement : 100 % de visuels générés par code (cartes Natural Earth domaine public, scores, frises, compteurs, fonds animés). À compléter par des photos Commons depuis un poste local.
+- 2026-12-06 — Cartes : terres fusionnées SANS frontières nationales (Natural Earth sépare le Sahara ; on évite tout tracé contestable).
+- 2026-12-06 — Musique : freepd/incompetech bloqués ; Kevin MacLeod (CC BY 4.0) récupéré sur archive.org (4 serveurs de stockage ajoutés à l'environnement, approuvé). Certaines fiches archive.org affichent BY-ND (erreur d'uploader) : la licence de l'auteur est CC BY 4.0, à revérifier sur incompetech.com avant publication.
+- 2026-12-06 — Redémarrage du worker pendant la synthèse (105/140) : reprise sans perte grâce au cache par empreinte de phrase.
+- 2026-12-06 — Notation des prises : les ordinaux (« 69e » vs « soixante-neuvième ») faussaient le score ASR → normalisation corrigée ; prises < 88 refaites (jusqu'à 5 essais). Restent 2 phrases à 83-87 (noms propres Bencharki / El Karti, mal transcrits par Whisper plus que mal prononcés — à écouter).
+- 2026-12-06 — Durée : 9,98 min au premier assemblage → pauses 0,6 s et cartes de chapitre 3,2 s → 10,35 min.
+- 2026-12-06 — Grain animé trop coûteux en débit (735 Mo pour 2,4 min) → grain allégé, plafond 10 Mb/s. Aucune vidéo versionnée dans git (*.mp4 ignorés) : les exports restent dans export/.
+- 2026-12-06 — Description YouTube limitée à 5 000 caractères : liste de sources compactée (assertion dans youtube_package.py).
