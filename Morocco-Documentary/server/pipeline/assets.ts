@@ -112,9 +112,29 @@ async function download(c: Candidate, destDir: string, idx: number): Promise<str
   const name = `${String(idx).padStart(3, "0")}-${slugify(c.title.replace(/^File:/, ""))}.${ext}`;
   const file = path.join(destDir, name);
   if (!fs.existsSync(file)) {
-    const res = await httpFetch(c.url);
-    if (!res.ok) throw new Error(`Téléchargement impossible (${res.status}) : ${c.title}`);
-    fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+    const tryUrl = async (u: string) => {
+      try {
+        const res = await httpFetch(u, {}, 2);
+        if (!res.ok) return false;
+        fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+        return true;
+      } catch {
+        return false;
+      }
+    };
+    let ok = await tryUrl(c.url);
+    if (!ok) {
+      // Repli : miniature légèrement plus petite (servie par le cache de miniatures, moins sollicité que les originaux)
+      const w = Math.min(1600, Math.floor(c.width * 0.9));
+      try {
+        const d = await httpJson(`${API}?action=query&format=json&titles=${encodeURIComponent(c.title)}&prop=imageinfo&iiprop=url&iiurlwidth=${w}`);
+        const alt = (Object.values(d?.query?.pages || {})[0] as any)?.imageinfo?.[0]?.thumburl;
+        if (alt && alt !== c.url) ok = await tryUrl(alt);
+      } catch {
+        /* ignoré : signalé ci-dessous */
+      }
+    }
+    if (!ok) throw new Error(`Téléchargement impossible : ${c.title}`);
     await sleep(250);
   }
   return `assets/${name}`;
