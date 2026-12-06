@@ -1,0 +1,5 @@
+__pycache__/
+clubs/*/audio/takes/*_t*.wav
+clubs/*/music/src/*.mp3
+*.mp4
+!clubs/*/export/*.mp4

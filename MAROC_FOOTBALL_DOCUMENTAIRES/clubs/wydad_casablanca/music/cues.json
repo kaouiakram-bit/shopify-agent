@@ -1,0 +1,7 @@
+[
+ {"scenes": ["S01", "S02", "S03", "S04", "S04b", "S05"], "file": "clubs/wydad_casablanca/music/src/infinite-perspective-by-kevin-macleod.mp3", "offset": 0},
+ {"scenes": ["S06", "S07", "S08"], "file": "clubs/wydad_casablanca/music/src/slow-burn-by-kevin-macleod.mp3", "offset": 0},
+ {"scenes": ["S09"], "file": "clubs/wydad_casablanca/music/src/investigations-by-kevin-macleod.mp3", "offset": 0},
+ {"scenes": ["S10", "S11"], "file": "clubs/wydad_casablanca/music/src/sovereign-by-kevin-macleod.mp3", "offset": 0},
+ {"scenes": ["S12", "S13", "S14"], "file": "clubs/wydad_casablanca/music/src/neolith-by-kevin-macleod.mp3", "offset": 0}
+]
