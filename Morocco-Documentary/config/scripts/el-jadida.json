@@ -1,0 +1,175 @@
+{
+  "city": "el-jadida",
+  "language": "ar",
+  "title": "الجديدة",
+  "subtitle": "مازاغان… حصن على حافة المحيط",
+  "logline": "من برج صغير على شاطئ دكالة إلى مدينة مدرجة في التراث العالمي: خمسة قرون من تاريخ مازاغان، المهدومة، ثم الجديدة.",
+  "origin": "curated",
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "مدينة بأسماء كثيرة",
+      "segments": [
+        {
+          "id": "c1s1",
+          "text": "على ساحل دكالة، حيث يلتقي المحيط الأطلسي بسهول خصبة لا تنتهي، تقف مدينة حملت عبر القرون أسماء كثيرة. سماها الجغرافيون مازيغن، وسماها البحارة البرتغاليون مازاغاو، وسماها أهلها يوما المهدومة. واليوم نعرفها باسم الجديدة. خلف أسوارها الحجرية الصامتة حكاية خمسة قرون من الحروب والتجارة واللقاء بين الشعوب.",
+          "visual": { "kind": "image", "pin": ["File:Mazagan walls.jpg", "File:Fortaleza de El Jadida.jpg"], "query": "El Jadida ramparts ocean", "caption": "أسوار الجديدة على المحيط الأطلسي" }
+        },
+        {
+          "id": "c1s2",
+          "text": "تقع الجديدة على بعد ستة وتسعين كيلومترا جنوب غرب الدار البيضاء. وفي قلبها مدينة محصنة صغيرة، بناها البرتغاليون في بداية القرن السادس عشر. هذه المدينة المحصنة مسجلة اليوم في قائمة التراث العالمي لليونسكو، بوصفها مثالا استثنائيا على تبادل التأثيرات بين الثقافتين الأوروبية والمغربية.",
+          "visual": { "kind": "map", "pin": ["File:AFR V2 D475 Mazagan and Azemur.jpg"], "query": "Mazagan map", "caption": "خريطة مازاغان وأزمور، 1891" }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "من البريجة إلى مازاغاو",
+      "segments": [
+        {
+          "id": "c2s1",
+          "text": "قبل وصول البرتغاليين بزمن طويل، كان هذا الموقع مرسى تلجأ إليه السفن. وقد ذكر الجغرافي العربي البكري اسم مازيغن في القرن الحادي عشر. وكان على الشاطئ برج قديم صغير يسمى البريجة، أي البرج الصغير، ظل شاهدا على هذا الساحل قبل أن تتغير أقداره.",
+          "visual": { "kind": "archive", "pin": ["File:Mahadúma Berisghia Mazagán.jpg"], "query": "Mazagan engraving", "caption": "البريجة، مرسى قديم على ساحل دكالة" }
+        },
+        {
+          "id": "c2s2",
+          "text": "في عام 1502، ألقت عاصفة بسفينة القبطان البرتغالي جورج دي ميلو على هذا الشاطئ. لجأ البحارة إلى البرج القديم ليحتموا به. وبعد عودته إلى البرتغال، حصل دي ميلو من الملك مانويل الأول على إذن ببناء حصن في المكان. لكن المشروع تأخر، ولم يجد الجيش البرتغالي الذي مر من هنا عام 1513 سوى البرج القديم.",
+          "visual": { "kind": "archive", "pin": ["File:Caravela portugueza do seculo xv.jpg"], "query": "Portuguese caravel", "caption": "سفينة برتغالية من القرن الخامس عشر" }
+        },
+        {
+          "id": "c2s3",
+          "text": "في صيف عام 1514، عاد البرتغاليون وشيدوا قلعة مستطيلة بأربعة أبراج، كان أحدها البرج القديم نفسه. صممها الأخوان دييغو وفرانسيسكو دي أرودا. منذ ذلك اليوم صار اسم المكان في لغة البرتغاليين مازاغاو، وأصبح موطئ قدم لهم على الساحل الأطلسي للمغرب.",
+          "visual": { "kind": "map", "pin": ["File:Plan de la forteresse de la Place de Mazagan - btv1b5966490z.jpg"], "query": "Mazagan fortress plan", "caption": "تصميم حصن مازاغان، 1753" }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "حصن النهضة",
+      "segments": [
+        {
+          "id": "c3s1",
+          "text": "في تلك العقود، صعدت الدولة السعدية في المغرب، وبدأت تسترجع الثغور الساحلية واحدا بعد الآخر. وكان أبرز ما حدث تحرير أكادير سنة 1541. أمام هذا التحول، قرر الملك البرتغالي جواو الثالث إخلاء أزمور وآسفي، وتركيز قوته كلها في مازاغان، وتوسيع قلعتها الصغيرة إلى مدينة محصنة كاملة.",
+          "visual": { "kind": "map", "pin": ["File:MOUILLAGE DE MAZAGAN - Levé en 1737 - Lemoine Fecit - btv1b59664862.jpg"], "query": "Mouillage de Mazagan 1737", "caption": "مرسى مازاغان، خريطة 1737" }
+        },
+        {
+          "id": "c3s2",
+          "text": "جاء تصميم الحصن جوابا على ظهور المدفعية الحديثة في عصر النهضة. فهو على شكل نجمة، طوله نحو ثلاثمائة متر وعرضه نحو مائتين وخمسين. أسواره المائلة قليلا يبلغ ارتفاعها نحو ثمانية أمتار، وسمكها عشرة أمتار، وفوقها ممر للحراسة يحيط بالمدينة كلها.",
+          "visual": { "kind": "image", "pin": ["File:Forteresse Jadida 01.JPG", "File:Bastion in Mazagan.jpg"], "query": "El Jadida fortress walls", "caption": "الأسوار البرتغالية" }
+        },
+        {
+          "id": "c3s3",
+          "text": "تحرس المدينة اليوم أربعة أبراج دفاعية: برج الملاك في الشرق، وبرج القديس سيباستيان في الشمال، وبرج القديس أنطوان في الغرب، وبرج الروح القدس في الجنوب. وما تزال مدافع برتغالية قديمة جاثمة فوقها، موجهة نحو البحر، كأنها تنتظر سفنا لن تأتي.",
+          "visual": { "kind": "image", "pin": ["File:Bastion of Saint Sebastian, El Jadida.jpg", "File:Old Cannon in Mazagan, El Jadida.jpg"], "query": "Bastion El Jadida cannon", "caption": "برج القديس سيباستيان" }
+        },
+        {
+          "id": "c3s4",
+          "text": "وتحت القلعة، تختبئ أشهر معالم المدينة: الصهريج البرتغالي. قاعة مربعة يقارب ضلعها أربعة وثلاثين مترا، تقوم سقوفها المعقودة على خمسة وعشرين عمودا ودعامة، على الطراز المانويلي. لا يعرف المؤرخون بدقة وظيفتها الأولى، وربما كانت مخزنا للسلاح، لكنها حولت إلى صهريج للماء سنة 1541.",
+          "visual": { "kind": "image", "pin": ["File:Water reflection Portuguese Cistern.jpg", "File:La Citerne portugaise.jpg"], "query": "Portuguese cistern El Jadida", "caption": "الصهريج البرتغالي" }
+        },
+        {
+          "id": "c3s5",
+          "text": "من فتحة دائرية في وسط السقف، يتسلل ضوء النهار فيسقط على طبقة رقيقة من الماء تغطي الأرض. فتنعكس الأعمدة والأقواس في مرآة متحركة لا تهدأ. هذا السحر جذب المخرج أورسون ويلز، فصور هنا مشاهد من فيلمه عطيل، ثم تبعته أفلام أخرى.",
+          "visual": { "kind": "image", "pin": ["File:Cistern El Jadida.jpg", "File:El Jadida cistern.jpg"], "query": "cistern El Jadida light", "caption": "ضوء الصهريج وانعكاساته" }
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "الرحيل الكبير",
+      "segments": [
+        {
+          "id": "c4s1",
+          "text": "ظلت مازاغان قرنين ونصف تحت الحكم البرتغالي، معزولة خلف أسوارها، محاطة بخندق كان البحر يملؤه. وتعرضت لمحاولات متكررة من المغاربة لاسترجاعها. وفي عام 1769، حاصرها السلطان سيدي محمد بن عبد الله، فقرر البرتغاليون الرحيل عن آخر معاقلهم في المغرب.",
+          "visual": { "kind": "map", "pin": ["File:PLAN Du Mouillage de MAZAGAN - btv1b5966487g.jpg"], "query": "Mazagan plan 18th century", "caption": "مازاغان في القرن الثامن عشر" }
+        },
+        {
+          "id": "c4s2",
+          "text": "قبل مغادرتهم، فجر البرتغاليون برج الحاكم عند المدخل الرئيسي، فبقي أطلالا إلى اليوم. ثم ركب السكان السفن نحو مستعمرة البرازيل. وهناك، في غابات الأمازون، أسسوا مدينة جديدة سموها مازاغاو الجديدة، وما تزال قائمة في ولاية أمابا، تحيي كل صيف ذكرى تلك الحروب القديمة في مهرجان شعبي.",
+          "visual": { "kind": "image", "pin": ["File:São Tiago Festival Mazagão Amapá Brazil 3.jpg", "File:Cité Portugaise, El Jadida, Morocco October 2023 - Fortified Gate.jpg"], "query": "Mazagão Amapá", "caption": "مازاغاو، ولاية أمابا، البرازيل" }
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "من المهدومة إلى الجديدة",
+      "segments": [
+        {
+          "id": "c5s1",
+          "text": "بعد الرحيل، بقيت المدينة شبه خالية سنوات طويلة، حتى أطلق عليها الناس اسم المهدومة. ثم جاء عهد السلطان مولاي عبد الرحمن، فأمر ببناء مسجد وإصلاح ما تهدم. وفي عام 1820 حصلت المدينة على اسمها الجديد، الجديدة، كأنها تولد من جديد.",
+          "visual": { "kind": "image", "pin": ["File:Cité Portugaise, El Jadida, Morocco October 2023 - street scene.jpg", "File:El Jadida, Mazagan.jpg"], "query": "El Jadida medina street", "caption": "داخل الأسوار" }
+        },
+        {
+          "id": "c5s2",
+          "text": "عادت الحياة إلى الأزقة، وعاد التجار والحرفيون، حتى تجاوزت الجديدة جارتها أزمور لتصبح أهم مدن المنطقة. وإلى جانب المسلمين، عاشت هنا جماعة يهودية نشيطة شاركت في نهضة المدينة. وما يزال كنيس بن سيمون، الذي افتتح سنة 1926، يطل على الأسوار شاهدا على تلك الذاكرة المشتركة.",
+          "visual": { "kind": "image", "pin": ["File:El Jadida - Ben Simon Synagoge.jpg", "File:El Jadida, Morocco 🇲🇦 - Church of the Assumption Oct 2023.jpg"], "query": "El Jadida synagogue", "caption": "كنيس بن سيمون، 1926" }
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "مدينة على موعد مع العالم",
+      "segments": [
+        {
+          "id": "c6s1",
+          "text": "مع بداية الحماية الفرنسية سنة 1912، نشأت خارج الأسوار مدينة حديثة بإدارات وأحياء سكنية، وتحولت الجديدة إلى منتجع ساحلي من أوائل المنتجعات السياحية في المغرب. لكن نمو الدار البيضاء قلص أهمية مينائها، فاتجهت المدينة نحو البحر والشاطئ والسياحة.",
+          "visual": { "kind": "map", "pin": ["File:Ville de Mazagan 1922.jpg", "File:Ville de Mazagan - btv1b53064530k.jpg"], "query": "Ville de Mazagan 1922", "caption": "مخطط مدينة مازاغان، 1922" }
+        },
+        {
+          "id": "c6s2",
+          "text": "وفي ثمانينيات القرن العشرين، نشأ على بعد عشرين كيلومترا جنوبا المركب الصناعي الكبير للجرف الأصفر. وهكذا جمعت المنطقة بين الصناعة الحديثة وذاكرة الأسوار القديمة. اليوم تستقبل شواطئ الجديدة ومرفؤها آلاف الزوار كل صيف.",
+          "visual": { "kind": "image", "pin": ["File:Port El Jadida.jpg", "File:El Jadida Beach.jpg"], "query": "El Jadida port beach", "caption": "ميناء الجديدة وشاطئها" }
+        },
+        {
+          "id": "c6s3",
+          "text": "في الثلاثين من يونيو 2004، أدرجت اليونسكو المدينة البرتغالية لمازاغان في قائمة التراث العالمي. ومن أبرز معالمها كنيسة الصعود، المبنية على الطراز المانويلي. وفي سبتمبر 2023، تسبب زلزال الحوز في تشققات ببرج هذه الكنيسة، ليذكر بأن حماية هذا التراث مسؤولية لا تنتهي.",
+          "visual": { "kind": "image", "pin": ["File:El Jadida, Morocco 🇲🇦 Cité Portugaise 16 Oct 2023 - 1.jpg", "File:Mazagan (El Jadida).jpg"], "query": "Church of the Assumption El Jadida", "caption": "المدينة البرتغالية، تراث عالمي منذ 2004" }
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "ذاكرة الحجر والبحر",
+      "segments": [
+        {
+          "id": "c7s1",
+          "text": "برج صغير لجأ إليه بحارة تائهون، ثم قلعة، ثم حصن على شكل نجمة، ثم مدينة مهجورة، ثم مدينة جديدة. في كل حجر من أسوار الجديدة طبقة من التاريخ، وفي كل موجة تضرب أبراجها صدى لقرون من الصراع واللقاء.",
+          "visual": { "kind": "image", "pin": ["File:Forteresse Jadida 03.JPG", "File:El Jadida DSCF8818.jpg"], "query": "El Jadida sunset ramparts", "caption": "الجديدة" }
+        },
+        {
+          "id": "c7s2",
+          "text": "مازاغان، المهدومة، الجديدة. ثلاثة أسماء لمدينة واحدة، تعلمنا أن الأماكن لا تموت ما دام هناك من يحفظ ذاكرتها. وتبقى الجديدة، على حافة المحيط، شاهدة على أن تاريخ المغرب كتب دائما بأيد كثيرة، وعلى ضفاف بحر لا يهدأ.",
+          "visual": { "kind": "image", "pin": ["File:El jadida - panoramio.jpg"], "query": "El Jadida panorama", "caption": "" }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Wikipedia (en) — El Jadida", "url": "https://en.wikipedia.org/wiki/El_Jadida" },
+    { "title": "Wikipédia (fr) — El Jadida", "url": "https://fr.wikipedia.org/wiki/El_Jadida" },
+    { "title": "Wikipedia (en) — Mazagão (Amapá)", "url": "https://en.wikipedia.org/wiki/Mazag%C3%A3o" },
+    { "title": "UNESCO — Portuguese City of Mazagan (El Jadida)", "url": "https://whc.unesco.org/en/list/1058" },
+    { "title": "Gallica (BnF) — cartes de Mazagan 1737, 1753, 1916, 1922 (via Wikimedia Commons)", "url": "https://commons.wikimedia.org/wiki/Category:Maps_of_El_Jadida" }
+  ],
+  "factCheck": [
+    { "claim": "Distance de 96 km au sud-ouest de Casablanca", "status": "verified", "source": "Wikipedia en/fr — El Jadida" },
+    { "claim": "Nom Mazighen documenté par al-Bakri au XIe siècle", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "1502 : Jorge de Mello, poussé par une tempête, se réfugie dans la tour al-Burayja", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Autorisation de Manuel Ier, projet non réalisé ; en 1513 l'armée ne trouve que la tour", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Été 1514 : citadelle rectangulaire à quatre tours, architectes Diogo et Francisco de Arruda", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "1541 : chute d'Agadir (Santa Cruz), évacuation d'Azemmour et Safi par João III, agrandissement de Mazagan", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Forteresse en étoile ~300 × 250 m, murs ~8 m de haut et 10 m d'épaisseur", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Quatre bastions : Ange (est), Saint-Sébastien (nord), Saint-Antoine (ouest), Saint-Esprit (sud)", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Citerne : ~34 m de côté, 25 colonnes et piliers, style manuélin, convertie en citerne en 1541", "status": "verified", "source": "Wikipedia en/fr — El Jadida" },
+    { "claim": "Tournage d'Othello d'Orson Welles dans la citerne", "status": "verified", "source": "Wikipedia en/fr — El Jadida" },
+    { "claim": "Tentatives marocaines répétées de reprendre la ville (formulation générale, sans date)", "status": "to_verify", "source": "À confirmer (ex. siège saadien de 1562) avant d'ajouter des détails" },
+    { "claim": "1769 : départ portugais sous la pression du sultan Sidi Mohammed ben Abdallah ; destruction du bastion du Gouverneur", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Fondation de Nova Mazagão au Brésil (Amapá) ; fête de São Tiago rejouant les guerres Maures/Chrétiens", "status": "verified", "source": "Wikipedia en — Mazagão" },
+    { "claim": "Surnom al-Mahdouma ; mosquée et reconstruction sous Moulay Abd al-Rahman ; renommée al-Jadida en 1820", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Synagogue Bensimon inaugurée en 1926", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Protectorat 1912 : ville nouvelle, station balnéaire pionnière", "status": "verified", "source": "Wikipedia en/fr — El Jadida" },
+    { "claim": "Jorf Lasfar dans les années 1980, à 20 km au sud", "status": "verified", "source": "Wikipedia en — El Jadida" },
+    { "claim": "Inscription UNESCO le 30 juin 2004", "status": "verified", "source": "Wikipédia fr — El Jadida" },
+    { "claim": "Séisme de septembre 2023 : fissures dans le clocher de l'église", "status": "verified", "source": "Wikipedia en — El Jadida" }
+  ]
+}
