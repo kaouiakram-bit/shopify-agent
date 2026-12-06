@@ -12,7 +12,7 @@ install() {
   fi
 }
 command -v node >/dev/null || install node nodejs
-command -v ffmpeg >/dev/null || install ffmpeg ffmpeg
+# FFmpeg : fourni par le projet (ffmpeg-static) si absent du système, rien à installer.
 command -v python3 >/dev/null || install python python3-pip
 python3 -m pip install --quiet --upgrade edge-tts 2>/dev/null || python3 -m pip install --quiet --user --break-system-packages edge-tts || true
 [ -d node_modules ] || npm install --no-audit --no-fund

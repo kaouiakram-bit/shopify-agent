@@ -1,7 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
+import { createRequire } from "node:module";
 import { config } from "./config.js";
 
 export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -65,9 +66,35 @@ export async function httpJson<T = any>(url: string, init: RequestInit = {}): Pr
   }
 }
 
+const binCache = new Map<string, string>();
+/**
+ * FFmpeg / FFprobe : version du système si elle existe, sinon la version intégrée au projet
+ * (paquets ffmpeg-static / ffprobe-static), pour qu'aucune installation manuelle ne soit nécessaire.
+ */
+export function resolveBin(cmd: string): string {
+  if (cmd !== "ffmpeg" && cmd !== "ffprobe") return cmd;
+  const cached = binCache.get(cmd);
+  if (cached) return cached;
+  let found = process.env[cmd === "ffmpeg" ? "FFMPEG_PATH" : "FFPROBE_PATH"] || "";
+  if (!found && spawnSync(cmd, ["-version"], { stdio: "ignore" }).status === 0) found = cmd;
+  if (!found) {
+    try {
+      const req = createRequire(import.meta.url);
+      const mod = req(cmd === "ffmpeg" ? "ffmpeg-static" : "ffprobe-static");
+      const p = typeof mod === "string" ? mod : mod?.path;
+      if (p && fs.existsSync(p)) found = p;
+    } catch {
+      /* paquet intégré absent */
+    }
+  }
+  found ||= cmd;
+  binCache.set(cmd, found);
+  return found;
+}
+
 export function run(cmd: string, args: string[], opts: { cwd?: string; input?: string } = {}): Promise<{ stdout: string; stderr: string }> {
   return new Promise((resolve, reject) => {
-    const p = spawn(cmd, args, { cwd: opts.cwd, stdio: ["pipe", "pipe", "pipe"] });
+    const p = spawn(resolveBin(cmd), args, { cwd: opts.cwd, stdio: ["pipe", "pipe", "pipe"] });
     let stdout = "";
     let stderr = "";
     p.stdout.on("data", (d) => (stdout += d));
