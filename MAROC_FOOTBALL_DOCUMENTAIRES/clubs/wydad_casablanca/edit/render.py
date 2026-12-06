@@ -189,23 +189,28 @@ def split_line(txt, maxc=42):
 
 
 def write_srt(timing, path):
-    """One cue per sentence; sentences over 84 chars are split in two cues by time share."""
+    """One cue per sentence (long ones split in two at punctuation, else at the middle word).
+    Each cue starts 0.1 s early and stays up into the following pause, never overlapping the next."""
     cues = []
     for tm in timing:
         txt = tm["text"]
         if len(txt) > 84:
-            # split at a sentence/comma boundary near the middle
             cands = [i for i, c in enumerate(txt) if c in ".,:;" and 20 < i < len(txt) - 15]
-            if cands:
-                i = min(cands, key=lambda j: abs(j - len(txt) / 2)) + 1
-                a, b = txt[:i].strip(), txt[i:].strip()
-                mid = tm["start"] + (tm["end"] - tm["start"]) * len(a) / len(txt)
-                cues += [(tm["start"], mid, a), (mid, tm["end"], b)]
-                continue
-        cues.append((tm["start"], tm["end"], txt))
+            if not cands:
+                cands = [i for i, c in enumerate(txt) if c == " " and 25 < i < len(txt) - 20]
+            i = min(cands, key=lambda j: abs(j - len(txt) / 2)) + 1
+            a, b = txt[:i].strip(), txt[i:].strip()
+            mid = tm["start"] + (tm["end"] - tm["start"]) * len(a) / len(txt)
+            cues += [[tm["start"], mid, a], [mid, tm["end"], b]]
+        else:
+            cues.append([tm["start"], tm["end"], txt])
+    starts = [max(0.0, c[0] - 0.1) if k == 0 or c[0] - cues[k - 1][1] > 0.2 else c[0] for k, c in enumerate(cues)]
+    for k, c in enumerate(cues):
+        limit = starts[k + 1] - 0.04 if k + 1 < len(cues) else c[1] + 1.0
+        c[0], c[1] = starts[k], min(c[1] + 0.8, limit)
     with open(path, "w", encoding="utf-8") as f:
         for i, (a, b, txt) in enumerate(cues, 1):
-            f.write(f"{i}\n{srt_time(a)} --> {srt_time(b + 0.15)}\n" + "\n".join(split_line(txt)) + "\n\n")
+            f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n" + "\n".join(split_line(txt)) + "\n\n")
     return len(cues)
 
 
@@ -301,10 +306,14 @@ def render_video(shots, total, path, limit=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--preview", type=float, default=None)
+    ap.add_argument("--srt-only", action="store_true", help="rewrite the SRT from out/timeline.json")
     a = ap.parse_args()
     global ALLOW_MISSING
     ALLOW_MISSING = bool(a.preview)
     os.makedirs(OUT, exist_ok=True)
+    if a.srt_only:
+        tl = json.load(open(os.path.join(OUT, "timeline.json")))
+        print(write_srt(tl["sentences"], os.path.join(OUT, "wydad_v1.srt")), "cues"); return
     sents = json.load(open(os.path.join(EP, "script", "sentences.json")))
     voice, timing, total = build_audio(sents)
     print(f"timeline {total:.1f}s = {total/60:.2f} min, {len(timing)} sentences, "

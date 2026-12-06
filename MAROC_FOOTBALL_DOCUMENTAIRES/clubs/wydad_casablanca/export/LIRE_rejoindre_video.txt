@@ -1,0 +1,5 @@
+La vidéo (167 Mo) dépasse la limite de 100 Mo par fichier de GitHub : elle est découpée en 2 morceaux.
+Pour la reconstituer (Mac ou Linux), dans ce dossier :
+    cat wydad_v1.mp4.part00 wydad_v1.mp4.part01 > wydad_v1.mp4
+    shasum -a 256 -c wydad_v1.mp4.sha256      # doit afficher : wydad_v1.mp4: OK
+Sous-titres : wydad_v1.srt (à téléverser séparément sur YouTube).

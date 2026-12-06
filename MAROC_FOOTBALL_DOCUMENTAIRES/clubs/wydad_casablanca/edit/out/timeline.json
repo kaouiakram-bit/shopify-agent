@@ -1,5 +1,5 @@
 {
- "total": 501.58206250000006,
+ "total": 427.30941666666666,
  "sentences": [
   {
    "id": "s001",
@@ -150,7 +150,7 @@
    "text": "Celui qui mène le groupe s'appelle Mohamed Benjelloun Touimi.",
    "chapter": "01",
    "start": 62.33995833333333,
-   "end": 65.53995833333333,
+   "end": 65.29995833333332,
    "src": "final",
    "gap_before": false
   },
@@ -158,8 +158,8 @@
    "id": "s018",
    "text": "Et le nom, Wydad, d'où vient-il ?",
    "chapter": "01",
-   "start": 66.08995833333333,
-   "end": 68.30995833333333,
+   "start": 65.84995833333333,
+   "end": 68.06995833333333,
    "src": "final",
    "gap_before": false
   },
@@ -167,8 +167,8 @@
    "id": "s019",
    "text": "On raconte qu'il viendrait d'un film égyptien qui portait ce titre.",
    "chapter": "01",
-   "start": 68.85995833333332,
-   "end": 71.83995833333333,
+   "start": 68.61995833333333,
+   "end": 71.59995833333333,
    "src": "final",
    "gap_before": false
   },
@@ -176,8 +176,8 @@
    "id": "s020",
    "text": "On n'a pas trouvé de preuve solide, alors on le garde au conditionnel.",
    "chapter": "01",
-   "start": 72.38995833333333,
-   "end": 75.26995833333332,
+   "start": 72.14995833333333,
+   "end": 75.02995833333333,
    "src": "final",
    "gap_before": false
   },
@@ -185,8 +185,8 @@
    "id": "s021",
    "text": "Deux ans plus tard, en 1939, le club ouvre une section de football.",
    "chapter": "01",
-   "start": 75.81995833333332,
-   "end": 79.47995833333331,
+   "start": 75.57995833333334,
+   "end": 79.23995833333333,
    "src": "final",
    "gap_before": false
   },
@@ -194,8 +194,8 @@
    "id": "s022",
    "text": "C'est elle qui va porter son nom bien au-delà de Casablanca.",
    "chapter": "01",
-   "start": 80.02995833333331,
-   "end": 82.78995833333332,
+   "start": 79.78995833333333,
+   "end": 82.54995833333334,
    "src": "final",
    "gap_before": false
   },
@@ -203,8 +203,8 @@
    "id": "s023",
    "text": "Quand on remonte le fil, c'est la durée qui frappe.",
    "chapter": "02",
-   "start": 85.53995833333332,
-   "end": 87.73995833333332,
+   "start": 85.29995833333334,
+   "end": 87.49995833333334,
    "src": "final",
    "gap_before": true
   },
@@ -212,8 +212,8 @@
    "id": "s024",
    "text": "Le Wydad traverse le protectorat, l'indépendance, puis des décennies de championnat marocain.",
    "chapter": "02",
-   "start": 88.28995833333332,
-   "end": 92.56991666666664,
+   "start": 88.04995833333334,
+   "end": 92.32991666666666,
    "src": "final",
    "gap_before": false
   },
@@ -221,8 +221,8 @@
    "id": "s025",
    "text": "Il devient l'un des clubs les plus titrés du pays.",
    "chapter": "02",
-   "start": 93.11991666666665,
-   "end": 95.25991666666665,
+   "start": 92.87991666666667,
+   "end": 95.01991666666667,
    "src": "final",
    "gap_before": false
   },
@@ -230,8 +230,8 @@
    "id": "s026",
    "text": "Son stade historique, c'est Mohammed-V, en plein Casablanca.",
    "chapter": "02",
-   "start": 95.80991666666665,
-   "end": 99.36991666666665,
+   "start": 95.56991666666667,
+   "end": 99.12991666666667,
    "src": "final",
    "gap_before": false
   },
@@ -239,8 +239,8 @@
    "id": "s027",
    "text": "Et parmi tous les joueurs passés par là, il y en a un dont le nom revient toujours : un gardien.",
    "chapter": "02",
-   "start": 99.91991666666665,
-   "end": 103.97987499999998,
+   "start": 99.67991666666667,
+   "end": 103.739875,
    "src": "final",
    "gap_before": false
   },
@@ -248,8 +248,8 @@
    "id": "s028",
    "text": "Il s'appelle Badou Zaki.",
    "chapter": "03",
-   "start": 106.72987499999999,
-   "end": 107.88983333333333,
+   "start": 106.48987500000001,
+   "end": 107.64983333333335,
    "src": "final",
    "gap_before": true
   },
@@ -257,8 +257,8 @@
    "id": "s029",
    "text": "Il arrive au Wydad en 1978, et il y joue huit saisons.",
    "chapter": "03",
-   "start": 108.43983333333333,
-   "end": 112.61983333333333,
+   "start": 108.19983333333334,
+   "end": 112.37983333333335,
    "src": "final",
    "gap_before": false
   },
@@ -266,8 +266,8 @@
    "id": "s030",
    "text": "En 1986, le Maroc dispute la Coupe du monde au Mexique.",
    "chapter": "03",
-   "start": 113.16983333333333,
-   "end": 117.24983333333333,
+   "start": 112.92983333333335,
+   "end": 117.00983333333335,
    "src": "final",
    "gap_before": false
   },
@@ -275,8 +275,8 @@
    "id": "s031",
    "text": "Il réussit ce qu'aucune équipe africaine n'avait fait avant lui : finir premier de son groupe.",
    "chapter": "03",
-   "start": 117.79983333333332,
-   "end": 121.93979166666666,
+   "start": 117.55983333333334,
+   "end": 121.69979166666668,
    "src": "final",
    "gap_before": false
   },
@@ -284,8 +284,8 @@
    "id": "s032",
    "text": "Dans les buts, il y a Badou Zaki.",
    "chapter": "03",
-   "start": 122.48979166666666,
-   "end": 124.40979166666666,
+   "start": 122.24979166666668,
+   "end": 124.16979166666668,
    "src": "final",
    "gap_before": false
   },
@@ -293,8 +293,8 @@
    "id": "s033",
    "text": "La même année, le magazine France Football le désigne meilleur joueur africain.",
    "chapter": "03",
-   "start": 124.95979166666666,
-   "end": 128.71979166666665,
+   "start": 124.71979166666668,
+   "end": 128.47979166666667,
    "src": "final",
    "gap_before": false
   },
@@ -302,8 +302,8 @@
    "id": "s034",
    "text": "Entre-temps, il a quitté Casablanca pour Majorque, en Espagne.",
    "chapter": "03",
-   "start": 129.26979166666666,
-   "end": 132.44979166666667,
+   "start": 129.02979166666668,
+   "end": 132.2097916666667,
    "src": "final",
    "gap_before": false
   },
@@ -311,8 +311,8 @@
    "id": "s035",
    "text": "Un Ballon d'or africain pour un gardien, c'est rare.",
    "chapter": "03",
-   "start": 132.99979166666665,
-   "end": 135.31979166666665,
+   "start": 132.75979166666667,
+   "end": 135.07979166666667,
    "src": "final",
    "gap_before": false
   },
@@ -320,8 +320,8 @@
    "id": "s036",
    "text": "Mais en club, le Wydad n'a encore jamais gagné la grande coupe d'Afrique.",
    "chapter": "03",
-   "start": 135.86979166666666,
-   "end": 139.54979166666666,
+   "start": 135.62979166666668,
+   "end": 139.30979166666668,
    "src": "final",
    "gap_before": false
   },
@@ -329,8 +329,8 @@
    "id": "s037",
    "text": "Il va falloir attendre six ans.",
    "chapter": "03",
-   "start": 140.09979166666665,
-   "end": 141.59979166666665,
+   "start": 139.85979166666667,
+   "end": 141.35979166666667,
    "src": "final",
    "gap_before": false
   },
@@ -338,8 +338,8 @@
    "id": "s038",
    "text": "En 1992, le Wydad atteint la finale de la Coupe d'Afrique des clubs champions.",
    "chapter": "04",
-   "start": 144.34979166666665,
-   "end": 149.36974999999998,
+   "start": 144.10979166666667,
+   "end": 149.12975,
    "src": "final",
    "gap_before": true
   },
@@ -347,8 +347,8 @@
    "id": "s039",
    "text": "La compétition prendra plus tard le nom de Ligue des champions.",
    "chapter": "04",
-   "start": 149.91975,
-   "end": 152.69975,
+   "start": 149.67975,
+   "end": 152.45975,
    "src": "final",
    "gap_before": false
   },
@@ -356,8 +356,8 @@
    "id": "s040",
    "text": "En face, Al-Hilal, un club soudanais.",
    "chapter": "04",
-   "start": 153.24975,
-   "end": 155.70975,
+   "start": 153.00975000000003,
+   "end": 155.52975000000004,
    "src": "final",
    "gap_before": false
   },
@@ -365,8 +365,8 @@
    "id": "s041",
    "text": "Le match aller se joue à Casablanca.",
    "chapter": "04",
-   "start": 156.25975,
-   "end": 158.49975,
+   "start": 156.07975000000002,
+   "end": 158.31975000000003,
    "src": "final",
    "gap_before": false
   },
@@ -374,8 +374,8 @@
    "id": "s042",
    "text": "Pendant très longtemps, le score ne bouge pas.",
    "chapter": "04",
-   "start": 159.04975,
-   "end": 161.28975,
+   "start": 158.86975,
+   "end": 161.10975000000002,
    "src": "final",
    "gap_before": false
   },
@@ -383,612 +383,612 @@
    "id": "s043",
    "text": "Quatre-vingt-septième minute : penalty pour le Wydad. Daoudi le transforme.",
    "chapter": "04",
-   "start": 161.83974999999998,
-   "end": 166.59974999999997,
-   "src": "sentences",
+   "start": 161.65975,
+   "end": 165.59975,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s044",
    "text": "Trois minutes plus tard, Fertout ajoute le deuxième.",
    "chapter": "04",
-   "start": 167.14974999999998,
-   "end": 171.50975,
-   "src": "sentences",
+   "start": 166.14975,
+   "end": 168.52975,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s045",
    "text": "Au retour, au Soudan, personne ne marque.",
    "chapter": "04",
-   "start": 172.05974999999998,
-   "end": 175.09974999999997,
-   "src": "sentences",
+   "start": 169.07975000000002,
+   "end": 171.19975000000002,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s046",
    "text": "Le Wydad est champion d'Afrique pour la première fois de son histoire.",
    "chapter": "04",
-   "start": 175.64974999999998,
-   "end": 181.08974999999998,
-   "src": "sentences",
+   "start": 171.74975,
+   "end": 174.40975,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s047",
    "text": "Dix ans plus tard, le Wydad joue une autre finale continentale : la Coupe d'Afrique des vainqueurs de coupe.",
    "chapter": "05",
-   "start": 183.83974999999998,
-   "end": 189.39974999999998,
-   "src": "sentences",
+   "start": 177.15975,
+   "end": 182.15975,
+   "src": "final",
    "gap_before": true
   },
   {
    "id": "s048",
    "text": "L'adversaire s'appelle Asante Kotoko, un club du Ghana.",
    "chapter": "05",
-   "start": 189.94975,
-   "end": 194.38975,
-   "src": "sentences",
+   "start": 182.70975,
+   "end": 185.56975000000003,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s049",
    "text": "À l'aller, à Casablanca, Mohamed Madihi marque en seconde période. Un à zéro.",
    "chapter": "05",
-   "start": 194.93975,
-   "end": 200.49975,
-   "src": "sentences",
+   "start": 186.11975,
+   "end": 190.71970833333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s050",
    "text": "Le retour se joue au Ghana, à Kumasi. Le Wydad y perd deux buts à un.",
    "chapter": "05",
-   "start": 201.04975000000002,
-   "end": 205.36975,
-   "src": "sentences",
+   "start": 191.26970833333334,
+   "end": 195.16970833333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s051",
    "text": "Sur l'ensemble des deux matchs, c'est deux partout.",
    "chapter": "05",
-   "start": 205.91975000000002,
-   "end": 210.03975000000003,
-   "src": "sentences",
+   "start": 195.71970833333333,
+   "end": 197.77970833333333,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s052",
    "text": "Reste la règle des buts marqués à l'extérieur.",
    "chapter": "05",
-   "start": 210.58975,
-   "end": 213.22975,
-   "src": "sentences",
+   "start": 198.32970833333334,
+   "end": 200.90970833333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s053",
    "text": "Le Wydad en a marqué un à Kumasi. Kotoko n'en a marqué aucun à Casablanca.",
    "chapter": "05",
-   "start": 213.77975,
-   "end": 218.45975,
-   "src": "sentences",
+   "start": 201.45970833333334,
+   "end": 205.93966666666668,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s054",
    "text": "Le trophée prend donc la route du Maroc.",
    "chapter": "05",
-   "start": 219.00975,
-   "end": 221.76835416666665,
-   "src": "missing",
+   "start": 206.48966666666666,
+   "end": 208.38966666666667,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s055",
    "text": "Aucun autre club marocain n'a gagné cette compétition.",
    "chapter": "05",
-   "start": 222.31835416666667,
-   "end": 225.15835416666667,
-   "src": "sentences",
+   "start": 208.93966666666665,
+   "end": 211.47966666666665,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s056",
    "text": "La Ligue des champions, elle, se fait attendre.",
    "chapter": "06",
-   "start": 227.90835416666664,
-   "end": 230.90835416666664,
-   "src": "sentences",
+   "start": 214.22966666666665,
+   "end": 216.96966666666665,
+   "src": "final",
    "gap_before": true
   },
   {
    "id": "s057",
    "text": "En 2011, le Wydad atteint la finale contre l'Espérance de Tunis.",
    "chapter": "06",
-   "start": 231.45835416666665,
-   "end": 235.17835416666665,
-   "src": "sentences",
+   "start": 217.51966666666664,
+   "end": 221.23966666666664,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s058",
    "text": "Zéro à zéro à Casablanca, puis défaite un à zéro à Tunis. Encore raté.",
    "chapter": "06",
-   "start": 235.72835416666666,
-   "end": 240.5559375,
-   "src": "missing",
+   "start": 221.78966666666665,
+   "end": 225.56966666666665,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s059",
    "text": "Il faut patienter jusqu'en 2017.",
    "chapter": "06",
-   "start": 241.10593749999998,
-   "end": 244.7859375,
-   "src": "sentences",
+   "start": 226.11966666666666,
+   "end": 228.13966666666667,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s060",
    "text": "Nouvelle finale, contre Al Ahly, le géant égyptien.",
    "chapter": "06",
-   "start": 245.33593749999997,
-   "end": 249.45593749999998,
-   "src": "sentences",
+   "start": 228.68966666666665,
+   "end": 232.00966666666665,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s061",
    "text": "À l'aller, à Alexandrie, le Wydad ramène un match nul, un partout.",
    "chapter": "06",
-   "start": 250.00593749999996,
-   "end": 254.40593749999996,
-   "src": "sentences",
+   "start": 232.55966666666666,
+   "end": 236.43966666666665,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s062",
    "text": "Tout se joue au retour, à Casablanca.",
    "chapter": "06",
-   "start": 254.95593749999995,
-   "end": 257.87593749999996,
-   "src": "sentences",
+   "start": 236.98966666666666,
+   "end": 239.06966666666668,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s063",
    "text": "Soixante-neuvième minute. Achraf Bencharki envoie un centre.",
    "chapter": "06",
-   "start": 258.4259375,
-   "end": 262.5459375,
-   "src": "sentences",
+   "start": 239.61966666666666,
+   "end": 242.61966666666666,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s064",
    "text": "Walid El Karti monte plus haut que tout le monde, et marque de la tête.",
    "chapter": "06",
-   "start": 263.0959375,
-   "end": 267.05593749999997,
-   "src": "sentences",
+   "start": 243.16966666666667,
+   "end": 246.02966666666669,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s065",
    "text": "Un à zéro. Deux à un sur les deux matchs.",
    "chapter": "06",
-   "start": 267.6059375,
-   "end": 271.6459375,
-   "src": "sentences",
+   "start": 246.57966666666667,
+   "end": 249.51966666666667,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s066",
    "text": "Vingt-cinq ans après 1992, le Wydad est de nouveau champion d'Afrique.",
    "chapter": "06",
-   "start": 272.19593749999996,
-   "end": 277.71593749999994,
-   "src": "sentences",
+   "start": 250.06966666666668,
+   "end": 254.589625,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s067",
    "text": "Il décroche au passage sa place pour la Coupe du monde des clubs, aux Émirats arabes unis.",
    "chapter": "06",
-   "start": 278.26593749999995,
-   "end": 283.06593749999996,
-   "src": "sentences",
+   "start": 255.13962500000002,
+   "end": 258.99962500000004,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s068",
    "text": "Deux ans plus tard, nous voilà à Radès, pour la finale retour contre l'Espérance de Tunis.",
    "chapter": "07",
-   "start": 285.81593749999996,
-   "end": 290.89593749999995,
-   "src": "sentences",
+   "start": 261.74962500000004,
+   "end": 266.329625,
+   "src": "final",
    "gap_before": true
   },
   {
    "id": "s069",
    "text": "C'est le soir du début : le but refusé, la vidéo en panne, les joueurs qui ne reviennent pas.",
    "chapter": "07",
-   "start": 291.44593749999996,
-   "end": 297.00593749999996,
-   "src": "sentences",
+   "start": 266.87962500000003,
+   "end": 271.01958333333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s070",
    "text": "La suite se joue loin du terrain.",
    "chapter": "07",
-   "start": 297.55593749999997,
-   "end": 301.3559375,
-   "src": "sentences",
+   "start": 271.56958333333336,
+   "end": 273.18958333333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s071",
    "text": "Le comité exécutif de la CAF ordonne d'abord de rejouer le match sur terrain neutre.",
    "chapter": "07",
-   "start": 301.9059375,
-   "end": 307.69902083333335,
-   "src": "missing",
+   "start": 273.73958333333337,
+   "end": 277.67958333333337,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s072",
    "text": "Les deux clubs saisissent le tribunal arbitral du sport.",
    "chapter": "07",
-   "start": 308.2490208333333,
-   "end": 311.6090208333333,
-   "src": "sentences",
+   "start": 278.2295833333334,
+   "end": 280.68958333333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s073",
    "text": "Le trente et un juillet 2019, ce tribunal juge que le comité exécutif n'avait pas compétence pour ordonner un nouveau match.",
    "chapter": "07",
-   "start": 312.15902083333333,
-   "end": 319.75902083333335,
-   "src": "sentences",
+   "start": 281.23958333333337,
+   "end": 287.13958333333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s074",
    "text": "Début août, la CAF considère le Wydad comme perdant. L'Espérance est déclarée championne.",
    "chapter": "07",
-   "start": 320.3090208333333,
-   "end": 326.4469375,
-   "src": "missing",
+   "start": 287.68958333333336,
+   "end": 292.4095833333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s075",
    "text": "Le Wydad fait appel, jusqu'au tribunal arbitral du sport.",
    "chapter": "07",
-   "start": 326.99693749999994,
-   "end": 331.23693749999995,
-   "src": "sentences",
+   "start": 292.95958333333334,
+   "end": 296.31958333333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s076",
    "text": "En septembre 2020, cet appel est rejeté.",
    "chapter": "07",
-   "start": 331.78693749999996,
-   "end": 335.86693749999995,
-   "src": "sentences",
+   "start": 296.86958333333337,
+   "end": 299.42958333333337,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s077",
    "text": "L'Espérance garde le titre.",
    "chapter": "07",
-   "start": 336.41693749999996,
-   "end": 338.41693749999996,
-   "src": "sentences",
+   "start": 299.9795833333334,
+   "end": 301.31958333333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s078",
    "text": "Trois ans plus tard, le Wydad est de nouveau en finale.",
    "chapter": "08",
-   "start": 341.16693749999996,
-   "end": 344.9669375,
-   "src": "sentences",
+   "start": 304.06958333333336,
+   "end": 306.62958333333336,
+   "src": "final",
    "gap_before": true
   },
   {
    "id": "s079",
    "text": "Cette fois, il n'y a qu'un seul match.",
    "chapter": "08",
-   "start": 345.5169375,
-   "end": 348.1169375,
-   "src": "sentences",
+   "start": 307.17958333333337,
+   "end": 309.0995833333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s080",
    "text": "La CAF l'a placé à Casablanca, au stade Mohammed-V, un choix contesté par Al Ahly.",
    "chapter": "08",
-   "start": 348.66693749999996,
-   "end": 354.52899999999994,
-   "src": "missing",
+   "start": 309.6495833333334,
+   "end": 313.8695833333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s081",
    "text": "Le trente mai 2022, l'adversaire est donc encore Al Ahly.",
    "chapter": "08",
-   "start": 355.07899999999995,
-   "end": 359.4789999999999,
-   "src": "sentences",
+   "start": 314.4195833333334,
+   "end": 317.93958333333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s082",
    "text": "Sur le banc du Wydad, Walid Regragui.",
    "chapter": "08",
-   "start": 360.02899999999994,
-   "end": 363.9889999999999,
-   "src": "sentences",
+   "start": 318.48958333333337,
+   "end": 321.00958333333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s083",
    "text": "Quinzième minute : Zouhair El Moutaraji ouvre le score.",
    "chapter": "08",
-   "start": 364.53899999999993,
-   "end": 368.33899999999994,
-   "src": "sentences",
+   "start": 321.55958333333336,
+   "end": 324.83958333333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s084",
    "text": "Quarante-huitième minute : encore lui, et c'est deux à zéro.",
    "chapter": "08",
-   "start": 368.88899999999995,
-   "end": 373.02691666666664,
-   "src": "missing",
+   "start": 325.38958333333335,
+   "end": 327.94958333333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s085",
    "text": "Le Wydad remporte sa troisième Ligue des champions.",
    "chapter": "08",
-   "start": 373.57691666666665,
-   "end": 377.0941458333333,
-   "src": "missing",
+   "start": 328.49958333333336,
+   "end": 330.55958333333336,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s086",
    "text": "Regragui quitte le club à la fin de la saison.",
    "chapter": "08",
-   "start": 377.6441458333333,
-   "end": 381.0041458333333,
-   "src": "sentences",
+   "start": 331.1095833333334,
+   "end": 333.36958333333337,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s087",
    "text": "Le trente et un août, la fédération lui confie l'équipe nationale, moins de trois mois avant la Coupe du monde au Qatar.",
    "chapter": "08",
-   "start": 381.55414583333334,
-   "end": 387.1941458333333,
-   "src": "sentences",
+   "start": 333.9195833333334,
+   "end": 338.8995416666667,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s088",
    "text": "En 2023, les deux mêmes clubs se retrouvent en finale.",
    "chapter": "09",
-   "start": 389.9441458333333,
-   "end": 394.10414583333335,
-   "src": "sentences",
+   "start": 341.6495416666667,
+   "end": 344.38954166666673,
+   "src": "final",
    "gap_before": true
   },
   {
    "id": "s089",
    "text": "Al Ahly gagne deux à un au Caire.",
    "chapter": "09",
-   "start": 394.6541458333333,
-   "end": 399.7341458333333,
-   "src": "sentences",
+   "start": 344.93954166666674,
+   "end": 347.2195416666667,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s090",
    "text": "Au retour, à Casablanca, Yahia Attiyat Allah donne l'avantage au Wydad.",
    "chapter": "09",
-   "start": 400.2841458333333,
-   "end": 404.6041458333333,
-   "src": "sentences",
+   "start": 347.7695416666667,
+   "end": 351.82950000000005,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s091",
    "text": "Mohamed Abdelmonem égalise. Un partout.",
    "chapter": "09",
-   "start": 405.1541458333333,
-   "end": 408.5941458333333,
-   "src": "sentences",
+   "start": 352.37950000000006,
+   "end": 355.1195000000001,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s092",
    "text": "Le trophée part en Égypte. C'est le onzième pour Al Ahly.",
    "chapter": "09",
-   "start": 409.1441458333333,
-   "end": 412.5441458333333,
-   "src": "sentences",
+   "start": 355.6695000000001,
+   "end": 358.2295000000001,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s093",
    "text": "En 2025, le Wydad dispute la nouvelle Coupe du monde des clubs, aux États-Unis.",
    "chapter": "09",
-   "start": 413.0941458333333,
-   "end": 418.8541458333333,
-   "src": "sentences",
+   "start": 358.7795000000001,
+   "end": 363.2194583333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s094",
    "text": "Premier match à Philadelphie, contre Manchester City.",
    "chapter": "09",
-   "start": 419.4041458333333,
-   "end": 422.6441458333333,
-   "src": "sentences",
+   "start": 363.76945833333343,
+   "end": 366.68945833333345,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s095",
    "text": "Phil Foden, puis Jérémy Doku. Défaite deux à zéro.",
    "chapter": "09",
-   "start": 423.1941458333333,
-   "end": 427.43414583333333,
-   "src": "sentences",
+   "start": 367.23945833333346,
+   "end": 370.37945833333345,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s096",
    "text": "Ensuite, la Juventus : quatre à un.",
    "chapter": "09",
-   "start": 427.98414583333334,
-   "end": 430.54414583333335,
-   "src": "sentences",
+   "start": 370.92945833333346,
+   "end": 373.04945833333346,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s097",
    "text": "Enfin Al Ain : deux à un, malgré un but de Cassius Mailula.",
    "chapter": "09",
-   "start": 431.09414583333336,
-   "end": 435.85414583333335,
-   "src": "sentences",
+   "start": 373.5994583333335,
+   "end": 377.55945833333345,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s098",
    "text": "Trois matchs, et pas un seul point.",
    "chapter": "09",
-   "start": 436.40414583333336,
-   "end": 438.8179375,
-   "src": "missing",
+   "start": 378.10945833333346,
+   "end": 379.94945833333344,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s099",
    "text": "Au Maroc, la saison suivante n'arrange rien.",
    "chapter": "09",
-   "start": 439.36793750000004,
-   "end": 442.36793750000004,
-   "src": "sentences",
+   "start": 380.49945833333345,
+   "end": 383.11945833333345,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s100",
    "text": "Le titre revient au Maghreb de Fès, champion pour la première fois depuis quarante et un ans.",
    "chapter": "09",
-   "start": 442.91793750000005,
-   "end": 447.79793750000005,
-   "src": "sentences",
+   "start": 383.66945833333347,
+   "end": 387.4694583333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s101",
    "text": "Le Wydad, lui, termine la saison à la cinquième place.",
    "chapter": "09",
-   "start": 448.34793750000006,
-   "end": 452.0720625000001,
-   "src": "missing",
+   "start": 388.0194583333335,
+   "end": 391.0594583333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s102",
    "text": "Cinquième, pour ce club, c'est peu.",
    "chapter": "10",
-   "start": 454.8220625000001,
-   "end": 457.26206250000007,
-   "src": "sentences",
+   "start": 393.80945833333345,
+   "end": 395.6494583333334,
+   "src": "final",
    "gap_before": true
   },
   {
    "id": "s103",
    "text": "Ce n'est pourtant pas son premier creux.",
    "chapter": "10",
-   "start": 457.8120625000001,
-   "end": 461.6920625000001,
-   "src": "sentences",
+   "start": 396.19945833333344,
+   "end": 397.93945833333345,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s104",
    "text": "Il a attendu vingt-cinq ans entre deux Ligues des champions.",
    "chapter": "10",
-   "start": 462.2420625000001,
-   "end": 468.2820625000001,
-   "src": "sentences",
+   "start": 398.48945833333346,
+   "end": 400.9694583333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s105",
    "text": "Il a perdu une finale sur tapis vert, après avoir quitté le terrain.",
    "chapter": "10",
-   "start": 468.83206250000006,
-   "end": 473.15206250000006,
-   "src": "sentences",
+   "start": 401.51945833333343,
+   "end": 404.5994583333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s106",
    "text": "Trois ans plus tard, il battait Al Ahly en finale, chez lui.",
    "chapter": "10",
-   "start": 473.70206250000007,
-   "end": 477.6220625000001,
-   "src": "sentences",
+   "start": 405.1494583333334,
+   "end": 407.74945833333345,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s107",
    "text": "Tout ça a commencé au bord d'une piscine.",
    "chapter": "10",
-   "start": 478.1720625000001,
-   "end": 480.6520625000001,
-   "src": "sentences",
+   "start": 408.2994583333334,
+   "end": 410.2794583333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s108",
    "text": "La saison qui vient dira s'il sait encore remonter.",
    "chapter": "10",
-   "start": 481.20206250000007,
-   "end": 485.40206250000006,
-   "src": "sentences",
+   "start": 410.8294583333334,
+   "end": 413.0494583333334,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s109",
    "text": "Prochain épisode : on traverse Casablanca pour aller voir le voisin.",
    "chapter": "10",
-   "start": 485.95206250000007,
-   "end": 489.7520625000001,
-   "src": "sentences",
+   "start": 413.59945833333336,
+   "end": 416.73945833333335,
+   "src": "final",
    "gap_before": false
   },
   {
    "id": "s110",
    "text": "Et vous, quel club marocain voulez-vous voir raconté ici ? Dites-le en commentaire.",
    "chapter": "10",
-   "start": 490.3020625000001,
-   "end": 495.58206250000006,
-   "src": "sentences",
+   "start": 417.28945833333336,
+   "end": 421.30941666666666,
+   "src": "final",
    "gap_before": false
   }
  ],
@@ -998,6 +998,13 @@
    "img": "c00_rades_titre",
    "motion": "in",
    "anchor": "s001",
+   "end": 10.61
+  },
+  {
+   "start": 10.61,
+   "img": "p00_rades",
+   "motion": "pan_r",
+   "anchor": "s004",
    "end": 13.7
   },
   {
@@ -1068,301 +1075,371 @@
    "img": "c01_benjelloun",
    "motion": "in",
    "anchor": "s017",
-   "end": 66.08995833333333
+   "end": 65.84995833333333
   },
   {
-   "start": 66.08995833333333,
+   "start": 65.84995833333333,
    "img": "c01_nom",
    "motion": "in",
    "anchor": "s018",
-   "end": 75.81995833333332
+   "end": 75.57995833333334
   },
   {
-   "start": 75.81995833333332,
+   "start": 75.57995833333334,
    "img": "c01_1939",
    "motion": "in",
    "anchor": "s021",
-   "end": 80.02995833333331
+   "end": 79.78995833333333
   },
   {
-   "start": 80.02995833333331,
+   "start": 79.78995833333333,
    "img": "p01_casa_1930s",
    "motion": "in",
    "anchor": "s022",
-   "end": 83.33995833333331
+   "end": 83.09995833333333
   },
   {
-   "start": 83.33995833333331,
+   "start": 83.09995833333333,
    "img": "c02_titre",
    "motion": "in",
    "anchor": "s023",
-   "end": 85.83995833333331
+   "end": 85.59995833333333
   },
   {
-   "start": 85.83995833333331,
+   "start": 85.59995833333333,
    "img": "c02_frise",
    "motion": "pan_r",
    "anchor": "s023",
-   "end": 104.52987499999999
+   "end": 88.04995833333334
   },
   {
-   "start": 104.52987499999999,
+   "start": 88.04995833333334,
+   "img": "p02_wydad1950",
+   "motion": "in",
+   "anchor": "s024",
+   "end": 92.87991666666667
+  },
+  {
+   "start": 92.87991666666667,
+   "img": "p02_derby1957",
+   "motion": "out",
+   "anchor": "s025",
+   "end": 95.56991666666667
+  },
+  {
+   "start": 95.56991666666667,
+   "img": "p02_stade",
+   "motion": "pan_r",
+   "anchor": "s026",
+   "end": 104.28987500000001
+  },
+  {
+   "start": 104.28987500000001,
    "img": "c03_titre",
    "motion": "in",
    "anchor": "s028",
-   "end": 108.43983333333333
+   "end": 106.78987500000001
   },
   {
-   "start": 108.43983333333333,
+   "start": 106.78987500000001,
+   "img": "p03_zaki",
+   "motion": "in",
+   "anchor": "s028",
+   "end": 108.19983333333334
+  },
+  {
+   "start": 108.19983333333334,
    "img": "c03_wydad",
    "motion": "in",
    "anchor": "s029",
-   "end": 113.16983333333333
+   "end": 112.92983333333335
   },
   {
-   "start": 113.16983333333333,
+   "start": 112.92983333333335,
    "img": "c03_mondial86",
    "motion": "in",
    "anchor": "s030",
-   "end": 124.95979166666666
+   "end": 122.24979166666668
   },
   {
-   "start": 124.95979166666666,
+   "start": 122.24979166666668,
+   "img": "p03_zaki",
+   "motion": "out",
+   "anchor": "s032",
+   "end": 124.71979166666668
+  },
+  {
+   "start": 124.71979166666668,
    "img": "c03_ballon",
    "motion": "in",
    "anchor": "s033",
-   "end": 135.86979166666666
+   "end": 135.62979166666668
   },
   {
-   "start": 135.86979166666666,
+   "start": 135.62979166666668,
    "img": "c02_frise",
    "motion": "pan_l",
    "anchor": "s036",
-   "end": 142.14979166666666
+   "end": 141.90979166666668
   },
   {
-   "start": 142.14979166666666,
+   "start": 141.90979166666668,
    "img": "c04_titre",
    "motion": "in",
    "anchor": "s038",
-   "end": 144.64979166666666
+   "end": 144.40979166666668
   },
   {
-   "start": 144.64979166666666,
+   "start": 144.40979166666668,
    "img": "m04_soudan",
    "motion": "in",
    "anchor": "s038",
-   "end": 161.83974999999998
+   "end": 156.07975000000002
   },
   {
-   "start": 161.83974999999998,
+   "start": 156.07975000000002,
+   "img": "p02_stade",
+   "motion": "pan_l",
+   "anchor": "s041",
+   "end": 161.65975
+  },
+  {
+   "start": 161.65975,
    "img": "s04_score",
    "motion": "in",
    "anchor": "s043",
-   "end": 181.63975
+   "end": 174.95975
   },
   {
-   "start": 181.63975,
+   "start": 174.95975,
    "img": "c05_titre",
    "motion": "in",
    "anchor": "s047",
-   "end": 184.13975
+   "end": 177.45975
   },
   {
-   "start": 184.13975,
+   "start": 177.45975,
    "img": "m05_kumasi",
    "motion": "in",
    "anchor": "s047",
-   "end": 194.93975
+   "end": 186.11975
   },
   {
-   "start": 194.93975,
+   "start": 186.11975,
    "img": "s05_score",
    "motion": "in",
    "anchor": "s049",
-   "end": 225.70835416666665
+   "end": 212.02966666666666
   },
   {
-   "start": 225.70835416666665,
+   "start": 212.02966666666666,
    "img": "c06_titre",
    "motion": "in",
    "anchor": "s056",
-   "end": 231.45835416666665
+   "end": 217.51966666666664
   },
   {
-   "start": 231.45835416666665,
+   "start": 217.51966666666664,
    "img": "s06_2011",
    "motion": "in",
    "anchor": "s057",
-   "end": 241.10593749999998
+   "end": 226.11966666666666
   },
   {
-   "start": 241.10593749999998,
+   "start": 226.11966666666666,
    "img": "m06_alex",
    "motion": "in",
    "anchor": "s059",
-   "end": 267.6059375
+   "end": 236.98966666666666
   },
   {
-   "start": 267.6059375,
+   "start": 236.98966666666666,
+   "img": "p06_gradins",
+   "motion": "pan_r",
+   "anchor": "s062",
+   "end": 246.57966666666667
+  },
+  {
+   "start": 246.57966666666667,
    "img": "s06_2017",
    "motion": "in",
    "anchor": "s065",
-   "end": 272.19593749999996
+   "end": 250.06966666666668
   },
   {
-   "start": 272.19593749999996,
+   "start": 250.06966666666668,
    "img": "c06_25ans",
    "motion": "in",
    "anchor": "s066",
-   "end": 283.6159375
+   "end": 259.54962500000005
   },
   {
-   "start": 283.6159375,
+   "start": 259.54962500000005,
    "img": "c07_titre",
    "motion": "in",
    "anchor": "s068",
-   "end": 297.55593749999997
+   "end": 262.04962500000005
   },
   {
-   "start": 297.55593749999997,
+   "start": 262.04962500000005,
+   "img": "p07_rades",
+   "motion": "pan_l",
+   "anchor": "s068",
+   "end": 271.56958333333336
+  },
+  {
+   "start": 271.56958333333336,
    "img": "t07_0",
    "motion": "still",
    "anchor": "s070",
-   "end": 301.9059375
+   "end": 273.73958333333337
   },
   {
-   "start": 301.9059375,
+   "start": 273.73958333333337,
    "img": "t07_1",
    "motion": "still",
    "anchor": "s071",
-   "end": 312.15902083333333
+   "end": 281.23958333333337
   },
   {
-   "start": 312.15902083333333,
+   "start": 281.23958333333337,
    "img": "t07_2",
    "motion": "still",
    "anchor": "s073",
-   "end": 320.3090208333333
+   "end": 287.68958333333336
   },
   {
-   "start": 320.3090208333333,
+   "start": 287.68958333333336,
    "img": "t07_3",
    "motion": "still",
    "anchor": "s074",
-   "end": 326.99693749999994
+   "end": 292.95958333333334
   },
   {
-   "start": 326.99693749999994,
+   "start": 292.95958333333334,
    "img": "t07_4",
    "motion": "still",
    "anchor": "s075",
-   "end": 338.9669375
+   "end": 301.86958333333337
   },
   {
-   "start": 338.9669375,
+   "start": 301.86958333333337,
    "img": "c08_titre",
    "motion": "in",
    "anchor": "s078",
-   "end": 345.5169375
+   "end": 304.36958333333337
   },
   {
-   "start": 345.5169375,
+   "start": 304.36958333333337,
+   "img": "p08_stade",
+   "motion": "in",
+   "anchor": "s078",
+   "end": 307.17958333333337
+  },
+  {
+   "start": 307.17958333333337,
    "img": "c08_lieu",
    "motion": "in",
    "anchor": "s079",
-   "end": 360.02899999999994
+   "end": 318.48958333333337
   },
   {
-   "start": 360.02899999999994,
+   "start": 318.48958333333337,
    "img": "c08_regragui",
    "motion": "in",
    "anchor": "s082",
-   "end": 368.88899999999995
+   "end": 325.38958333333335
   },
   {
-   "start": 368.88899999999995,
+   "start": 325.38958333333335,
    "img": "s08_score",
    "motion": "in",
    "anchor": "s084",
-   "end": 373.57691666666665
+   "end": 328.49958333333336
   },
   {
-   "start": 373.57691666666665,
+   "start": 328.49958333333336,
    "img": "c08_trois",
    "motion": "in",
    "anchor": "s085",
-   "end": 377.6441458333333
+   "end": 331.1095833333334
   },
   {
-   "start": 377.6441458333333,
+   "start": 331.1095833333334,
    "img": "c08_selection",
    "motion": "in",
    "anchor": "s086",
-   "end": 387.74414583333333
+   "end": 339.44954166666673
   },
   {
-   "start": 387.74414583333333,
+   "start": 339.44954166666673,
    "img": "c09_titre",
    "motion": "in",
    "anchor": "s088",
-   "end": 394.6541458333333
+   "end": 341.94954166666673
   },
   {
-   "start": 394.6541458333333,
+   "start": 341.94954166666673,
+   "img": "p08_stade",
+   "motion": "pan_l",
+   "anchor": "s088",
+   "end": 344.93954166666674
+  },
+  {
+   "start": 344.93954166666674,
    "img": "s09_2023",
    "motion": "in",
    "anchor": "s089",
-   "end": 413.0941458333333
+   "end": 358.7795000000001
   },
   {
-   "start": 413.0941458333333,
+   "start": 358.7795000000001,
    "img": "m09_usa",
    "motion": "in",
    "anchor": "s093",
-   "end": 423.1941458333333
+   "end": 367.23945833333346
   },
   {
-   "start": 423.1941458333333,
+   "start": 367.23945833333346,
    "img": "s09_cdm",
    "motion": "in",
    "anchor": "s095",
-   "end": 439.36793750000004
+   "end": 380.49945833333345
   },
   {
-   "start": 439.36793750000004,
+   "start": 380.49945833333345,
    "img": "c09_botola",
    "motion": "in",
    "anchor": "s099",
-   "end": 452.6220625000001
+   "end": 391.60945833333346
   },
   {
-   "start": 452.6220625000001,
+   "start": 391.60945833333346,
    "img": "c10_titre",
    "motion": "in",
    "anchor": "s102",
-   "end": 455.1220625000001
+   "end": 394.10945833333346
   },
   {
-   "start": 455.1220625000001,
+   "start": 394.10945833333346,
    "img": "c02_frise",
    "motion": "pan_r",
    "anchor": "s102",
-   "end": 478.1720625000001
+   "end": 408.2994583333334
   },
   {
-   "start": 478.1720625000001,
+   "start": 408.2994583333334,
    "img": "c10_piscine",
    "motion": "in",
    "anchor": "s107",
-   "end": 485.95206250000007
+   "end": 413.59945833333336
   },
   {
-   "start": 485.95206250000007,
+   "start": 413.59945833333336,
    "img": "c10_fin",
    "motion": "in",
    "anchor": "s109",
-   "end": 501.58206250000006
+   "end": 427.30941666666666
   }
  ]
 }

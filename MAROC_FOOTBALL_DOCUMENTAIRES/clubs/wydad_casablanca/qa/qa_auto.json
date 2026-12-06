@@ -1,0 +1,19 @@
+{
+ "pass": [
+  "vidéo 1920x1080 h264 25/1",
+  "audio aac 48000 Hz 2 canaux",
+  "loudness intégrée -14.0 LUFS (cible -14 ±1)",
+  "true peak -1.2 dBFS (≤ -1)",
+  "aucun trou de voix > 3,5 s (hors fin)",
+  "toutes les références de faits existent dans claims.csv",
+  "11 photos externes, toutes au registre des droits",
+  "64 plans, le plus long 26 s"
+ ],
+ "warn": [
+  "durée 7.12 min (cible 10–12 min)",
+  "sous-titres : ['lecture 23 car/s cue 7', 'lecture 25 car/s cue 9', 'lecture 23 car/s cue 14', 'lecture 21 car/s cue 15', 'lecture 21 car/s cue 27', 'lecture 23 car/s cue 31', 'lecture 22 car/s cue 36', 'lecture 21 car/s cue 53', 'lecture 21 car/s cue 71', 'lecture 23 car/s cue 74', 'lecture 22 car/s cue 78', 'ligne > 42 car. cue 81', 'ligne > 42 car. cue 84', 'lecture 24 car/s cue 99', 'lecture 23 car/s cue 113', 'ligne > 42 car. cue 124']",
+  "phrases sans référence de fait : ['s008', 's009', 's012', 's013', 's018', 's020', 's023', 's024', 's027', 's028', 's035', 's056', 's059', 's070', 's099', 's102', 's103', 's108', 's109', 's110'] (phrases de transition)",
+  "faits utilisés au statut non VALIDE (formulation prudente vérifiée à la main) : C05 RECIT, C08 A_CONFIRMER, C32 VALIDE_FAIBLE, C42 VALIDE_FAIBLE"
+ ],
+ "fail": []
+}

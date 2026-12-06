@@ -1,6 +1,6 @@
 {
   "club": "wydad_casablanca",
-  "updated": "2026-12-06T23:55Z",
+  "updated": "2026-12-07T00:00Z",
   "steps": {
     "1_environnement": "fait (conteneur Linux: ffmpeg 6.1.1, venv /home/user/venvs/tts avec chatterbox-tts, faster-whisper, setuptools<81)",
     "2_arborescence": "fait",
@@ -9,10 +9,12 @@
     "5_voix": "fait: audio/final/ (meilleure prise choisie par ASR), rapport qa/voice_takes_report.json",
     "6_visuels": "fait: visuals/commons (12 photos), visuals/generated (59 images), visuals/rights_register.csv",
     "7_musique": "fait: assets/music/generated (musique générée par code)",
-    "8_montage": "en cours: edit/render.py -> edit/out/wydad_v1.mp4 + .srt",
-    "9_youtube": "en cours: youtube/",
-    "10_shorts": "script prêt: edit/make_shorts.py",
-    "11_qa": "script prêt: edit/qa_check.py"
+    "8_montage": "fait (testé): clubs/wydad_casablanca/export/wydad_v1.mp4.part00+01 (7:07) + wydad_v1.srt",
+    "9_youtube": "fait: youtube/thumbnail.png, titres.md, description.txt (chapitres + crédits), mots_cles.txt, commentaire_epingle.txt",
+    "10_shorts": "fait (testé): shorts/short_1..3.mp4",
+    "11_qa": "fait: qa/rapport_qa_v1.md, qa/qa_auto.json"
   },
-  "resume": "cd clubs/wydad_casablanca/edit && python render.py && python make_youtube.py && python make_shorts.py && python qa_check.py"
+  "resume": "cd clubs/wydad_casablanca/edit && python render.py && python make_youtube.py && python make_shorts.py && python qa_check.py",
+  "deux_versions": "une autre session a livré sa propre version (fichiers *.autre_session.*, script/script.md, qa/rapport_qa.md) : choisir laquelle garder",
+  "next": "écoute humaine ; décider de la version ; allonger le scénario vers 10 min si la cible est maintenue"
 }

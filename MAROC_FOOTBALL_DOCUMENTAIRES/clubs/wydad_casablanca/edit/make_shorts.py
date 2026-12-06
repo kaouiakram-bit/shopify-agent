@@ -47,9 +47,9 @@ def main():
               f"eq=brightness=-0.18[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2-60[v1];"
               f"[v1]drawtext=fontfile={FONTS}/InterDisplay-Black.otf:textfile={txt}:fontsize=74:fontcolor=0xF2EDE4:"
               f"line_spacing=14:x=(w-text_w)/2:y=260:box=1:boxcolor=0xB0151E@0.92:boxborderw=26[v2];"
-              f"[v2]subtitles={srt}:fontsdir={FONTS}:force_style='FontName=Inter,Bold=1,FontSize=15,"
+              f"[v2]subtitles={srt}:fontsdir={FONTS}:force_style='FontName=Inter,Bold=1,FontSize=9,"
               f"PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=0,"
-              f"Alignment=2,MarginV=230,MarginL=40,MarginR=40'[v]")
+              f"Alignment=2,MarginV=62,MarginL=20,MarginR=20'[v]")
         out = os.path.join(OUT, f"short_{n}.mp4")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{st:.3f}", "-t", f"{dur:.3f}", "-i", SRC,
                         "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
